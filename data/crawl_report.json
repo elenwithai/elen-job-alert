@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-29 12:30",
+ "generated_at": "2026-11-30 12:58",
  "summary": {
   "crawled_total": 258,
   "passed": 0,
   "waiting": 24,
   "excluded_notjob": 0,
-  "excluded_employment": 0,
-  "excluded_expired": 1,
+  "excluded_employment": 1,
+  "excluded_expired": 0,
   "excluded_ai": 0
  },
  "sources": [
@@ -37,7 +37,7 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 66472,
+    "browser_html_len": 66478,
     "browser_anchor_count": 99,
     "unique_links_sample": [
      {
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 507817,
+    "browser_html_len": 489312,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -439,15 +439,15 @@
    "note": "",
    "sample_links": [
     {
-     "title": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (11월) 수시 26.11.25~26.12.08 23:59 D-9 (새 창",
+     "title": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (11월) 수시 26.11.25~26.12.08 23:59 D-8 (새 창",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/135477"
     },
     {
-     "title": "수시 일반채용 경력 [DB글로벌칩] IT인프라/보안 경력채용 수시 26.11.23~26.12.06 23:59 D-7 (새 창)",
+     "title": "수시 일반채용 경력 [DB글로벌칩] IT인프라/보안 경력채용 수시 26.11.23~26.12.06 23:59 D-6 (새 창)",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/135306"
     },
     {
-     "title": "인턴 일반채용 [DB하이텍] HR 체험형 인턴 모집 인턴 26.11.18~26.11.29 23:59 D-Day (새 창)",
+     "title": "인턴 일반채용 [DB하이텍] HR 체험형 인턴 모집 인턴 26.11.18~26.11.29 23:59 마감 (새 창)",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/134681"
     },
     {
@@ -528,7 +528,7 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 7,
+   "links_found": 2,
    "new_found": 0,
    "detail_ok": 0,
    "detail_failed": 0,
@@ -544,28 +544,8 @@
      "url": "https://hi.recruiter.co.kr/career/jobs/133605"
     },
     {
-     "title": "접수마감 2026년 현대해상 산전후 대체업무직 채용(거제) 2026.10.22 ~ 2026.10.27 18:00 수시 일반채용",
-     "url": "https://hi.recruiter.co.kr/career/jobs/131971"
-    },
-    {
-     "title": "접수마감 2026년 현대해상 산전후 대체업무직 채용(제천) 2026.10.22 ~ 2026.10.27 18:00 수시 일반채용",
-     "url": "https://hi.recruiter.co.kr/career/jobs/131970"
-    },
-    {
-     "title": "접수마감 2026년 현대해상 산전후 대체업무직 채용(경주) 2026.10.22 ~ 2026.10.27 18:00 수시 일반채용",
-     "url": "https://hi.recruiter.co.kr/career/jobs/131969"
-    },
-    {
-     "title": "접수마감 2026년 현대해상 산전후 대체업무직 채용 2026.10.06 ~ 2026.10.15 15:30 수시 일반채용 신입 ",
-     "url": "https://hi.recruiter.co.kr/career/jobs/130428"
-    },
-    {
      "title": "접수마감 2026년 현대해상 대졸 신입사원 채용 2026.09.04 ~ 2026.09.21 18:00 공채 일반채용 신입 (새",
      "url": "https://hi.recruiter.co.kr/career/jobs/126918"
-    },
-    {
-     "title": "접수마감 2026년 현대해상 하반기 경력직 채용 2026.09.03 ~ 2026.09.14 23:59 수시 일반채용 경력 (새",
-     "url": "https://hi.recruiter.co.kr/career/jobs/126532"
     }
    ],
    "filtered": {
@@ -597,11 +577,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 24119,
+    "requests_html_len": 24076,
     "requests_anchor_count": 1,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 47613,
+    "browser_html_len": 47492,
     "browser_anchor_count": 20,
     "unique_links_sample": [
      {
@@ -806,7 +786,7 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 97개 있으나 패턴에 맞는 것 0개",
+   "note": "link_include 패턴 불일치 — 링크는 121개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
@@ -815,8 +795,8 @@
     "requests_anchor_count": 93,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 52813,
-    "browser_anchor_count": 97,
+    "browser_html_len": 59091,
+    "browser_anchor_count": 121,
     "unique_links_sample": [
      {
       "text": "KMPG careers",
@@ -923,7 +903,7 @@
     "link_include": [
      "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/DetailInit.hr"
     ],
-    "verdict": "link_include 패턴 불일치 — 링크는 97개 있으나 패턴에 맞는 것 0개"
+    "verdict": "link_include 패턴 불일치 — 링크는 121개 있으나 패턴에 맞는 것 0개"
    },
    "filtered": {
     "notjob": 0,
@@ -941,8 +921,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 0,
-   "detail_ok": 0,
+   "new_found": 1,
+   "detail_ok": 1,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -952,7 +932,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 재무실 FP&A (Financial Planning & Analysis) [경력/리더급] D-1 2026.11.17 ~",
+     "title": "접수중 재무실 FP&A (Financial Planning & Analysis) [경력/리더급] D-Day 2026.11.17",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134672"
     },
     {
@@ -980,13 +960,13 @@
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135187"
     },
     {
-     "title": "접수마감 AI Center 인턴 (정규전환형) 2026.11.23 ~ 2026.11.26 12:00 수시 일반채용 신입 (새 ",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135244"
+     "title": "접수마감 경영지원본부 Talent 채용팀 인턴 (Sourcer) 2026.11.24 ~ 2026.11.30 12:00 수시 일",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135432"
     }
    ],
    "filtered": {
     "notjob": 0,
-    "employment": 0,
+    "employment": 1,
     "expired": 0
    }
   },
@@ -1129,7 +1109,7 @@
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 1
+    "expired": 0
    }
   },
   {
@@ -1159,7 +1139,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 181171,
+    "browser_html_len": 181218,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1238,9 +1218,9 @@
    "key": "hanainsure",
    "company": "하나손보",
    "url": "https://www.hanainsure.co.kr/recruit/notify/jobList",
-   "list_ok": false,
+   "list_ok": true,
    "method": "browser",
-   "fallback_used": false,
+   "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 0,
@@ -1251,8 +1231,34 @@
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
-   "error": "렌더링 실패: TimeoutError",
-   "note": "URL이 바뀌었거나 차단됐을 수 있습니다. sources.json의 url을 확인하세요.",
+   "error": "",
+   "note": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개",
+   "sample_links": [],
+   "probe": {
+    "requests_status": 200,
+    "requests_error": "",
+    "requests_html_len": 12787,
+    "requests_anchor_count": 4,
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 12785,
+    "browser_anchor_count": 4,
+    "unique_links_sample": [
+     {
+      "text": "다운로드",
+      "url": "https://www.hanainsure.co.kr/recruit/notify/downloads/doc_01.zip"
+     },
+     {
+      "text": "다운로드",
+      "url": "https://www.hanainsure.co.kr/recruit/notify/downloads/doc_02.zip"
+     }
+    ],
+    "matched_by_pattern": 0,
+    "link_include": [
+     "https://www.hanainsure.co.kr/recruit/notify/jobView?sHireNo="
+    ],
+    "verdict": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개"
+   },
    "filtered": {
     "notjob": 0,
     "employment": 0,
@@ -1327,7 +1333,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 [ABL생명] 재무회계팀 경력직 채용 D-7 2026.11.25 ~ 2026.12.06 23:59 수시 일반채용 경력 ",
+     "title": "접수중 [ABL생명] 재무회계팀 경력직 채용 D-6 2026.11.25 ~ 2026.12.06 23:59 수시 일반채용 경력 ",
      "url": "https://abl.recruiter.co.kr/career/jobs/135554"
     },
     {
@@ -1904,20 +1910,6 @@
    "company": "DB그룹",
    "title": "공채 일반채용 신입 [DB캐피탈] 2026년 하반기 신입사원 모집 공채 26.09.01~26.10.02 17:00 D-30",
    "url": "https://dbgroup.recruiter.co.kr/career/jobs/125828",
-   "source_key": "dbgroup",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-10-02",
-   "has_detail": true,
-   "first_seen": "2026-09-02"
-  },
-  {
-   "id": "f1f34bcf52f6280b",
-   "company": "DB그룹",
-   "title": "공채 일반채용 신입 [DB하이텍] 2026년 하반기 신입사원 모집 공채 26.09.01~26.10.02 17:00 D-30",
-   "url": "https://dbgroup.recruiter.co.kr/career/jobs/125818",
    "source_key": "dbgroup",
    "status": "제외",
    "stage": "employment",
@@ -2934,6 +2926,20 @@
    "deadline": "2026-11-26",
    "has_detail": true,
    "first_seen": "2026-11-20"
+  },
+  {
+   "id": "c223100e78f5f189",
+   "company": "EY한영",
+   "title": "접수중 전략·재무자문부문 Deal3(M&A)팀 정규전환형 인턴 D-6 2026.11.24 ~ 2026.12.06 23:59 수시 일반채용 인턴 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135489",
+   "source_key": "eycareers_kr",
+   "status": "제외",
+   "stage": "employment",
+   "stage_label": "3단계 고용형태",
+   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
+   "deadline": "2026-12-06",
+   "has_detail": true,
+   "first_seen": "2026-11-30"
   },
   {
    "id": "4fc60082257ff523",
