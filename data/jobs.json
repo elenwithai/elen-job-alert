@@ -1,21 +1,21 @@
 {
- "updated_at": "2026-12-04 07:00",
- "updated_at_iso": "2026-12-04T07:00:10.925763+09:00",
+ "updated_at": "2026-12-04 20:27",
+ "updated_at_iso": "2026-12-04T20:27:21.128465+09:00",
  "stats": {
-  "total": 257,
+  "total": 260,
   "fit_yes": 0,
   "pending": 0,
-  "unjudged": 21,
+  "unjudged": 22,
   "expired": 222,
   "ai_skipped_expired": 0,
-  "ai_skipped_filter": 1,
+  "ai_skipped_filter": 2,
   "excluded_notjob": 0,
-  "excluded_employment": 1,
+  "excluded_employment": 2,
   "excluded_expired": 0,
   "excluded_ai": 0,
   "stale_days": 30,
   "crawl_only": true,
-  "new_this_run": 4,
+  "new_this_run": 3,
   "ai_calls": 0,
   "ai_errors": 0,
   "browser_pages": 36
@@ -666,7 +666,7 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 63450,
+    "browser_html_len": 63449,
     "browser_anchor_count": 98,
     "unique_links_sample": [
      {
@@ -804,7 +804,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 480833,
+    "browser_html_len": 481879,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -1031,50 +1031,118 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 10,
-   "new_found": 1,
+   "links_found": 0,
+   "new_found": 0,
    "detail_ok": 0,
-   "detail_failed": 1,
+   "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
-   "sample_links": [
-    {
-     "title": "수시 일반채용 분야별 상이 [DB글로벌칩] 경력사원 및 인턴 공개채용 (12월) 수시 26.12.03~26.12.16 23:5",
-     "url": "https://dbgroup.recruiter.co.kr/career/jobs/136419"
-    },
-    {
-     "title": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (11월) 수시 26.11.25~26.12.08 23:59 D-4 (새 창",
-     "url": "https://dbgroup.recruiter.co.kr/career/jobs/135477"
-    },
-    {
-     "title": "수시 일반채용 경력 [DB글로벌칩] IT인프라/보안 경력채용 수시 26.11.23~26.12.06 23:59 D-2 (새 창)",
-     "url": "https://dbgroup.recruiter.co.kr/career/jobs/135306"
-    },
-    {
-     "title": "인턴 일반채용 [DB하이텍] HR 체험형 인턴 모집 인턴 26.11.18~26.11.29 23:59 마감 (새 창)",
-     "url": "https://dbgroup.recruiter.co.kr/career/jobs/134681"
-    },
-    {
-     "title": "특별채용 일반채용 신입 [DB하이텍] 2026년 성균관대학교 반도체 인력양성 Course 모집 특별채용 26.11.11~26.",
-     "url": "https://dbgroup.recruiter.co.kr/career/jobs/134089"
-    },
-    {
-     "title": "특별채용 일반채용 신입 [DB하이텍] 2026년 서강대학교 반도체 인력양성 Course 모집 특별채용 26.11.11~26.1",
-     "url": "https://dbgroup.recruiter.co.kr/career/jobs/134086"
-    },
-    {
-     "title": "수시 일반채용 경력 [DB글로벌칩] 경력사원 공개채용 (11월) 수시 26.11.02~26.11.16 23:59 마감 (새 창",
-     "url": "https://dbgroup.recruiter.co.kr/career/jobs/133125"
-    },
-    {
-     "title": "수시 일반채용 경력 [DB글로벌칩] IT인프라/보안 계약직 채용 수시 26.10.19~26.11.01 23:59 마감 (새 창",
-     "url": "https://dbgroup.recruiter.co.kr/career/jobs/131711"
-    }
-   ]
+   "note": "원인 미상 — unique_links_sample 을 확인하세요",
+   "sample_links": [],
+   "probe": {
+    "requests_status": 200,
+    "requests_error": "",
+    "requests_html_len": 23400,
+    "requests_anchor_count": 1,
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 56936,
+    "browser_anchor_count": 26,
+    "unique_links_sample": [
+     {
+      "text": "채용정보",
+      "url": "https://dbgroup.recruiter.co.kr/career/process"
+     },
+     {
+      "text": "채용공고",
+      "url": "https://dbgroup.recruiter.co.kr/career/apply1"
+     },
+     {
+      "text": "회사별 연락처",
+      "url": "https://dbgroup.recruiter.co.kr/career/company"
+     },
+     {
+      "text": "공지사항",
+      "url": "https://dbgroup.recruiter.co.kr/career/notice"
+     },
+     {
+      "text": "채용 FAQ",
+      "url": "https://dbgroup.recruiter.co.kr/career/question"
+     },
+     {
+      "text": "입사지원",
+      "url": "https://dbgroup.recruiter.co.kr/career/apply"
+     },
+     {
+      "text": "마이페이지↗",
+      "url": "https://dbgroup.recruiter.co.kr/career/https://dbgroup.recruiter.co.kr/v1/applicant/my-page/login"
+     },
+     {
+      "text": "지원서 수정↗",
+      "url": "https://dbgroup.recruiter.co.kr/career/https://dbgroup.recruiter.co.kr/career?viewType=ResumeUpdate"
+     },
+     {
+      "text": "DB 소개",
+      "url": "https://dbgroup.recruiter.co.kr/career/outline"
+     },
+     {
+      "text": "DB역사",
+      "url": "https://dbgroup.recruiter.co.kr/career/history"
+     },
+     {
+      "text": "사업분야",
+      "url": "https://dbgroup.recruiter.co.kr/career/business"
+     },
+     {
+      "text": "수시 일반채용 분야별 상이 [DB글로벌칩] 경력사원 및 인턴 공개채용 (12월) 수시 26.12.03~26.",
+      "url": "https://dbgroup.recruiter.co.kr/career/jobs/136419"
+     },
+     {
+      "text": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (11월) 수시 26.11.25~26.12.08 23:5",
+      "url": "https://dbgroup.recruiter.co.kr/career/jobs/135477"
+     },
+     {
+      "text": "수시 일반채용 경력 [DB글로벌칩] IT인프라/보안 경력채용 수시 26.11.23~26.12.06 23:59",
+      "url": "https://dbgroup.recruiter.co.kr/career/jobs/135306"
+     },
+     {
+      "text": "인턴 일반채용 [DB하이텍] HR 체험형 인턴 모집 인턴 26.11.18~26.11.29 23:59 마감 (",
+      "url": "https://dbgroup.recruiter.co.kr/career/jobs/134681"
+     },
+     {
+      "text": "특별채용 일반채용 신입 [DB하이텍] 2026년 성균관대학교 반도체 인력양성 Course 모집 특별채용 26",
+      "url": "https://dbgroup.recruiter.co.kr/career/jobs/134089"
+     },
+     {
+      "text": "특별채용 일반채용 신입 [DB하이텍] 2026년 서강대학교 반도체 인력양성 Course 모집 특별채용 26.",
+      "url": "https://dbgroup.recruiter.co.kr/career/jobs/134086"
+     },
+     {
+      "text": "수시 일반채용 경력 [DB글로벌칩] 경력사원 공개채용 (11월) 수시 26.11.02~26.11.16 23:",
+      "url": "https://dbgroup.recruiter.co.kr/career/jobs/133125"
+     },
+     {
+      "text": "수시 일반채용 경력 [DB글로벌칩] IT인프라/보안 계약직 채용 수시 26.10.19~26.11.01 23:",
+      "url": "https://dbgroup.recruiter.co.kr/career/jobs/131711"
+     },
+     {
+      "text": "공채 일반채용 신입 [DB손해보험]2026년 하반기 사무지원직 신입 채용 공채 26.10.16~26.10.2",
+      "url": "https://dbgroup.recruiter.co.kr/career/jobs/131415"
+     },
+     {
+      "text": "수시 일반채용 신입 [DB생명] IFRS 모델링 및 검증 단기계약직 모집 수시 26.10.02~26.10.1",
+      "url": "https://dbgroup.recruiter.co.kr/career/jobs/130112"
+     }
+    ],
+    "matched_by_pattern": 10,
+    "link_include": [
+     "https://dbgroup.recruiter.co.kr/career/jobs/"
+    ],
+    "verdict": "원인 미상 — unique_links_sample 을 확인하세요"
+   }
   },
   {
    "key": "recruit_meritzfire",
@@ -1099,11 +1167,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 346,
+    "requests_html_len": 345,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 379,
+    "browser_html_len": 378,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1166,11 +1234,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 24033,
+    "requests_html_len": 24076,
     "requests_anchor_count": 1,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 47570,
+    "browser_html_len": 47492,
     "browser_anchor_count": 20,
     "unique_links_sample": [
      {
@@ -1267,8 +1335,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 2,
-   "new_found": 1,
-   "detail_ok": 1,
+   "new_found": 0,
+   "detail_ok": 0,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -1296,9 +1364,9 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 36,
-   "new_found": 0,
-   "detail_ok": 0,
+   "links_found": 37,
+   "new_found": 2,
+   "detail_ok": 2,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -1307,6 +1375,14 @@
    "error": "",
    "note": "",
    "sample_links": [
+    {
+     "title": "Risk Assurance 본부 Cybersecurity 경력직 채용",
+     "url": "https://www.pwc.com/kr/ko/career/experienced/r261204.html"
+    },
+    {
+     "title": "General Affair(총무) Busy Season 메일룸 인턴 채용",
+     "url": "https://www.pwc.com/kr/ko/career/experienced/r261203.html"
+    },
     {
      "title": "Deals 업무 인턴 채용",
      "url": "https://www.pwc.com/kr/ko/career/experienced/r261202.html"
@@ -1330,14 +1406,6 @@
     {
      "title": "AX Node Backend Engineer (AI-Native Application & Platform) 채용",
      "url": "https://www.pwc.com/kr/ko/career/experienced/r261116-2.html"
-    },
-    {
-     "title": "연결시스템 구축 컨설턴트 채용",
-     "url": "https://www.pwc.com/kr/ko/career/experienced/r261116-1.html"
-    },
-    {
-     "title": "AX Node XBRL센터 - 경력직 채용",
-     "url": "https://www.pwc.com/kr/ko/career/experienced/r261110-3.html"
     }
    ]
   },
@@ -1368,7 +1436,7 @@
     "requests_anchor_count": 93,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59148,
+    "browser_html_len": 59146,
     "browser_anchor_count": 122,
     "unique_links_sample": [
      {
@@ -1489,8 +1557,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 2,
-   "detail_ok": 2,
+   "new_found": 1,
+   "detail_ok": 1,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -1524,12 +1592,12 @@
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136077"
     },
     {
-     "title": "접수중 세무부문 통합세무팀 D-4 2026.12.01 ~ 2026.12.08 23:59 수시 일반채용 신입/경력 (새 창)",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/130610"
+     "title": "접수중 금융컨설팅본부 AI&Data팀 단기인턴(AI&PI) D-3 2026.12.04 ~ 2026.12.07 23:59 수시 ",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136666"
     },
     {
-     "title": "접수중 컨설팅부문 AI 서비스 기획 및 Workflow구현 컨설턴트 D-4 2026.11.24 ~ 2026.12.08 23:5",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131296"
+     "title": "접수중 세무부문 통합세무팀 D-4 2026.12.01 ~ 2026.12.08 23:59 수시 일반채용 신입/경력 (새 창)",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/130610"
     }
    ]
   },
@@ -1586,7 +1654,7 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 26개",
+   "note": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개",
    "sample_links": [],
    "probe": {
     "requests_status": 429,
@@ -1595,111 +1663,14 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 190322,
-    "browser_anchor_count": 26,
-    "unique_links_sample": [
-     {
-      "text": "Cookie Policy",
-      "url": "https://www.aia.com/en/cookie-policy"
-     },
-     {
-      "text": "Privacy Statement",
-      "url": "https://www.aia.com/en/privacy"
-     },
-     {
-      "text": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External"
-     },
-     {
-      "text": "[AIAPP] Product & Sales Enablement Manager",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Product-Strategy---Training-Manager_JR-58455?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "Asset-Linked and Foreign Currency Separate Accounts Portfoli",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Asset-Linked-and-Foreign-Currency-Separate-Accounts-Portfolio-Manager_JR-72171?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "Product Marketing Professional",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Marketing-Professional_JR-72170?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "Legal Specialist",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Legal-Specialist_JR-71809?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] IT Operation & Planning Professional (IT운영 및 기획 담당자)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--IT-Operation---Planning-Professional--IT----_JR-70949?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Data Analysis Manager",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Data---Security-Analysis-Manager_JR-66541?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Application Development Lead (IT 개발 리드)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Application-Development-Lead--IT---_JR-66538?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "건강 상품 개발 담당자",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/---_JR-70914-1?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Chief Consumer Protection Officer (금융소비자보호 총괄책임자)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Chief-Consumer-Protection-Officer----_JR-70681?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Sales Planning (영업기획 담당)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Sales-Planning----_JR-69995?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Compliance & Consumer Protection (준법지원 및 금융소비자보호 담당)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Compliance---Consumer-Protection------_JR-69999?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Recruiting Support Manager",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Recruiting-Support-Manager_JR-68999?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "Pricing Validation & Reinsurance",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Pricing-Validation---Reinsurance_JR-67938?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "Product Strategy & Governance",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Strategy---Governance_JR-67937?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "종신/연금/저축성 상품 개발 담당자",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/-----_JR-64169?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "AIA LinkedIn",
-      "url": "https://www.linkedin.com/company/aia/"
-     },
-     {
-      "text": "Bring your difference to AIA",
-      "url": "https://www.aia.com/en/index.html"
-     },
-     {
-      "text": "",
-      "url": "https://www.youtube.com/user/AIAGroup"
-     },
-     {
-      "text": "",
-      "url": "https://twitter.com/AIAGroup_Press"
-     },
-     {
-      "text": "",
-      "url": "https://www.linkedin.com/company/aia"
-     },
-     {
-      "text": "",
-      "url": "https://www.facebook.com/AIA/"
-     }
-    ],
-    "matched_by_pattern": 15,
+    "browser_html_len": 30305,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
+    "matched_by_pattern": 0,
     "link_include": [
      "/external/job/"
     ],
-    "verdict": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 26개"
+    "verdict": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개"
    }
   },
   {
@@ -1763,11 +1734,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 211020,
+    "requests_html_len": 211070,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 181103,
+    "browser_html_len": 181102,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1984,7 +1955,50 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-20",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "has_detail": true
+  },
+  {
+   "id": "112e719ea699fe7f",
+   "source_key": "pwc",
+   "company": "PwC삼일",
+   "title": "Risk Assurance 본부 Cybersecurity 경력직 채용",
+   "url": "https://www.pwc.com/kr/ko/career/experienced/r261204.html",
+   "detail_title": "Risk Assurance 본부 Cybersecurity 경력직 채용",
+   "detail_status": "ok",
+   "deadline_guess": "상시",
+   "fit": "unjudged",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "role": "",
+   "confidence": "low",
+   "ai_status": "skipped",
+   "stage": "unjudged",
+   "status": "대기",
+   "deadline": "상시",
+   "judged_at": "2026-12-04 20:27",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "has_detail": true
+  },
+  {
+   "id": "9998972ff85548eb",
+   "source_key": "pwc",
+   "company": "PwC삼일",
+   "title": "General Affair(총무) Busy Season 메일룸 인턴 채용",
+   "url": "https://www.pwc.com/kr/ko/career/experienced/r261203.html",
+   "detail_title": "General Affair(총무) Busy Season 메일룸 인턴 채용",
+   "detail_status": "ok",
+   "deadline_guess": "2026-12-09",
+   "fit": "no",
+   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
+   "role": "",
+   "confidence": "high",
+   "ai_status": "prefilter",
+   "stage": "employment",
+   "status": "제외",
+   "deadline": "2026-12-09",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2006,7 +2020,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-08",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2033,6 +2047,27 @@
    "has_detail": true
   },
   {
+   "id": "f74efb91bb3c95f3",
+   "source_key": "eycareers_kr",
+   "company": "EY한영",
+   "title": "접수중 금융컨설팅본부 AI&Data팀 단기인턴(AI&PI) D-3 2026.12.04 ~ 2026.12.07 23:59 수시 일반채용 인턴 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136666",
+   "detail_title": "EY한영",
+   "detail_status": "ok",
+   "deadline_guess": "2026-12-07",
+   "fit": "no",
+   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
+   "role": "",
+   "confidence": "high",
+   "ai_status": "prefilter",
+   "stage": "employment",
+   "status": "제외",
+   "deadline": "2026-12-07",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "has_detail": true
+  },
+  {
    "id": "94a2443be49b4deb",
    "source_key": "dbgroup",
    "company": "DB그룹",
@@ -2049,7 +2084,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-16",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
    "has_detail": false
@@ -2092,7 +2127,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-16",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2114,7 +2149,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04",
    "has_detail": false
@@ -2157,7 +2192,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-06",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2179,7 +2214,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-07",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2306,7 +2341,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-04",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2349,7 +2384,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-10",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2371,7 +2406,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-08",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
    "has_detail": false
@@ -2393,7 +2428,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-06",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2499,7 +2534,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-06",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-04",
    "has_detail": false
@@ -2521,7 +2556,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2543,7 +2578,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2651,7 +2686,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -2974,7 +3009,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-12",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -3104,7 +3139,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -3211,7 +3246,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-10",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -3428,7 +3463,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-01",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-05",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -3581,7 +3616,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-11-04",
    "last_seen": "2026-12-04",
    "has_detail": true
@@ -6478,7 +6513,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-31",
-   "judged_at": "2026-12-04 07:00",
+   "judged_at": "2026-12-04 20:27",
    "first_seen": "2026-08-30",
    "last_seen": "2026-12-04",
    "has_detail": true
