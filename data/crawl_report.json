@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-05 13:06",
+ "generated_at": "2026-12-06 12:43",
  "summary": {
-  "crawled_total": 258,
+  "crawled_total": 245,
   "passed": 0,
   "waiting": 20,
   "excluded_notjob": 0,
   "excluded_employment": 0,
-  "excluded_expired": 2,
+  "excluded_expired": 0,
   "excluded_ai": 0
  },
  "sources": [
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 481879,
+    "browser_html_len": 481887,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -443,11 +443,11 @@
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/136419"
     },
     {
-     "title": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (11월) 수시 26.11.25~26.12.08 23:59 D-3 (새 창",
+     "title": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (11월) 수시 26.11.25~26.12.08 23:59 D-2 (새 창",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/135477"
     },
     {
-     "title": "수시 일반채용 경력 [DB글로벌칩] IT인프라/보안 경력채용 수시 26.11.23~26.12.06 23:59 D-1 (새 창)",
+     "title": "수시 일반채용 경력 [DB글로벌칩] IT인프라/보안 경력채용 수시 26.11.23~26.12.06 23:59 D-Day (새 ",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/135306"
     },
     {
@@ -500,11 +500,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 346,
+    "requests_html_len": 348,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 379,
+    "browser_html_len": 381,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -577,11 +577,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 24076,
+    "requests_html_len": 24119,
     "requests_anchor_count": 1,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 47833,
+    "browser_html_len": 47449,
     "browser_anchor_count": 20,
     "unique_links_sample": [
      {
@@ -799,7 +799,7 @@
     "requests_anchor_count": 93,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59110,
+    "browser_html_len": 59116,
     "browser_anchor_count": 121,
     "unique_links_sample": [
      {
@@ -936,36 +936,36 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 전략·재무자문부문 Deal1팀 단기 인턴 D-1 2026.12.01 ~ 2026.12.06 00:00 수시 일반채용 인",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136227"
-    },
-    {
-     "title": "접수중 전략·재무자문부문 Deal3(M&A)팀 정규전환형 인턴 D-1 2026.11.24 ~ 2026.12.06 23:59 수",
+     "title": "접수중 전략·재무자문부문 Deal3(M&A)팀 정규전환형 인턴 D-Day 2026.11.24 ~ 2026.12.06 23:59",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135489"
     },
     {
-     "title": "접수중 금융컨설팅본부 Digital Platforms팀 컨설턴트 D-1 2026.11.26 ~ 2026.12.06 23:59 ",
+     "title": "접수중 금융컨설팅본부 Digital Platforms팀 컨설턴트 D-Day 2026.11.26 ~ 2026.12.06 23:5",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135779"
     },
     {
-     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-1 2026.",
+     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-Day 202",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169"
     },
     {
-     "title": "접수중 마켓부문 BMC 마케팅 및 행사 기획·운영 담당 경력직 D-2 2026.11.27 ~ 2026.12.07 12:00 수",
+     "title": "접수중 마켓부문 BMC 마케팅 및 행사 기획·운영 담당 경력직 D-1 2026.11.27 ~ 2026.12.07 12:00 수",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135718"
     },
     {
-     "title": "접수중 컨설팅부문 글로벌 AI프로젝트 PMO 인턴 D-2 2026.11.30 ~ 2026.12.07 23:59 수시 일반채용 ",
+     "title": "접수중 컨설팅부문 글로벌 AI프로젝트 PMO 인턴 D-1 2026.11.30 ~ 2026.12.07 23:59 수시 일반채용 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136077"
     },
     {
-     "title": "접수중 금융컨설팅본부 AI&Data팀 단기인턴(AI&PI) D-2 2026.12.04 ~ 2026.12.07 23:59 수시 ",
+     "title": "접수중 금융컨설팅본부 AI&Data팀 단기인턴(AI&PI) D-1 2026.12.04 ~ 2026.12.07 23:59 수시 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136666"
     },
     {
-     "title": "접수중 세무부문 통합세무팀 D-3 2026.12.01 ~ 2026.12.08 23:59 수시 일반채용 신입/경력 (새 창)",
+     "title": "접수중 세무부문 통합세무팀 D-2 2026.12.01 ~ 2026.12.08 23:59 수시 일반채용 신입/경력 (새 창)",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/130610"
+    },
+    {
+     "title": "접수중 컨설팅부문 AI 서비스 기획 및 Workflow구현 컨설턴트 D-2 2026.11.24 ~ 2026.12.08 23:5",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131296"
     }
    ],
    "filtered": {
@@ -1023,7 +1023,7 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 15,
+   "links_found": 0,
    "new_found": 0,
    "detail_ok": 0,
    "detail_failed": 0,
@@ -1032,45 +1032,28 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "",
-   "sample_links": [
-    {
-     "title": "[AIAPP] Product & Sales Enablement Manager",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Product-Strategy---Training-Manager_JR-58455?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Asset-Linked and Foreign Currency Separate Accounts Portfolio Manager",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Asset-Linked-and-Foreign-Currency-Separate-Accounts-Portfolio-Manager_JR-72171?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Product Marketing Professional",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Marketing-Professional_JR-72170?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Legal Specialist",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Legal-Specialist_JR-71809?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] IT Operation & Planning Professional (IT운영 및 기획 담당자)",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--IT-Operation---Planning-Professional--IT----_JR-70949?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] Data Analysis Manager",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Data---Security-Analysis-Manager_JR-66541?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] Application Development Lead (IT 개발 리드)",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Application-Development-Lead--IT---_JR-66538?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "건강 상품 개발 담당자",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/---_JR-70914-1?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    }
-   ],
+   "note": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개",
+   "sample_links": [],
+   "probe": {
+    "requests_status": 429,
+    "requests_error": "HTTP 429",
+    "requests_html_len": 0,
+    "requests_anchor_count": 0,
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 30279,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
+    "matched_by_pattern": 0,
+    "link_include": [
+     "/external/job/"
+    ],
+    "verdict": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개"
+   },
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 1
+    "expired": 0
    }
   },
   {
@@ -1139,11 +1122,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 211071,
+    "requests_html_len": 211022,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 181056,
+    "browser_html_len": 181105,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1186,7 +1169,7 @@
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 1
+    "expired": 0
    }
   },
   {
@@ -1236,7 +1219,7 @@
    "sample_links": [],
    "probe": {
     "requests_status": null,
-    "requests_error": "요청 실패: ConnectionError",
+    "requests_error": "타임아웃",
     "requests_html_len": 0,
     "requests_anchor_count": 0,
     "browser_ok": true,
@@ -1321,7 +1304,7 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 8,
+   "links_found": 5,
    "new_found": 0,
    "detail_ok": 0,
    "detail_failed": 0,
@@ -1333,7 +1316,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 [ABL생명] 재무회계팀 경력직 채용 D-1 2026.11.25 ~ 2026.12.06 23:59 수시 일반채용 경력 ",
+     "title": "접수중 [ABL생명] 재무회계팀 경력직 채용 D-Day 2026.11.25 ~ 2026.12.06 23:59 수시 일반채용 경",
      "url": "https://abl.recruiter.co.kr/career/jobs/135554"
     },
     {
@@ -1351,18 +1334,6 @@
     {
      "title": "접수마감 [ABL생명] 보험금심사팀 계약직 채용 2026.10.20 ~ 2026.11.02 23:59 수시 일반채용 경력 (새",
      "url": "https://abl.recruiter.co.kr/career/jobs/131766"
-    },
-    {
-     "title": "접수마감 [ABL생명] 계리분석팀 경력직 채용 2026.10.07 ~ 2026.10.28 23:59 수시 일반채용 경력 (새 ",
-     "url": "https://abl.recruiter.co.kr/career/jobs/130686"
-    },
-    {
-     "title": "접수마감 [ABL생명] 총무지원팀 계약직 채용 2026.09.10 ~ 2026.09.28 23:59 수시 일반채용 경력 (새 ",
-     "url": "https://abl.recruiter.co.kr/career/jobs/128154"
-    },
-    {
-     "title": "접수마감 [ABL생명] 상품본부 경력직 채용 2026.09.01 ~ 2026.09.28 23:59 수시 일반채용 경력 (새 창",
-     "url": "https://abl.recruiter.co.kr/career/jobs/126990"
     }
    ],
    "filtered": {
@@ -2340,20 +2311,6 @@
    "first_seen": "2026-10-23"
   },
   {
-   "id": "36e773bdb19ece53",
-   "company": "EY한영",
-   "title": "접수중 감사부문 Data Analytics – IT Specialist 인턴 D-7 2026.10.14 ~ 2026.10.22 23:59 수시 일반채용 인턴",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131232",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-10-22",
-   "has_detail": true,
-   "first_seen": "2026-10-15"
-  },
-  {
    "id": "48d9972d22b573a0",
    "company": "EY한영",
    "title": "접수중 감사부문 ESG분야 경영 컨설턴트 [경력] D-1 2026.10.16 ~ 2026.11.01 23:59 수시 일반채용 경력",
@@ -2886,20 +2843,6 @@
    "first_seen": "2026-11-17"
   },
   {
-   "id": "fddf5da906699e81",
-   "company": "EY한영",
-   "title": "접수중 전략·재무자문본부 Infrastructure Deal Advisory Service 경력직 D-11 2026.09.29 ~ 2026.10.11 23:59 수시 일반채용 경력",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/129843",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-11 마감으로 오늘(2026-10-12) 기준 경과",
-   "deadline": "2026-10-11",
-   "has_detail": true,
-   "first_seen": "2026-09-30"
-  },
-  {
    "id": "de028114716cd2a9",
    "company": "EY한영",
    "title": "접수중 전략·재무자문부문 Deal1팀 단기 인턴 D-5 2026.12.01 ~ 2026.12.06 00:00 수시 일반채용 인턴 (새 창)",
@@ -3066,20 +3009,6 @@
    "deadline": "2026-12-08",
    "has_detail": true,
    "first_seen": "2026-12-04"
-  },
-  {
-   "id": "b9e2da642e8e5801",
-   "company": "EY한영",
-   "title": "접수중 컨설팅부문 Digital Transformation 컨설팅 인턴 D-5 2026.10.19 ~ 2026.10.25 23:59 수시 일반채용 인턴",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131605",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-10-25",
-   "has_detail": true,
-   "first_seen": "2026-10-20"
   },
   {
    "id": "7dcfbd367920dfcb",
@@ -3528,146 +3457,6 @@
    "deadline": "2026-12-04",
    "has_detail": true,
    "first_seen": "2026-11-27"
-  },
-  {
-   "id": "207c83a018df6a11",
-   "company": "KB손보",
-   "title": "[KB손해보험] 2025년 자동차SIU부 조사팀장 경력사원 공개채용",
-   "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=237343",
-   "source_key": "kbinsure",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-01-31 마감으로 오늘(2026-08-30) 기준 경과",
-   "deadline": "2026-01-31",
-   "has_detail": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "12609339b58bb05a",
-   "company": "KB손보",
-   "title": "[KB손해보험] 2025년 하반기 6급 신입사원 공개채용",
-   "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=230041",
-   "source_key": "kbinsure",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2025-10-12",
-   "has_detail": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "1ea18bc0259d249d",
-   "company": "KB손보",
-   "title": "[KB손해보험] 2025년 하반기 장기보험보상본부 사의 공개 채용",
-   "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=234961",
-   "source_key": "kbinsure",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-03-08 마감으로 오늘(2026-08-30) 기준 경과",
-   "deadline": "2026-03-08",
-   "has_detail": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "d3a4199f2449a0c0",
-   "company": "KB손보",
-   "title": "[KB손해보험] 2026년 AI디지털혁신 및 다이렉트마케팅 경력사원 공개채용",
-   "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=245738",
-   "source_key": "kbinsure",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-03-08 마감으로 오늘(2026-08-30) 기준 경과",
-   "deadline": "2026-03-08",
-   "has_detail": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "aeeb0fcb716b9fdf",
-   "company": "KB손보",
-   "title": "[KB손해보험] 2026년 상반기 6급 신입사원 공개채용",
-   "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=244508",
-   "source_key": "kbinsure",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-03-02",
-   "has_detail": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "c5b468ff0a3b69c0",
-   "company": "KB손보",
-   "title": "[KB손해보험] 2026년 자동차SIU부 경력사원 공개채용",
-   "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=262627",
-   "source_key": "kbinsure",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-08-31 마감으로 오늘(2026-09-01) 기준 경과",
-   "deadline": "2026-08-31",
-   "has_detail": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "a03da71a18eb06f2",
-   "company": "KB손보",
-   "title": "[KB손해보험] 2026년 자동차상품파트 경력사원 공개채용",
-   "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=252767",
-   "source_key": "kbinsure",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-05-10 마감으로 오늘(2026-08-30) 기준 경과",
-   "deadline": "2026-05-10",
-   "has_detail": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "53c796a6e6788a15",
-   "company": "KB손보",
-   "title": "[KB손해보험] 2026년 정보보호파트 경력사원 공개채용",
-   "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=242007",
-   "source_key": "kbinsure",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-02-06 마감으로 오늘(2026-08-30) 기준 경과",
-   "deadline": "2026-02-06",
-   "has_detail": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "4932e79e36f1255e",
-   "company": "KB손보",
-   "title": "[KB손해보험] 2026년 하반기 AI, 자동차상품 전문 경력사원 공개채용",
-   "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=260475",
-   "source_key": "kbinsure",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-07-26 마감으로 오늘(2026-08-30) 기준 경과",
-   "deadline": "2026-07-26",
-   "has_detail": false,
-   "first_seen": "2026-08-30"
-  },
-  {
-   "id": "bb16aaa1cfa03d6b",
-   "company": "KB손보",
-   "title": "[KB손해보험] 본사 CS강사 경력사원 공개채용",
-   "url": "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=236246",
-   "source_key": "kbinsure",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2025-12-20 마감으로 오늘(2026-08-30) 기준 경과",
-   "deadline": "2025-12-20",
-   "has_detail": false,
-   "first_seen": "2026-08-30"
   },
   {
    "id": "aff3e555840d2f6c",
