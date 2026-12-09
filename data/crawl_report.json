@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08 17:01",
+ "generated_at": "2026-12-09 16:30",
  "summary": {
-  "crawled_total": 246,
+  "crawled_total": 250,
   "passed": 0,
-  "waiting": 17,
+  "waiting": 19,
   "excluded_notjob": 0,
-  "excluded_employment": 3,
-  "excluded_expired": 1,
+  "excluded_employment": 0,
+  "excluded_expired": 2,
   "excluded_ai": 0
  },
  "sources": [
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 476083,
+    "browser_html_len": 475183,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -428,8 +428,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 1,
-   "detail_ok": 1,
+   "new_found": 0,
+   "detail_ok": 0,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -447,7 +447,7 @@
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/136419"
     },
     {
-     "title": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (11월) 수시 26.11.25~26.12.08 23:59 D-Day (새",
+     "title": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (11월) 수시 26.11.25~26.12.08 23:59 마감 (새 창)",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/135477"
     },
     {
@@ -473,8 +473,8 @@
    ],
    "filtered": {
     "notjob": 0,
-    "employment": 1,
-    "expired": 0
+    "employment": 0,
+    "expired": 1
    }
   },
   {
@@ -848,7 +848,7 @@
     "requests_anchor_count": 93,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59107,
+    "browser_html_len": 59112,
     "browser_anchor_count": 121,
     "unique_links_sample": [
      {
@@ -974,8 +974,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 2,
-   "detail_ok": 2,
+   "new_found": 4,
+   "detail_ok": 4,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -985,41 +985,41 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 세무부문 통합세무팀 D-Day 2026.12.01 ~ 2026.12.08 23:59 수시 일반채용 신입/경력 (새 창)",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/130610"
-    },
-    {
-     "title": "접수중 컨설팅부문 AI 서비스 기획 및 Workflow구현 컨설턴트 D-Day 2026.11.24 ~ 2026.12.08 23",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131296"
-    },
-    {
-     "title": "접수중 컨설팅부문 내부감사 공인회계사 경력직 채용 D-Day 2026.11.24 ~ 2026.12.08 23:59 수시 일반채",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131297"
-    },
-    {
-     "title": "접수중 컨설팅부문 Digital Innovation 본부 CRG팀 인턴 D-Day 2026.11.30 ~ 2026.12.08 ",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136108"
-    },
-    {
-     "title": "접수중 감사부문 포렌식팀 인턴(전환형) D-1 2026.12.02 ~ 2026.12.09 23:59 수시 일반채용 인턴 (새 ",
+     "title": "접수중 감사부문 포렌식팀 인턴(전환형) D-Day 2026.12.02 ~ 2026.12.09 23:59 수시 일반채용 인턴 (",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131142"
     },
     {
-     "title": "접수중 전략·재무자문부문 NPL(대출채권)팀 경력직 D-2 2026.11.30 ~ 2026.12.10 00:00 수시 일반채용",
+     "title": "접수중 전략·재무자문부문 NPL(대출채권)팀 경력직 D-1 2026.11.30 ~ 2026.12.10 00:00 수시 일반채용",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136061"
     },
     {
-     "title": "접수중 세무부문 FY26 연말정산 인턴 D-2 2026.12.03 ~ 2026.12.10 10:00 수시 일반채용 인턴 (새 ",
+     "title": "접수중 세무부문 FY26 연말정산 인턴 D-1 2026.12.03 ~ 2026.12.10 10:00 수시 일반채용 인턴 (새 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136460"
     },
     {
-     "title": "접수중 EY-Parthenon 전략 컨설턴트 경력직 (Strategy & Growth / M&A) D-2 2026.11.24 ",
+     "title": "접수중 EY-Parthenon 전략 컨설턴트 경력직 (Strategy & Growth / M&A) D-1 2026.11.24 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135469"
+    },
+    {
+     "title": "접수중 금융컨설팅본부 비즈니스 전략 컨설팅 인턴 D-1 2026.12.04 ~ 2026.12.10 23:59 수시 일반채용 인",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136659"
+    },
+    {
+     "title": "접수중 세무부문 개인소득 세무자문 인턴 D-2 2026.12.07 ~ 2026.12.11 10:00 수시 일반채용 신입 (새 ",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136784"
+    },
+    {
+     "title": "접수중 전략·재무자문부문 IT M&A & Transformation Consultant D-4 2026.12.02 ~ 2026",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136317"
+    },
+    {
+     "title": "접수중 금융감사본부 보험계리 [경력] D-7 2026.12.02 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136333"
     }
    ],
    "filtered": {
     "notjob": 0,
-    "employment": 2,
+    "employment": 0,
     "expired": 1
    }
   },
@@ -1090,7 +1090,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 30287,
+    "browser_html_len": 30286,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1175,7 +1175,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 181104,
+    "browser_html_len": 181057,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1268,7 +1268,7 @@
    "sample_links": [],
    "probe": {
     "requests_status": null,
-    "requests_error": "요청 실패: ConnectionError",
+    "requests_error": "타임아웃",
     "requests_html_len": 0,
     "requests_anchor_count": 0,
     "browser_ok": true,
@@ -1987,10 +1987,10 @@
    "title": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (11월) 수시 26.11.25~26.12.08 23:59 D-13 (새 창)",
    "url": "https://dbgroup.recruiter.co.kr/career/jobs/135477",
    "source_key": "dbgroup",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 2026-12-08 마감으로 오늘(2026-12-09) 기준 경과",
    "deadline": "2026-12-08",
    "has_detail": false,
    "first_seen": "2026-11-25"
@@ -2528,6 +2528,20 @@
    "first_seen": "2026-10-23"
   },
   {
+   "id": "1518462803f54321",
+   "company": "EY한영",
+   "title": "접수중 금융감사본부 보험계리 [경력] D-7 2026.12.02 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136333",
+   "source_key": "eycareers_kr",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "2026-12-16",
+   "has_detail": true,
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "059d882588b5675c",
    "company": "EY한영",
    "title": "접수중 금융감사부문 IT 시스템 및 규제 프로젝트 인턴 D-8 2026.11.18 ~ 2026.11.26 23:59 수시 일반채용 인턴 (새 창)",
@@ -2582,6 +2596,20 @@
    "deadline": "2026-12-07",
    "has_detail": true,
    "first_seen": "2026-12-04"
+  },
+  {
+   "id": "3bf679b61fad9f4c",
+   "company": "EY한영",
+   "title": "접수중 금융컨설팅본부 AI&Data팀 컨설턴트 경력직 D-7 2026.12.07 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136845",
+   "source_key": "eycareers_kr",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "2026-12-16",
+   "has_detail": true,
+   "first_seen": "2026-12-09"
   },
   {
    "id": "9b2fb4bf3318518c",
@@ -3004,6 +3032,20 @@
    "first_seen": "2026-11-30"
   },
   {
+   "id": "f9a189d17a33d8e2",
+   "company": "EY한영",
+   "title": "접수중 전략·재무자문부문 IT M&A & Transformation Consultant D-4 2026.12.02 ~ 2026.12.13 23:59 수시 일반채용 경력 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136317",
+   "source_key": "eycareers_kr",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "2026-12-13",
+   "has_detail": true,
+   "first_seen": "2026-12-09"
+  },
+  {
    "id": "d005bea7f8b0e14e",
    "company": "EY한영",
    "title": "접수중 전략·재무자문부문 NPL(대출채권)팀 경력직 D-3 2026.11.30 ~ 2026.12.10 00:00 수시 일반채용 경력 (새 창)",
@@ -3051,10 +3093,10 @@
    "title": "접수중 컨설팅부문 AI 서비스 기획 및 Workflow구현 컨설턴트 D-4 2026.11.24 ~ 2026.12.08 23:59 수시 일반채용 경력 (새 창)",
    "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131296",
    "source_key": "eycareers_kr",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 2026-12-08 마감으로 오늘(2026-12-09) 기준 경과",
    "deadline": "2026-12-08",
    "has_detail": true,
    "first_seen": "2026-12-04"
@@ -3142,6 +3184,20 @@
    "deadline": "2026-09-02",
    "has_detail": true,
    "first_seen": "2026-08-30"
+  },
+  {
+   "id": "4b7001b09d2a3f8f",
+   "company": "EY한영",
+   "title": "접수중 컨설팅부문 SC&O 경영관리 전문 컨설턴트 경력직 D-11 2026.12.04 ~ 2026.12.20 00:00 수시 일반채용 경력 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136699",
+   "source_key": "eycareers_kr",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "2026-12-20",
+   "has_detail": true,
+   "first_seen": "2026-12-09"
   },
   {
    "id": "8d2e5288428afdad",
