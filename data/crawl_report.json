@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09 16:30",
+ "generated_at": "2026-12-10 20:06",
  "summary": {
-  "crawled_total": 250,
+  "crawled_total": 248,
   "passed": 0,
-  "waiting": 19,
+  "waiting": 23,
   "excluded_notjob": 0,
   "excluded_employment": 0,
-  "excluded_expired": 2,
+  "excluded_expired": 0,
   "excluded_ai": 0
  },
  "sources": [
@@ -28,7 +28,7 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 91개 있으나 패턴에 맞는 것 0개",
+   "note": "link_include 패턴 불일치 — 링크는 92개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
@@ -37,8 +37,8 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 52712,
-    "browser_anchor_count": 91,
+    "browser_html_len": 54239,
+    "browser_anchor_count": 92,
     "unique_links_sample": [
      {
       "text": "삼성",
@@ -145,7 +145,7 @@
     "link_include": [
      "https://www.samsungcareers.com/hr/?no="
     ],
-    "verdict": "link_include 패턴 불일치 — 링크는 91개 있으나 패턴에 맞는 것 0개"
+    "verdict": "link_include 패턴 불일치 — 링크는 92개 있으나 패턴에 맞는 것 0개"
    },
    "filtered": {
     "notjob": 0,
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 475183,
+    "browser_html_len": 474277,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -428,16 +428,20 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 0,
+   "new_found": 1,
    "detail_ok": 0,
-   "detail_failed": 0,
+   "detail_failed": 1,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "",
+   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
    "sample_links": [
+    {
+     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-10 (새 창)",
+     "url": "https://dbgroup.recruiter.co.kr/career/jobs/137101"
+    },
     {
      "title": "공채 일반채용 신입 [DB증권] 2026년 업무직 신입 채용연계형 인턴사원 모집 공채 26.12.08~26.12.17 23:5",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/136858"
@@ -465,16 +469,12 @@
     {
      "title": "특별채용 일반채용 신입 [DB하이텍] 2026년 서강대학교 반도체 인력양성 Course 모집 특별채용 26.11.11~26.1",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/134086"
-    },
-    {
-     "title": "수시 일반채용 경력 [DB글로벌칩] 경력사원 공개채용 (11월) 수시 26.11.02~26.11.16 23:59 마감 (새 창",
-     "url": "https://dbgroup.recruiter.co.kr/career/jobs/133125"
     }
    ],
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 1
+    "expired": 0
    }
   },
   {
@@ -495,72 +495,23 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 17개 있으나 패턴에 맞는 것 0개",
+   "note": "페이지는 열렸으나 링크(<a>)가 0개 — 목록을 JS로 그리는데 대기 시간이 부족하거나 로그인이 필요할 수 있음",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 16146,
-    "requests_anchor_count": 17,
+    "requests_html_len": 346,
+    "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 17830,
-    "browser_anchor_count": 17,
-    "unique_links_sample": [
-     {
-      "text": "",
-      "url": "https://recruit.meritzfire.com/new/main.do"
-     },
-     {
-      "text": "성장스토리",
-      "url": "https://recruit.meritzfire.com/new/company/company01.do"
-     },
-     {
-      "text": "복리후생",
-      "url": "https://recruit.meritzfire.com/new/company/company02.do"
-     },
-     {
-      "text": "오피스",
-      "url": "https://recruit.meritzfire.com/new/company/company03.do?idx=all"
-     },
-     {
-      "text": "채용공고",
-      "url": "https://recruit.meritzfire.com/new/job/noticeList.do"
-     },
-     {
-      "text": "채용절차",
-      "url": "https://recruit.meritzfire.com/new/job/noticeProcess.do"
-     },
-     {
-      "text": "FAQ",
-      "url": "https://recruit.meritzfire.com/new/job/faq.do"
-     },
-     {
-      "text": "인터뷰",
-      "url": "https://recruit.meritzfire.com/new/people/interview.do"
-     },
-     {
-      "text": "기업문화",
-      "url": "https://recruit.meritzfire.com/new/culture/culture.do"
-     },
-     {
-      "text": "인재Pool",
-      "url": "https://recruit.meritzfire.com/new/job/poolWrite.do"
-     },
-     {
-      "text": "로그인",
-      "url": "https://recruit.meritzfire.com/new/common/login.do"
-     },
-     {
-      "text": "meritz_recruit@meritz.co.kr",
-      "url": "mailto:meritz_recruit@meritz.co.kr"
-     }
-    ],
+    "browser_html_len": 379,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
     "matched_by_pattern": 0,
     "link_include": [
      "https://recruit.meritzfire.com/new/job/noticeView.do"
     ],
-    "verdict": "link_include 패턴 불일치 — 링크는 17개 있으나 패턴에 맞는 것 0개"
+    "verdict": "페이지는 열렸으나 링크(<a>)가 0개 — 목록을 JS로 그리는데 대기 시간이 부족하거나 로그인이 필요할 수 있음"
    },
    "filtered": {
     "notjob": 0,
@@ -626,7 +577,7 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 24076,
+    "requests_html_len": 24119,
     "requests_anchor_count": 1,
     "browser_ok": true,
     "browser_error": "",
@@ -772,8 +723,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 37,
-   "new_found": 0,
-   "detail_ok": 0,
+   "new_found": 1,
+   "detail_ok": 1,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -782,6 +733,10 @@
    "error": "",
    "note": "",
    "sample_links": [
+    {
+     "title": "Deals Cross - border CF팀 일본 M&A 전문 인력 경력직 채용",
+     "url": "https://www.pwc.com/kr/ko/career/experienced/r261210.html"
+    },
     {
      "title": "Risk Assurance 본부 Cybersecurity 경력직 채용",
      "url": "https://www.pwc.com/kr/ko/career/experienced/r261204.html"
@@ -809,10 +764,6 @@
     {
      "title": "AX Node Product Design Engineer 채용",
      "url": "https://www.pwc.com/kr/ko/career/experienced/r261116-3.html"
-    },
-    {
-     "title": "AX Node Backend Engineer (AI-Native Application & Platform) 채용",
-     "url": "https://www.pwc.com/kr/ko/career/experienced/r261116-2.html"
     }
    ],
    "filtered": {
@@ -848,7 +799,7 @@
     "requests_anchor_count": 93,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59112,
+    "browser_html_len": 59114,
     "browser_anchor_count": 121,
     "unique_links_sample": [
      {
@@ -974,8 +925,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 4,
-   "detail_ok": 4,
+   "new_found": 1,
+   "detail_ok": 1,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -985,42 +936,42 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 감사부문 포렌식팀 인턴(전환형) D-Day 2026.12.02 ~ 2026.12.09 23:59 수시 일반채용 인턴 (",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131142"
-    },
-    {
-     "title": "접수중 전략·재무자문부문 NPL(대출채권)팀 경력직 D-1 2026.11.30 ~ 2026.12.10 00:00 수시 일반채용",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136061"
-    },
-    {
-     "title": "접수중 세무부문 FY26 연말정산 인턴 D-1 2026.12.03 ~ 2026.12.10 10:00 수시 일반채용 인턴 (새 ",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136460"
-    },
-    {
-     "title": "접수중 EY-Parthenon 전략 컨설턴트 경력직 (Strategy & Growth / M&A) D-1 2026.11.24 ",
+     "title": "접수중 EY-Parthenon 전략 컨설턴트 경력직 (Strategy & Growth / M&A) D-Day 2026.11.2",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135469"
     },
     {
-     "title": "접수중 금융컨설팅본부 비즈니스 전략 컨설팅 인턴 D-1 2026.12.04 ~ 2026.12.10 23:59 수시 일반채용 인",
+     "title": "접수중 금융컨설팅본부 비즈니스 전략 컨설팅 인턴 D-Day 2026.12.04 ~ 2026.12.10 23:59 수시 일반채용",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136659"
     },
     {
-     "title": "접수중 세무부문 개인소득 세무자문 인턴 D-2 2026.12.07 ~ 2026.12.11 10:00 수시 일반채용 신입 (새 ",
+     "title": "접수중 세무부문 개인소득 세무자문 인턴 D-1 2026.12.07 ~ 2026.12.11 10:00 수시 일반채용 신입 (새 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136784"
     },
     {
-     "title": "접수중 전략·재무자문부문 IT M&A & Transformation Consultant D-4 2026.12.02 ~ 2026",
+     "title": "접수중 전략·재무자문부문 IT M&A & Transformation Consultant D-3 2026.12.02 ~ 2026",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136317"
     },
     {
-     "title": "접수중 금융감사본부 보험계리 [경력] D-7 2026.12.02 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창",
+     "title": "접수중 금융감사본부 보험계리 [경력] D-6 2026.12.02 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136333"
+    },
+    {
+     "title": "접수중 금융컨설팅본부 AI&Data팀 컨설턴트 경력직 D-6 2026.12.07 ~ 2026.12.16 23:59 수시 일반채",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136845"
+    },
+    {
+     "title": "접수중 컨설팅부문 SC&O 경영관리 전문 컨설턴트 경력직 D-10 2026.12.04 ~ 2026.12.20 00:00 수시 ",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136699"
+    },
+    {
+     "title": "접수중 감사부문 Forensic & Integrity Services [경력] D-10 2026.10.30 ~ 2026.12.",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/126676"
     }
    ],
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 1
+    "expired": 0
    }
   },
   {
@@ -1090,7 +1041,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 30286,
+    "browser_html_len": 30266,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1157,33 +1108,22 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 0,
-   "new_found": 0,
-   "detail_ok": 0,
+   "links_found": 1,
+   "new_found": 1,
+   "detail_ok": 1,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "페이지는 열렸으나 링크(<a>)가 0개 — 목록을 JS로 그리는데 대기 시간이 부족하거나 로그인이 필요할 수 있음",
-   "sample_links": [],
-   "probe": {
-    "requests_status": 200,
-    "requests_error": "",
-    "requests_html_len": 211021,
-    "requests_anchor_count": 0,
-    "browser_ok": true,
-    "browser_error": "",
-    "browser_html_len": 181057,
-    "browser_anchor_count": 0,
-    "unique_links_sample": [],
-    "matched_by_pattern": 0,
-    "link_include": [
-     "https://miraeassetlife.ninehire.site/job_posting/"
-    ],
-    "verdict": "페이지는 열렸으나 링크(<a>)가 0개 — 목록을 JS로 그리는데 대기 시간이 부족하거나 로그인이 필요할 수 있음"
-   },
+   "note": "",
+   "sample_links": [
+    {
+     "title": "[미래에셋생명] 2027 상반기 경력사원 채용 (정보보호원) 12월 23일 오전 9시 마감 정보보호팀 IT 정보보호 경력 3년",
+     "url": "https://miraeassetlife.ninehire.site/job_posting/Diu3jm7i"
+    }
+   ],
    "filtered": {
     "notjob": 0,
     "employment": 0,
@@ -1268,7 +1208,7 @@
    "sample_links": [],
    "probe": {
     "requests_status": null,
-    "requests_error": "타임아웃",
+    "requests_error": "요청 실패: ConnectionError",
     "requests_html_len": 0,
     "requests_anchor_count": 0,
     "browser_ok": true,
@@ -1996,6 +1936,20 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "5cc7ff300e1183ff",
+   "company": "DB그룹",
+   "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-10 (새 창)",
+   "url": "https://dbgroup.recruiter.co.kr/career/jobs/137101",
+   "source_key": "dbgroup",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "2026-12-20",
+   "has_detail": false,
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "94a2443be49b4deb",
    "company": "DB그룹",
    "title": "수시 일반채용 분야별 상이 [DB글로벌칩] 경력사원 및 인턴 공개채용 (12월) 수시 26.12.03~26.12.16 23:59 D-12 (새 창)",
@@ -2444,20 +2398,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "id": "fab50085eb87f7c7",
-   "company": "EY한영",
-   "title": "접수중 감사부문 리스크관리 지원 단기 인턴(3개월) D-3 2026.10.20 ~ 2026.10.26 10:00 수시 일반채용 인턴",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131812",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-10-26",
-   "has_detail": true,
-   "first_seen": "2026-10-23"
-  },
-  {
    "id": "93d4d5db2dd67039",
    "company": "EY한영",
    "title": "접수중 감사부문 포렌식팀 인턴(전환형) D-5 2026.10.13 ~ 2026.10.19 10:00 수시 일반채용 인턴",
@@ -2526,6 +2466,20 @@
    "deadline": "2026-10-26",
    "has_detail": true,
    "first_seen": "2026-10-23"
+  },
+  {
+   "id": "318bc1e096111feb",
+   "company": "EY한영",
+   "title": "접수중 금융감사본부 공인회계사 [경력] D-12 2026.12.10 ~ 2026.12.22 23:59 수시 일반채용 경력 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137145",
+   "source_key": "eycareers_kr",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "2026-12-22",
+   "has_detail": true,
+   "first_seen": "2026-12-10"
   },
   {
    "id": "1518462803f54321",
@@ -2652,20 +2606,6 @@
    "deadline": "2026-12-06",
    "has_detail": true,
    "first_seen": "2026-12-03"
-  },
-  {
-   "id": "e1abbd0f3c95abf6",
-   "company": "EY한영",
-   "title": "접수중 금융컨설팅본부 IT컨설팅 (AXIS팀) 경력직 D-6 2026.10.14 ~ 2026.10.25 23:59 수시 일반채용 경력",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131261",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-25 마감으로 오늘(2026-10-26) 기준 경과",
-   "deadline": "2026-10-25",
-   "has_detail": true,
-   "first_seen": "2026-10-19"
   },
   {
    "id": "b5ceacac44224d38",
@@ -2850,20 +2790,6 @@
    "first_seen": "2026-11-06"
   },
   {
-   "id": "c8917929757fd756",
-   "company": "EY한영",
-   "title": "접수중 세무부문 백앤드 개발자 (경력) D-6 2026.10.14 ~ 2026.10.25 23:59 수시 일반채용 경력",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131273",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-25 마감으로 오늘(2026-10-26) 기준 경과",
-   "deadline": "2026-10-25",
-   "has_detail": true,
-   "first_seen": "2026-10-19"
-  },
-  {
    "id": "5a4ddff2c149f9b9",
    "company": "EY한영",
    "title": "접수중 세무부문 복합조세팀 경력 D-11 2026.11.11 ~ 2026.11.23 10:00 수시 일반채용 경력 (새 창)",
@@ -2904,34 +2830,6 @@
    "deadline": "2026-10-19",
    "has_detail": true,
    "first_seen": "2026-10-08"
-  },
-  {
-   "id": "7bbe71142d2b7e02",
-   "company": "EY한영",
-   "title": "접수중 세무부문 풀스택 개발자 (경력) D-6 2026.10.14 ~ 2026.10.25 23:59 수시 일반채용 경력",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131267",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-25 마감으로 오늘(2026-10-26) 기준 경과",
-   "deadline": "2026-10-25",
-   "has_detail": true,
-   "first_seen": "2026-10-19"
-  },
-  {
-   "id": "dce0efcdaaa4b790",
-   "company": "EY한영",
-   "title": "접수중 세무부문 프론트앤드 개발자 (경력) D-6 2026.10.14 ~ 2026.10.25 23:59 수시 일반채용 경력",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131276",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-25 마감으로 오늘(2026-10-26) 기준 경과",
-   "deadline": "2026-10-25",
-   "has_detail": true,
-   "first_seen": "2026-10-19"
   },
   {
    "id": "a3f9ae9259a658b3",
@@ -3732,6 +3630,20 @@
    "first_seen": "2026-09-11"
   },
   {
+   "id": "c9304775ada9af85",
+   "company": "PwC삼일",
+   "title": "Deals Cross - border CF팀 일본 M&A 전문 인력 경력직 채용",
+   "url": "https://www.pwc.com/kr/ko/career/experienced/r261210.html",
+   "source_key": "pwc",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "2027-01-31",
+   "has_detail": true,
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "be613e840fff77a3",
    "company": "PwC삼일",
    "title": "Deals Cross-border CF팀 경력직 채용",
@@ -4320,20 +4232,6 @@
    "first_seen": "2026-08-30"
   },
   {
-   "id": "295e2ee7c84956b5",
-   "company": "메트라이프",
-   "title": "Accounting Professional(1-YearContract)",
-   "url": "https://www.metlifecareers.com/ko_KR/ml/JobDetail/Accounting-Professional-Contract/20729",
-   "source_key": "metlifecareers",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 본문 앞부분에서 '계약직' 발견 (경력/정규직 표현 없음)",
-   "deadline": "",
-   "has_detail": true,
-   "first_seen": "2026-09-19"
-  },
-  {
    "id": "157896f11a73b144",
    "company": "메트라이프",
    "title": "Actuarial Analyst - Modeling",
@@ -4500,6 +4398,20 @@
    "deadline": "2026-11-17",
    "has_detail": true,
    "first_seen": "2026-11-12"
+  },
+  {
+   "id": "33f829db86936e8e",
+   "company": "미래에셋생명",
+   "title": "[미래에셋생명] 2027 상반기 경력사원 채용 (정보보호원) 12월 23일 오전 9시 마감 정보보호팀 IT 정보보호 경력 3년 이상 정규직 미래에셋생명 본사",
+   "url": "https://miraeassetlife.ninehire.site/job_posting/Diu3jm7i",
+   "source_key": "miraeassetlife",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "2026-12-23",
+   "has_detail": true,
+   "first_seen": "2026-12-10"
   },
   {
    "id": "c4f7e53f074bd667",
