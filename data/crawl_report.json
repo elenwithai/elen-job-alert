@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10 20:06",
+ "generated_at": "2026-12-11 20:58",
  "summary": {
-  "crawled_total": 248,
+  "crawled_total": 252,
   "passed": 0,
   "waiting": 23,
   "excluded_notjob": 0,
-  "excluded_employment": 0,
-  "excluded_expired": 0,
+  "excluded_employment": 3,
+  "excluded_expired": 3,
   "excluded_ai": 0
  },
  "sources": [
@@ -28,7 +28,7 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 92개 있으나 패턴에 맞는 것 0개",
+   "note": "link_include 패턴 불일치 — 링크는 93개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
@@ -37,8 +37,8 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 54239,
-    "browser_anchor_count": 92,
+    "browser_html_len": 55584,
+    "browser_anchor_count": 93,
     "unique_links_sample": [
      {
       "text": "삼성",
@@ -145,7 +145,7 @@
     "link_include": [
      "https://www.samsungcareers.com/hr/?no="
     ],
-    "verdict": "link_include 패턴 불일치 — 링크는 92개 있으나 패턴에 맞는 것 0개"
+    "verdict": "link_include 패턴 불일치 — 링크는 93개 있으나 패턴에 맞는 것 0개"
    },
    "filtered": {
     "notjob": 0,
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 474277,
+    "browser_html_len": 472415,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -439,7 +439,11 @@
    "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
    "sample_links": [
     {
-     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-10 (새 창)",
+     "title": "수시 일반채용 신입 [DB생명] 2026년 하반기 경력사원(IT보안, 디지털마케팅) 채용 수시 26.12.11~26.12.24",
+     "url": "https://dbgroup.recruiter.co.kr/career/jobs/137205"
+    },
+    {
+     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-9 (새 창)",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/137101"
     },
     {
@@ -465,10 +469,6 @@
     {
      "title": "특별채용 일반채용 신입 [DB하이텍] 2026년 성균관대학교 반도체 인력양성 Course 모집 특별채용 26.11.11~26.",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/134089"
-    },
-    {
-     "title": "특별채용 일반채용 신입 [DB하이텍] 2026년 서강대학교 반도체 인력양성 Course 모집 특별채용 26.11.11~26.1",
-     "url": "https://dbgroup.recruiter.co.kr/career/jobs/134086"
     }
    ],
    "filtered": {
@@ -500,11 +500,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 346,
+    "requests_html_len": 345,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 379,
+    "browser_html_len": 378,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -572,80 +572,23 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 20개 있으나 패턴에 맞는 것 0개",
+   "note": "브라우저 렌더링 실패 — 렌더링 실패: TimeoutError (requests는 200)",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 24119,
+    "requests_html_len": 24076,
     "requests_anchor_count": 1,
-    "browser_ok": true,
-    "browser_error": "",
-    "browser_html_len": 47492,
-    "browser_anchor_count": 20,
-    "unique_links_sample": [
-     {
-      "text": "회사소개",
-      "url": "https://kbinsure.recruiter.co.kr/career/company"
-     },
-     {
-      "text": "CEO소개",
-      "url": "https://kbinsure.recruiter.co.kr/career/CEO"
-     },
-     {
-      "text": "수상실적",
-      "url": "https://kbinsure.recruiter.co.kr/career/premier"
-     },
-     {
-      "text": "찾아오시는 길",
-      "url": "https://kbinsure.recruiter.co.kr/career/https://www.kbinsure.co.kr/CU601040001.ec"
-     },
-     {
-      "text": "채용정보",
-      "url": "https://kbinsure.recruiter.co.kr/career/process"
-     },
-     {
-      "text": "진행 중인 채용공고",
-      "url": "https://kbinsure.recruiter.co.kr/career/job_posting"
-     },
-     {
-      "text": "채용 FAQ",
-      "url": "https://kbinsure.recruiter.co.kr/career/job_posting(1)"
-     },
-     {
-      "text": "1:1 문의 ↗",
-      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/career?viewType=QnA"
-     },
-     {
-      "text": "입사지원",
-      "url": "https://kbinsure.recruiter.co.kr/career/apply"
-     },
-     {
-      "text": "지원서 수정 ↗",
-      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/career?viewType=ResumeUpdate"
-     },
-     {
-      "text": "마이페이지 ↗",
-      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/v1/applicant/my-page/login"
-     },
-     {
-      "text": "인사제도",
-      "url": "https://kbinsure.recruiter.co.kr/career/talent"
-     },
-     {
-      "text": "인재육성",
-      "url": "https://kbinsure.recruiter.co.kr/career/talent_course"
-     },
-     {
-      "text": "복리후생",
-      "url": "https://kbinsure.recruiter.co.kr/career/welfare"
-     }
-    ],
+    "browser_ok": false,
+    "browser_error": "렌더링 실패: TimeoutError",
+    "browser_html_len": 0,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
     "matched_by_pattern": 0,
     "link_include": [
      "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn="
     ],
-    "verdict": "link_include 패턴 불일치 — 링크는 20개 있으나 패턴에 맞는 것 0개"
+    "verdict": "브라우저 렌더링 실패 — 렌더링 실패: TimeoutError (requests는 200)"
    },
    "filtered": {
     "notjob": 0,
@@ -722,9 +665,9 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 37,
-   "new_found": 1,
-   "detail_ok": 1,
+   "links_found": 39,
+   "new_found": 2,
+   "detail_ok": 2,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -733,6 +676,14 @@
    "error": "",
    "note": "",
    "sample_links": [
+    {
+     "title": "Global Sector PE advisory 경력직 채용",
+     "url": "https://www.pwc.com/kr/ko/career/experienced/r261211-1.html"
+    },
+    {
+     "title": "IT DD & IT Separation 컨설턴트 채용",
+     "url": "https://www.pwc.com/kr/ko/career/experienced/r261211.html"
+    },
     {
      "title": "Deals Cross - border CF팀 일본 M&A 전문 인력 경력직 채용",
      "url": "https://www.pwc.com/kr/ko/career/experienced/r261210.html"
@@ -756,20 +707,12 @@
     {
      "title": "Fulcrum GC(Global Coordination) 인턴 채용",
      "url": "https://www.pwc.com/kr/ko/career/experienced/r261124-2.html"
-    },
-    {
-     "title": "Energy Transition Team 에너지컨설팅 경력직 채용",
-     "url": "https://www.pwc.com/kr/ko/career/experienced/r261119.html"
-    },
-    {
-     "title": "AX Node Product Design Engineer 채용",
-     "url": "https://www.pwc.com/kr/ko/career/experienced/r261116-3.html"
     }
    ],
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 0
+    "expired": 1
    }
   },
   {
@@ -799,7 +742,7 @@
     "requests_anchor_count": 93,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59114,
+    "browser_html_len": 59107,
     "browser_anchor_count": 121,
     "unique_links_sample": [
      {
@@ -925,8 +868,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 1,
-   "detail_ok": 1,
+   "new_found": 2,
+   "detail_ok": 2,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -936,42 +879,42 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 EY-Parthenon 전략 컨설턴트 경력직 (Strategy & Growth / M&A) D-Day 2026.11.2",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135469"
+     "title": "접수중 금융감사부문 IT 시스템 및 규제 프로젝트 인턴 D-2 2026.11.18 ~ 2026.12.13 23:59 수시 일반",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134830"
     },
     {
-     "title": "접수중 금융컨설팅본부 비즈니스 전략 컨설팅 인턴 D-Day 2026.12.04 ~ 2026.12.10 23:59 수시 일반채용",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136659"
-    },
-    {
-     "title": "접수중 세무부문 개인소득 세무자문 인턴 D-1 2026.12.07 ~ 2026.12.11 10:00 수시 일반채용 신입 (새 ",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136784"
-    },
-    {
-     "title": "접수중 전략·재무자문부문 IT M&A & Transformation Consultant D-3 2026.12.02 ~ 2026",
+     "title": "접수중 전략·재무자문부문 IT M&A & Transformation Consultant D-2 2026.12.02 ~ 2026",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136317"
     },
     {
-     "title": "접수중 금융감사본부 보험계리 [경력] D-6 2026.12.02 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창",
+     "title": "접수중 금융감사본부 보험계리 [경력] D-5 2026.12.02 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136333"
     },
     {
-     "title": "접수중 금융컨설팅본부 AI&Data팀 컨설턴트 경력직 D-6 2026.12.07 ~ 2026.12.16 23:59 수시 일반채",
+     "title": "접수중 금융컨설팅본부 AI&Data팀 컨설턴트 경력직 D-5 2026.12.07 ~ 2026.12.16 23:59 수시 일반채",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136845"
     },
     {
-     "title": "접수중 컨설팅부문 SC&O 경영관리 전문 컨설턴트 경력직 D-10 2026.12.04 ~ 2026.12.20 00:00 수시 ",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136699"
+     "title": "접수중 컨설팅부문 Data Science 단기 인턴 D-5 2026.12.11 ~ 2026.12.16 23:59 수시 일반채용",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137237"
     },
     {
-     "title": "접수중 감사부문 Forensic & Integrity Services [경력] D-10 2026.10.30 ~ 2026.12.",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/126676"
+     "title": "접수중 마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴 D-6 2026.12.11 ~ 2",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134111"
+    },
+    {
+     "title": "접수중 컨설팅부문 AID팀 인턴 D-6 2026.12.11 ~ 2026.12.17 23:59 수시 일반채용 인턴 (새 창)",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137236"
+    },
+    {
+     "title": "접수중 세무부문 국내조세 전문가(시니어~) D-7 2026.12.11 ~ 2026.12.18 10:00 수시 일반채용 경력 (",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131867"
     }
    ],
    "filtered": {
     "notjob": 0,
-    "employment": 0,
-    "expired": 0
+    "employment": 2,
+    "expired": 2
    }
   },
   {
@@ -1041,7 +984,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 30266,
+    "browser_html_len": 30267,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1109,8 +1052,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 1,
-   "new_found": 1,
-   "detail_ok": 1,
+   "new_found": 0,
+   "detail_ok": 0,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -1207,10 +1150,10 @@
    "note": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
-    "requests_status": null,
-    "requests_error": "요청 실패: ConnectionError",
-    "requests_html_len": 0,
-    "requests_anchor_count": 0,
+    "requests_status": 200,
+    "requests_error": "",
+    "requests_html_len": 12787,
+    "requests_anchor_count": 4,
     "browser_ok": true,
     "browser_error": "",
     "browser_html_len": 12785,
@@ -1293,17 +1236,21 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 5,
-   "new_found": 0,
+   "links_found": 6,
+   "new_found": 1,
    "detail_ok": 0,
-   "detail_failed": 0,
+   "detail_failed": 1,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "",
+   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
    "sample_links": [
+    {
+     "title": "접수중 [ABL생명] 선임계리사지원팀/계리분석팀 인턴채용 D-9 2026.12.11 ~ 2026.12.20 23:59 수시 일",
+     "url": "https://abl.recruiter.co.kr/career/jobs/137280"
+    },
     {
      "title": "접수마감 [ABL생명] 재무회계팀 경력직 채용 2026.11.25 ~ 2026.12.06 23:59 수시 일반채용 경력 (새 ",
      "url": "https://abl.recruiter.co.kr/career/jobs/135554"
@@ -1327,7 +1274,7 @@
    ],
    "filtered": {
     "notjob": 0,
-    "employment": 0,
+    "employment": 1,
     "expired": 0
    }
   }
@@ -1430,6 +1377,20 @@
    "deadline": "2026-09-28",
    "has_detail": true,
    "first_seen": "2026-09-02"
+  },
+  {
+   "id": "af2cd533450f184b",
+   "company": "ABL생명",
+   "title": "접수중 [ABL생명] 선임계리사지원팀/계리분석팀 인턴채용 D-9 2026.12.11 ~ 2026.12.20 23:59 수시 일반채용 인턴 (새 창)",
+   "url": "https://abl.recruiter.co.kr/career/jobs/137280",
+   "source_key": "abl_recruiter",
+   "status": "제외",
+   "stage": "employment",
+   "stage_label": "3단계 고용형태",
+   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
+   "deadline": "",
+   "has_detail": false,
+   "first_seen": "2026-12-11"
   },
   {
    "id": "2e375b542f1a3f87",
@@ -1964,6 +1925,20 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "f4cb8ea15a138e72",
+   "company": "DB그룹",
+   "title": "수시 일반채용 신입 [DB생명] 2026년 하반기 경력사원(IT보안, 디지털마케팅) 채용 수시 26.12.11~26.12.24 23:59 D-13 (새 창)",
+   "url": "https://dbgroup.recruiter.co.kr/career/jobs/137205",
+   "source_key": "dbgroup",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "2026-12-24",
+   "has_detail": false,
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "abd8f82ab4a4fcbb",
    "company": "DB그룹",
    "title": "수시 일반채용 신입 [DB생명] IFRS 모델링 및 검증 단기계약직 모집 수시 26.10.02~26.10.11 23:59 D-9",
@@ -2277,10 +2252,10 @@
    "title": "접수중 EY-Parthenon 전략 컨설턴트 경력직 (Strategy & Growth / M&A) D-15 2026.11.24 ~ 2026.12.10 23:59 수시 일반채용 경력 (새 창)",
    "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/135469",
    "source_key": "eycareers_kr",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 2026-12-10 마감으로 오늘(2026-12-11) 기준 경과",
    "deadline": "2026-12-10",
    "has_detail": true,
    "first_seen": "2026-11-25"
@@ -2298,34 +2273,6 @@
    "deadline": "2026-10-31",
    "has_detail": true,
    "first_seen": "2026-10-31"
-  },
-  {
-   "id": "203e713eb835874b",
-   "company": "EY한영",
-   "title": "접수중 EY한영 산업연구원(EY Insight Center) (경력) D-12 2026.10.13 ~ 2026.10.26 23:59 수시 일반채용 신입",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131058",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-26 마감으로 오늘(2026-10-27) 기준 경과",
-   "deadline": "2026-10-26",
-   "has_detail": true,
-   "first_seen": "2026-10-14"
-  },
-  {
-   "id": "92b9b5e002048629",
-   "company": "EY한영",
-   "title": "접수중 FP&A (Financial Planning & Analysis) [경력/리더급] D-2 2026.10.20 ~ 2026.10.25 23:59 수시 일반채용 신입",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131744",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-25 마감으로 오늘(2026-10-26) 기준 경과",
-   "deadline": "2026-10-25",
-   "has_detail": true,
-   "first_seen": "2026-10-23"
   },
   {
    "id": "48d9972d22b573a0",
@@ -2949,10 +2896,10 @@
    "title": "접수중 전략·재무자문부문 NPL(대출채권)팀 경력직 D-3 2026.11.30 ~ 2026.12.10 00:00 수시 일반채용 경력 (새 창)",
    "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136061",
    "source_key": "eycareers_kr",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 2026-12-10 마감으로 오늘(2026-12-11) 기준 경과",
    "deadline": "2026-12-10",
    "has_detail": true,
    "first_seen": "2026-12-07"
@@ -3000,6 +2947,20 @@
    "first_seen": "2026-12-04"
   },
   {
+   "id": "bb30ec728d6f9382",
+   "company": "EY한영",
+   "title": "접수중 컨설팅부문 AID팀 인턴 D-6 2026.12.11 ~ 2026.12.17 23:59 수시 일반채용 인턴 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137236",
+   "source_key": "eycareers_kr",
+   "status": "제외",
+   "stage": "employment",
+   "stage_label": "3단계 고용형태",
+   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
+   "deadline": "2026-12-17",
+   "has_detail": true,
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "eec67c4fee104e4e",
    "company": "EY한영",
    "title": "접수중 컨설팅부문 Cyber Security 경력직 컨설턴트 2026.08.19 ~ 영입 종료 시 수시 일반채용 경력 (새 창)",
@@ -3012,6 +2973,20 @@
    "deadline": "",
    "has_detail": true,
    "first_seen": "2026-11-12"
+  },
+  {
+   "id": "43cbd5e3af9d3819",
+   "company": "EY한영",
+   "title": "접수중 컨설팅부문 Data Science 단기 인턴 D-5 2026.12.11 ~ 2026.12.16 23:59 수시 일반채용 인턴 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137237",
+   "source_key": "eycareers_kr",
+   "status": "제외",
+   "stage": "employment",
+   "stage_label": "3단계 고용형태",
+   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
+   "deadline": "2026-12-16",
+   "has_detail": true,
+   "first_seen": "2026-12-11"
   },
   {
    "id": "902cb4ce099d054c",
@@ -3784,6 +3759,20 @@
    "first_seen": "2026-10-17"
   },
   {
+   "id": "f1f1c27535d4f5a5",
+   "company": "PwC삼일",
+   "title": "Global Sector PE advisory 경력직 채용",
+   "url": "https://www.pwc.com/kr/ko/career/experienced/r261211-1.html",
+   "source_key": "pwc",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "상시",
+   "has_detail": true,
+   "first_seen": "2026-12-11"
+  },
+  {
    "id": "7991a03d323cc51b",
    "company": "PwC삼일",
    "title": "Global Sector PE advisory 경력직 채용",
@@ -3838,6 +3827,20 @@
    "deadline": "상시",
    "has_detail": true,
    "first_seen": "2026-08-30"
+  },
+  {
+   "id": "ded92a61c17d4649",
+   "company": "PwC삼일",
+   "title": "IT DD & IT Separation 컨설턴트 채용",
+   "url": "https://www.pwc.com/kr/ko/career/experienced/r261211.html",
+   "source_key": "pwc",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "상시",
+   "has_detail": true,
+   "first_seen": "2026-12-11"
   },
   {
    "id": "90691442aee482c7",
@@ -4013,10 +4016,10 @@
    "title": "Risk Assurance 본부 Trust팀 경력직 채용 - Cybersecurity (AI Security)",
    "url": "https://www.pwc.com/kr/ko/career/experienced/r261110.html",
    "source_key": "pwc",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 마감일을 읽지 못했고 발견일(2026-11-10)로부터 30일 경과",
    "deadline": "상시",
    "has_detail": true,
    "first_seen": "2026-11-10"
