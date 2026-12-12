@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-11 20:58",
+ "generated_at": "2026-12-12 21:11",
  "summary": {
   "crawled_total": 252,
   "passed": 0,
-  "waiting": 23,
+  "waiting": 22,
   "excluded_notjob": 0,
-  "excluded_employment": 3,
-  "excluded_expired": 3,
+  "excluded_employment": 0,
+  "excluded_expired": 1,
   "excluded_ai": 0
  },
  "sources": [
@@ -37,7 +37,7 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 55584,
+    "browser_html_len": 55583,
     "browser_anchor_count": 93,
     "unique_links_sample": [
      {
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 472415,
+    "browser_html_len": 472413,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -428,22 +428,22 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 1,
+   "new_found": 0,
    "detail_ok": 0,
-   "detail_failed": 1,
+   "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
+   "note": "",
    "sample_links": [
     {
      "title": "수시 일반채용 신입 [DB생명] 2026년 하반기 경력사원(IT보안, 디지털마케팅) 채용 수시 26.12.11~26.12.24",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/137205"
     },
     {
-     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-9 (새 창)",
+     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-8 (새 창)",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/137101"
     },
     {
@@ -495,23 +495,72 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "페이지는 열렸으나 링크(<a>)가 0개 — 목록을 JS로 그리는데 대기 시간이 부족하거나 로그인이 필요할 수 있음",
+   "note": "link_include 패턴 불일치 — 링크는 18개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 345,
-    "requests_anchor_count": 0,
+    "requests_html_len": 17132,
+    "requests_anchor_count": 17,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 378,
-    "browser_anchor_count": 0,
-    "unique_links_sample": [],
+    "browser_html_len": 19151,
+    "browser_anchor_count": 18,
+    "unique_links_sample": [
+     {
+      "text": "",
+      "url": "https://recruit.meritzfire.com/new/main.do"
+     },
+     {
+      "text": "성장스토리",
+      "url": "https://recruit.meritzfire.com/new/company/company01.do"
+     },
+     {
+      "text": "복리후생",
+      "url": "https://recruit.meritzfire.com/new/company/company02.do"
+     },
+     {
+      "text": "오피스",
+      "url": "https://recruit.meritzfire.com/new/company/company03.do?idx=all"
+     },
+     {
+      "text": "채용공고",
+      "url": "https://recruit.meritzfire.com/new/job/noticeList.do"
+     },
+     {
+      "text": "채용절차",
+      "url": "https://recruit.meritzfire.com/new/job/noticeProcess.do"
+     },
+     {
+      "text": "FAQ",
+      "url": "https://recruit.meritzfire.com/new/job/faq.do"
+     },
+     {
+      "text": "인터뷰",
+      "url": "https://recruit.meritzfire.com/new/people/interview.do"
+     },
+     {
+      "text": "기업문화",
+      "url": "https://recruit.meritzfire.com/new/culture/culture.do"
+     },
+     {
+      "text": "인재Pool",
+      "url": "https://recruit.meritzfire.com/new/job/poolWrite.do"
+     },
+     {
+      "text": "로그인",
+      "url": "https://recruit.meritzfire.com/new/common/login.do"
+     },
+     {
+      "text": "meritz_recruit@meritz.co.kr",
+      "url": "mailto:meritz_recruit@meritz.co.kr"
+     }
+    ],
     "matched_by_pattern": 0,
     "link_include": [
      "https://recruit.meritzfire.com/new/job/noticeView.do"
     ],
-    "verdict": "페이지는 열렸으나 링크(<a>)가 0개 — 목록을 JS로 그리는데 대기 시간이 부족하거나 로그인이 필요할 수 있음"
+    "verdict": "link_include 패턴 불일치 — 링크는 18개 있으나 패턴에 맞는 것 0개"
    },
    "filtered": {
     "notjob": 0,
@@ -572,23 +621,80 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "브라우저 렌더링 실패 — 렌더링 실패: TimeoutError (requests는 200)",
+   "note": "link_include 패턴 불일치 — 링크는 20개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
     "requests_error": "",
     "requests_html_len": 24076,
     "requests_anchor_count": 1,
-    "browser_ok": false,
-    "browser_error": "렌더링 실패: TimeoutError",
-    "browser_html_len": 0,
-    "browser_anchor_count": 0,
-    "unique_links_sample": [],
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 47492,
+    "browser_anchor_count": 20,
+    "unique_links_sample": [
+     {
+      "text": "회사소개",
+      "url": "https://kbinsure.recruiter.co.kr/career/company"
+     },
+     {
+      "text": "CEO소개",
+      "url": "https://kbinsure.recruiter.co.kr/career/CEO"
+     },
+     {
+      "text": "수상실적",
+      "url": "https://kbinsure.recruiter.co.kr/career/premier"
+     },
+     {
+      "text": "찾아오시는 길",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://www.kbinsure.co.kr/CU601040001.ec"
+     },
+     {
+      "text": "채용정보",
+      "url": "https://kbinsure.recruiter.co.kr/career/process"
+     },
+     {
+      "text": "진행 중인 채용공고",
+      "url": "https://kbinsure.recruiter.co.kr/career/job_posting"
+     },
+     {
+      "text": "채용 FAQ",
+      "url": "https://kbinsure.recruiter.co.kr/career/job_posting(1)"
+     },
+     {
+      "text": "1:1 문의 ↗",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/career?viewType=QnA"
+     },
+     {
+      "text": "입사지원",
+      "url": "https://kbinsure.recruiter.co.kr/career/apply"
+     },
+     {
+      "text": "지원서 수정 ↗",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/career?viewType=ResumeUpdate"
+     },
+     {
+      "text": "마이페이지 ↗",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/v1/applicant/my-page/login"
+     },
+     {
+      "text": "인사제도",
+      "url": "https://kbinsure.recruiter.co.kr/career/talent"
+     },
+     {
+      "text": "인재육성",
+      "url": "https://kbinsure.recruiter.co.kr/career/talent_course"
+     },
+     {
+      "text": "복리후생",
+      "url": "https://kbinsure.recruiter.co.kr/career/welfare"
+     }
+    ],
     "matched_by_pattern": 0,
     "link_include": [
      "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn="
     ],
-    "verdict": "브라우저 렌더링 실패 — 렌더링 실패: TimeoutError (requests는 200)"
+    "verdict": "link_include 패턴 불일치 — 링크는 20개 있으나 패턴에 맞는 것 0개"
    },
    "filtered": {
     "notjob": 0,
@@ -666,8 +772,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 39,
-   "new_found": 2,
-   "detail_ok": 2,
+   "new_found": 0,
+   "detail_ok": 0,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -742,7 +848,7 @@
     "requests_anchor_count": 93,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59107,
+    "browser_html_len": 59113,
     "browser_anchor_count": 121,
     "unique_links_sample": [
      {
@@ -868,8 +974,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 2,
-   "detail_ok": 2,
+   "new_found": 0,
+   "detail_ok": 0,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -879,42 +985,42 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 금융감사부문 IT 시스템 및 규제 프로젝트 인턴 D-2 2026.11.18 ~ 2026.12.13 23:59 수시 일반",
+     "title": "접수중 금융감사부문 IT 시스템 및 규제 프로젝트 인턴 D-1 2026.11.18 ~ 2026.12.13 23:59 수시 일반",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134830"
     },
     {
-     "title": "접수중 전략·재무자문부문 IT M&A & Transformation Consultant D-2 2026.12.02 ~ 2026",
+     "title": "접수중 전략·재무자문부문 IT M&A & Transformation Consultant D-1 2026.12.02 ~ 2026",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136317"
     },
     {
-     "title": "접수중 금융감사본부 보험계리 [경력] D-5 2026.12.02 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창",
+     "title": "접수중 금융감사본부 보험계리 [경력] D-4 2026.12.02 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136333"
     },
     {
-     "title": "접수중 금융컨설팅본부 AI&Data팀 컨설턴트 경력직 D-5 2026.12.07 ~ 2026.12.16 23:59 수시 일반채",
+     "title": "접수중 금융컨설팅본부 AI&Data팀 컨설턴트 경력직 D-4 2026.12.07 ~ 2026.12.16 23:59 수시 일반채",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136845"
     },
     {
-     "title": "접수중 컨설팅부문 Data Science 단기 인턴 D-5 2026.12.11 ~ 2026.12.16 23:59 수시 일반채용",
+     "title": "접수중 컨설팅부문 Data Science 단기 인턴 D-4 2026.12.11 ~ 2026.12.16 23:59 수시 일반채용",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137237"
     },
     {
-     "title": "접수중 마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴 D-6 2026.12.11 ~ 2",
+     "title": "접수중 마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴 D-5 2026.12.11 ~ 2",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134111"
     },
     {
-     "title": "접수중 컨설팅부문 AID팀 인턴 D-6 2026.12.11 ~ 2026.12.17 23:59 수시 일반채용 인턴 (새 창)",
+     "title": "접수중 컨설팅부문 AID팀 인턴 D-5 2026.12.11 ~ 2026.12.17 23:59 수시 일반채용 인턴 (새 창)",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137236"
     },
     {
-     "title": "접수중 세무부문 국내조세 전문가(시니어~) D-7 2026.12.11 ~ 2026.12.18 10:00 수시 일반채용 경력 (",
+     "title": "접수중 세무부문 국내조세 전문가(시니어~) D-6 2026.12.11 ~ 2026.12.18 10:00 수시 일반채용 경력 (",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131867"
     }
    ],
    "filtered": {
     "notjob": 0,
-    "employment": 2,
-    "expired": 2
+    "employment": 0,
+    "expired": 0
    }
   },
   {
@@ -984,7 +1090,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 30267,
+    "browser_html_len": 30325,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1147,32 +1253,23 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개",
+   "note": "브라우저 렌더링 실패 — 렌더링 실패: Error (requests는 200)",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
     "requests_error": "",
     "requests_html_len": 12787,
     "requests_anchor_count": 4,
-    "browser_ok": true,
-    "browser_error": "",
-    "browser_html_len": 12785,
-    "browser_anchor_count": 4,
-    "unique_links_sample": [
-     {
-      "text": "다운로드",
-      "url": "https://www.hanainsure.co.kr/recruit/notify/downloads/doc_01.zip"
-     },
-     {
-      "text": "다운로드",
-      "url": "https://www.hanainsure.co.kr/recruit/notify/downloads/doc_02.zip"
-     }
-    ],
+    "browser_ok": false,
+    "browser_error": "렌더링 실패: Error",
+    "browser_html_len": 0,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
     "matched_by_pattern": 0,
     "link_include": [
      "https://www.hanainsure.co.kr/recruit/notify/jobView?sHireNo="
     ],
-    "verdict": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개"
+    "verdict": "브라우저 렌더링 실패 — 렌더링 실패: Error (requests는 200)"
    },
    "filtered": {
     "notjob": 0,
@@ -1237,18 +1334,18 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 6,
-   "new_found": 1,
+   "new_found": 0,
    "detail_ok": 0,
-   "detail_failed": 1,
+   "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
+   "note": "",
    "sample_links": [
     {
-     "title": "접수중 [ABL생명] 선임계리사지원팀/계리분석팀 인턴채용 D-9 2026.12.11 ~ 2026.12.20 23:59 수시 일",
+     "title": "접수중 [ABL생명] 선임계리사지원팀/계리분석팀 인턴채용 D-8 2026.12.11 ~ 2026.12.20 23:59 수시 일",
      "url": "https://abl.recruiter.co.kr/career/jobs/137280"
     },
     {
@@ -1274,7 +1371,7 @@
    ],
    "filtered": {
     "notjob": 0,
-    "employment": 1,
+    "employment": 0,
     "expired": 0
    }
   }
@@ -3554,10 +3651,10 @@
    "title": "AX Node XBRL센터 - 경력직 채용",
    "url": "https://www.pwc.com/kr/ko/career/experienced/r261110-3.html",
    "source_key": "pwc",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 마감일을 읽지 못했고 발견일(2026-11-11)로부터 30일 경과",
    "deadline": "상시",
    "has_detail": true,
    "first_seen": "2026-11-11"
