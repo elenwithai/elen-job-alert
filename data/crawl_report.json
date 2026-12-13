@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-12 21:11",
+ "generated_at": "2026-12-13 18:54",
  "summary": {
-  "crawled_total": 252,
+  "crawled_total": 251,
   "passed": 0,
-  "waiting": 22,
+  "waiting": 21,
   "excluded_notjob": 0,
-  "excluded_employment": 0,
+  "excluded_employment": 1,
   "excluded_expired": 1,
   "excluded_ai": 0
  },
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 472413,
+    "browser_html_len": 472427,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -443,7 +443,7 @@
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/137205"
     },
     {
-     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-8 (새 창)",
+     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-7 (새 창)",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/137101"
     },
     {
@@ -630,7 +630,7 @@
     "requests_anchor_count": 1,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 47492,
+    "browser_html_len": 47535,
     "browser_anchor_count": 20,
     "unique_links_sample": [
      {
@@ -818,7 +818,7 @@
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 1
+    "expired": 0
    }
   },
   {
@@ -839,124 +839,23 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 121개 있으나 패턴에 맞는 것 0개",
+   "note": "URL 오류/서버 오류 — requests 응답 502, 브라우저는 열렸으나 링크 0개",
    "sample_links": [],
    "probe": {
-    "requests_status": 200,
-    "requests_error": "",
-    "requests_html_len": 55907,
-    "requests_anchor_count": 93,
+    "requests_status": 502,
+    "requests_error": "HTTP 502",
+    "requests_html_len": 0,
+    "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59113,
-    "browser_anchor_count": 121,
-    "unique_links_sample": [
-     {
-      "text": "KMPG careers",
-      "url": "https://career.kr.kpmg.com/"
-     },
-     {
-      "text": "RECRUIT",
-      "url": "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/init.hr"
-     },
-     {
-      "text": "NOTICE",
-      "url": "https://career.kr.kpmg.com/hr/rec/recruit/recruitsys/controller/candidate/RecruitSys230WebController/init.hr"
-     },
-     {
-      "text": "FAQ",
-      "url": "https://career.kr.kpmg.com/hr/rec/recruit/recruitsys/controller/candidate/RecruitSys270WebController/init.hr"
-     },
-     {
-      "text": "나의 채용",
-      "url": "https://career.kr.kpmg.com/hr/rec/recruit/jobapp/controller/candidate/JobApp100WebController/init.hr"
-     },
-     {
-      "text": "면접 확인서 출력",
-      "url": "https://career.kr.kpmg.com/hr/rec/recruit/itvscr/controller/candidate/ItvScr110WebController/selectMyIntv.hr"
-     },
-     {
-      "text": "",
-      "url": "https://career.kr.kpmg.com/hr/rec/recruit/main/controller/candidate/MainRecruitWebController/init.hr"
-     },
-     {
-      "text": "Insights",
-      "url": "https://home.kpmg/kr/ko/home/insights.html"
-     },
-     {
-      "text": "K-SOX Newsletter",
-      "url": "https://home.kpmg/kr/ko/home/insights/2018/11/k-sox.html"
-     },
-     {
-      "text": "Tax Newsletter",
-      "url": "https://home.kpmg/kr/ko/home/insights/2016/06/tax-newsletter.html"
-     },
-     {
-      "text": "Samjong Insight",
-      "url": "https://home.kpmg/kr/ko/home/insights/2016/06/samjong-insight.html"
-     },
-     {
-      "text": "Issue Monitor",
-      "url": "https://home.kpmg/kr/ko/home/insights/2016/06/issue-monitor.html"
-     },
-     {
-      "text": "BusinessFocus",
-      "url": "https://home.kpmg/kr/ko/home/insights/2020/03/the-business-implications-of-coronavirus.html"
-     },
-     {
-      "text": "Industries",
-      "url": "https://home.kpmg/kr/ko/home/industries.html"
-     },
-     {
-      "text": "Consumer Markets",
-      "url": "https://home.kpmg/kr/ko/home/industries/consumer-markets.html"
-     },
-     {
-      "text": "Financial Service",
-      "url": "https://home.kpmg/kr/ko/home/industries/financial-services.html"
-     },
-     {
-      "text": "Industrial Markets",
-      "url": "https://home.kpmg/kr/ko/home/industries/industrial-markets.html"
-     },
-     {
-      "text": "Technology,Media & Telecommunication",
-      "url": "https://home.kpmg/kr/ko/home/industries/telecommunications.html"
-     },
-     {
-      "text": "Infrastructure, Government & Healthcare",
-      "url": "https://home.kpmg/kr/ko/home/industries/infrastructure.html"
-     },
-     {
-      "text": "Services",
-      "url": "https://home.kpmg/kr/ko/home/services.html"
-     },
-     {
-      "text": "Audit & Assurance",
-      "url": "https://home.kpmg/kr/ko/home/services/audit.html"
-     },
-     {
-      "text": "Special Service",
-      "url": "https://home.kpmg/kr/ko/home/services/special-service.html"
-     },
-     {
-      "text": "Tax",
-      "url": "https://home.kpmg/kr/ko/home/services/tax.html"
-     },
-     {
-      "text": "Audit Committee Institute",
-      "url": "https://home.kpmg/kr/ko/home/services/aci.html"
-     },
-     {
-      "text": "Advisory",
-      "url": "https://home.kpmg/kr/ko/home/services/advisory.html"
-     }
-    ],
+    "browser_html_len": 181,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
     "matched_by_pattern": 0,
     "link_include": [
      "https://career.kr.kpmg.com/hr/rec/recruit/jobopen/controller/candidate/JobOpen310WebController/DetailInit.hr"
     ],
-    "verdict": "link_include 패턴 불일치 — 링크는 121개 있으나 패턴에 맞는 것 0개"
+    "verdict": "URL 오류/서버 오류 — requests 응답 502, 브라우저는 열렸으나 링크 0개"
    },
    "filtered": {
     "notjob": 0,
@@ -985,42 +884,42 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 금융감사부문 IT 시스템 및 규제 프로젝트 인턴 D-1 2026.11.18 ~ 2026.12.13 23:59 수시 일반",
+     "title": "접수중 금융감사부문 IT 시스템 및 규제 프로젝트 인턴 D-Day 2026.11.18 ~ 2026.12.13 23:59 수시 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134830"
     },
     {
-     "title": "접수중 전략·재무자문부문 IT M&A & Transformation Consultant D-1 2026.12.02 ~ 2026",
+     "title": "접수중 전략·재무자문부문 IT M&A & Transformation Consultant D-Day 2026.12.02 ~ 20",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136317"
     },
     {
-     "title": "접수중 금융감사본부 보험계리 [경력] D-4 2026.12.02 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창",
+     "title": "접수중 금융감사본부 보험계리 [경력] D-3 2026.12.02 ~ 2026.12.16 23:59 수시 일반채용 경력 (새 창",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136333"
     },
     {
-     "title": "접수중 금융컨설팅본부 AI&Data팀 컨설턴트 경력직 D-4 2026.12.07 ~ 2026.12.16 23:59 수시 일반채",
+     "title": "접수중 금융컨설팅본부 AI&Data팀 컨설턴트 경력직 D-3 2026.12.07 ~ 2026.12.16 23:59 수시 일반채",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136845"
     },
     {
-     "title": "접수중 컨설팅부문 Data Science 단기 인턴 D-4 2026.12.11 ~ 2026.12.16 23:59 수시 일반채용",
+     "title": "접수중 컨설팅부문 Data Science 단기 인턴 D-3 2026.12.11 ~ 2026.12.16 23:59 수시 일반채용",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137237"
     },
     {
-     "title": "접수중 마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴 D-5 2026.12.11 ~ 2",
+     "title": "접수중 마켓부문 사업지원팀(Client & Industries Growth) 정규전환형 인턴 D-4 2026.12.11 ~ 2",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/134111"
     },
     {
-     "title": "접수중 컨설팅부문 AID팀 인턴 D-5 2026.12.11 ~ 2026.12.17 23:59 수시 일반채용 인턴 (새 창)",
+     "title": "접수중 컨설팅부문 AID팀 인턴 D-4 2026.12.11 ~ 2026.12.17 23:59 수시 일반채용 인턴 (새 창)",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137236"
     },
     {
-     "title": "접수중 세무부문 국내조세 전문가(시니어~) D-6 2026.12.11 ~ 2026.12.18 10:00 수시 일반채용 경력 (",
+     "title": "접수중 세무부문 국내조세 전문가(시니어~) D-5 2026.12.11 ~ 2026.12.18 10:00 수시 일반채용 경력 (",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131867"
     }
    ],
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 0
+    "expired": 1
    }
   },
   {
@@ -1072,36 +971,53 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 0,
-   "new_found": 0,
-   "detail_ok": 0,
+   "links_found": 15,
+   "new_found": 1,
+   "detail_ok": 1,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개",
-   "sample_links": [],
-   "probe": {
-    "requests_status": 429,
-    "requests_error": "HTTP 429",
-    "requests_html_len": 0,
-    "requests_anchor_count": 0,
-    "browser_ok": true,
-    "browser_error": "",
-    "browser_html_len": 30325,
-    "browser_anchor_count": 0,
-    "unique_links_sample": [],
-    "matched_by_pattern": 0,
-    "link_include": [
-     "/external/job/"
-    ],
-    "verdict": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개"
-   },
+   "note": "",
+   "sample_links": [
+    {
+     "title": "[AIAPP] Training Management & Development (교육 관리 및 개발 담당)",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Training-Management---Development-------_JR-72466?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "[AIAPP] Product & Sales Enablement Manager",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Product-Strategy---Training-Manager_JR-58455?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "Asset-Linked and Foreign Currency Separate Accounts Portfolio Manager",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Asset-Linked-and-Foreign-Currency-Separate-Accounts-Portfolio-Manager_JR-72171?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "Product Marketing Professional",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Marketing-Professional_JR-72170?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "[AIAPP] IT Operation & Planning Professional (IT운영 및 기획 담당자)",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--IT-Operation---Planning-Professional--IT----_JR-70949?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "[AIAPP] Data Analysis Manager",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Data---Security-Analysis-Manager_JR-66541?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "[AIAPP] Application Development Lead (IT 개발 리드)",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Application-Development-Lead--IT---_JR-66538?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "건강 상품 개발 담당자",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/---_JR-70914-1?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    }
+   ],
    "filtered": {
     "notjob": 0,
-    "employment": 0,
+    "employment": 1,
     "expired": 0
    }
   },
@@ -1253,23 +1169,32 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "브라우저 렌더링 실패 — 렌더링 실패: Error (requests는 200)",
+   "note": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
-    "requests_status": 200,
-    "requests_error": "",
-    "requests_html_len": 12787,
-    "requests_anchor_count": 4,
-    "browser_ok": false,
-    "browser_error": "렌더링 실패: Error",
-    "browser_html_len": 0,
-    "browser_anchor_count": 0,
-    "unique_links_sample": [],
+    "requests_status": null,
+    "requests_error": "요청 실패: ConnectionError",
+    "requests_html_len": 0,
+    "requests_anchor_count": 0,
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 12785,
+    "browser_anchor_count": 4,
+    "unique_links_sample": [
+     {
+      "text": "다운로드",
+      "url": "https://www.hanainsure.co.kr/recruit/notify/downloads/doc_01.zip"
+     },
+     {
+      "text": "다운로드",
+      "url": "https://www.hanainsure.co.kr/recruit/notify/downloads/doc_02.zip"
+     }
+    ],
     "matched_by_pattern": 0,
     "link_include": [
      "https://www.hanainsure.co.kr/recruit/notify/jobView?sHireNo="
     ],
-    "verdict": "브라우저 렌더링 실패 — 렌더링 실패: Error (requests는 200)"
+    "verdict": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개"
    },
    "filtered": {
     "notjob": 0,
@@ -1345,7 +1270,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 [ABL생명] 선임계리사지원팀/계리분석팀 인턴채용 D-8 2026.12.11 ~ 2026.12.20 23:59 수시 일",
+     "title": "접수중 [ABL생명] 선임계리사지원팀/계리분석팀 인턴채용 D-7 2026.12.11 ~ 2026.12.20 23:59 수시 일",
      "url": "https://abl.recruiter.co.kr/career/jobs/137280"
     },
     {
@@ -1782,6 +1707,20 @@
    "deadline": "",
    "has_detail": true,
    "first_seen": "2026-08-30"
+  },
+  {
+   "id": "c660a1407b63651f",
+   "company": "AIA생명",
+   "title": "[AIAPP] Training Management & Development (교육 관리 및 개발 담당)",
+   "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Training-Management---Development-------_JR-72466?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da",
+   "source_key": "aia",
+   "status": "제외",
+   "stage": "employment",
+   "stage_label": "3단계 고용형태",
+   "reason": "고용형태 제외 — 본문 앞부분에서 '신입' 발견 (경력/정규직 표현 없음)",
+   "deadline": "",
+   "has_detail": true,
+   "first_seen": "2026-12-13"
   },
   {
    "id": "d6c60e4437402221",
@@ -2498,20 +2437,6 @@
    "first_seen": "2026-10-31"
   },
   {
-   "id": "70fe472cc9e5ccc1",
-   "company": "EY한영",
-   "title": "접수중 경영지원본부 재무실 회계자금팀 단기 인턴 채용 D-3 2026.10.20 ~ 2026.10.26 23:55 수시 일반채용 신입",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131784",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-10-26",
-   "has_detail": true,
-   "first_seen": "2026-10-23"
-  },
-  {
    "id": "318bc1e096111feb",
    "company": "EY한영",
    "title": "접수중 금융감사본부 공인회계사 [경력] D-12 2026.12.10 ~ 2026.12.22 23:59 수시 일반채용 경력 (새 창)",
@@ -3063,10 +2988,10 @@
    "title": "접수중 컨설팅부문 Cyber Security 경력직 컨설턴트 2026.08.19 ~ 영입 종료 시 수시 일반채용 경력 (새 창)",
    "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/122256",
    "source_key": "eycareers_kr",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 마감일을 읽지 못했고 발견일(2026-11-12)로부터 30일 경과",
    "deadline": "",
    "has_detail": true,
    "first_seen": "2026-11-12"
@@ -4428,20 +4353,6 @@
    "deadline": "",
    "has_detail": true,
    "first_seen": "2026-09-09"
-  },
-  {
-   "id": "b40ecad4a6ba2bba",
-   "company": "메트라이프",
-   "title": "Procurement Specialist(12-Month Contract)",
-   "url": "https://www.metlifecareers.com/ko_KR/ml/JobDetail/Procurement-Specialist-12-Month-Contract/20635",
-   "source_key": "metlifecareers",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 본문 앞부분에서 '계약직' 발견 (경력/정규직 표현 없음)",
-   "deadline": "",
-   "has_detail": true,
-   "first_seen": "2026-10-17"
   },
   {
    "id": "55fa693654507cda",
