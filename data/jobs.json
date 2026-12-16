@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16 01:25",
- "updated_at_iso": "2026-12-16T01:25:36.857895+09:00",
+ "updated_at": "2026-12-16 19:05",
+ "updated_at_iso": "2026-12-16T19:05:52.111537+09:00",
  "stats": {
   "total": 251,
   "fit_yes": 0,
@@ -8,17 +8,17 @@
   "unjudged": 21,
   "expired": 213,
   "ai_skipped_expired": 0,
-  "ai_skipped_filter": 9,
+  "ai_skipped_filter": 0,
   "excluded_notjob": 0,
-  "excluded_employment": 9,
+  "excluded_employment": 0,
   "excluded_expired": 0,
   "excluded_ai": 0,
   "stale_days": 30,
   "crawl_only": true,
-  "new_this_run": 9,
+  "new_this_run": 0,
   "ai_calls": 0,
   "ai_errors": 0,
-  "browser_pages": 40
+  "browser_pages": 33
  },
  "sources": [
   {
@@ -666,7 +666,7 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 57946,
+    "browser_html_len": 57945,
     "browser_anchor_count": 94,
     "unique_links_sample": [
      {
@@ -804,7 +804,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 471486,
+    "browser_html_len": 472585,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -977,7 +977,7 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 11,
+   "links_found": 0,
    "new_found": 0,
    "detail_ok": 0,
    "detail_failed": 0,
@@ -986,41 +986,125 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "",
-   "sample_links": [
-    {
-     "title": "인재양성",
-     "url": "https://www.idbins.com/pc/bizxpress/cmy/adp/FWCOMV1727.shtm"
-    },
-    {
-     "title": "인사제도",
-     "url": "https://www.idbins.com/pc/bizxpress/cmy/adp/FWCOMV1731.shtm"
-    },
-    {
-     "title": "급여 및 복리후생",
-     "url": "https://www.idbins.com/pc/bizxpress/cmy/adp/FWCOMV1732.shtm"
-    },
-    {
-     "title": "모집분야",
-     "url": "https://www.idbins.com/pc/bizxpress/cmy/adp/FWCOMV1733.shtm"
-    },
-    {
-     "title": "영업관리/보상관리 경력채용(상시) 모집",
-     "url": "https://www.idbins.com/pc/bizxpress/cmy/adp/FWCOMV5581.shtm"
-    },
-    {
-     "title": "소액보상전담직",
-     "url": "https://www.idbins.com/pc/bizxpress/cmy/adp/FWCOMV5582.shtm"
-    },
-    {
-     "title": "사무지원직",
-     "url": "https://www.idbins.com/pc/bizxpress/cmy/adp/FWCOMV5584(1).shtm"
-    },
-    {
-     "title": "고객상담사",
-     "url": "https://www.idbins.com/pc/bizxpress/cmy/adp/FWCOMV5584.shtm"
-    }
-   ]
+   "note": "link_include 패턴 불일치 — 링크는 363개 있으나 패턴에 맞는 것 0개",
+   "sample_links": [],
+   "probe": {
+    "requests_status": 200,
+    "requests_error": "",
+    "requests_html_len": 363846,
+    "requests_anchor_count": 363,
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 460992,
+    "browser_anchor_count": 363,
+    "unique_links_sample": [
+     {
+      "text": "기업관",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/enp/FWCOMV1671.shtm"
+     },
+     {
+      "text": "연혁",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/enp/FWCOMV1672.shtm"
+     },
+     {
+      "text": "비전 및 전략",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/enp/FWCOMV1675.shtm"
+     },
+     {
+      "text": "CEO",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/enp/FWCOMV1676.shtm"
+     },
+     {
+      "text": "DB그룹소개",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/enp/FWCOMV1678.shtm"
+     },
+     {
+      "text": "주요사업내용",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/enp/FWCOMV5556.shtm"
+     },
+     {
+      "text": "DB의 비전과 미션",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/enp/FWCOMV5557.shtm"
+     },
+     {
+      "text": "DB금융네트워크",
+      "url": "https://www.idbins.com/pc/bizxpress/contentTemplet/cmy/enp/tv.jsp"
+     },
+     {
+      "text": "찾아오시는길",
+      "url": "https://www.idbins.com/FWCOMV1682.do"
+     },
+     {
+      "text": "투자관",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/inv/FWCOMV1701.shtm"
+     },
+     {
+      "text": "신용평가",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/inv/FWCOMV5566.shtm"
+     },
+     {
+      "text": "IR자료",
+      "url": "https://www.idbins.com/pc/bizxpress/contentTemplet/cmy/inv/ir/list.jsp"
+     },
+     {
+      "text": "지속가능경영 리포트",
+      "url": "https://www.idbins.com/pc/bizxpress/contentTemplet/cmy/inv/cm/list.jsp"
+     },
+     {
+      "text": "기업가치 제고 계획",
+      "url": "https://www.idbins.com/pc/bizxpress/contentTemplet/cmy/inv/value/list.jsp"
+     },
+     {
+      "text": "IR공지",
+      "url": "https://www.idbins.com/pc/bizxpress/contentTemplet/cmy/inv/irn/list.jsp"
+     },
+     {
+      "text": "주가정보",
+      "url": "https://www.idbins.com/pc/bizxpress/contentTemplet/cmy/inv/skp.jsp"
+     },
+     {
+      "text": "주주구성",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/inv/FWCOMV5573.shtm"
+     },
+     {
+      "text": "지속가능경영",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/cm/FWCOMV1630.shtm"
+     },
+     {
+      "text": "추진조직",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/cm/FWCOMV5546.shtm"
+     },
+     {
+      "text": "지배구조",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/cm/FWCOMV1634.shtm"
+     },
+     {
+      "text": "이사회",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/cm/FWCOMV5547.shtm"
+     },
+     {
+      "text": "주주총회",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/cm/FWCOMV5548.shtm"
+     },
+     {
+      "text": "사회공헌활동",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/cm/FWCOMV5138.shtm"
+     },
+     {
+      "text": "사회공헌 사업소개",
+      "url": "https://www.idbins.com/pc/bizxpress/cmy/cm/FWCOMV5139.shtm"
+     },
+     {
+      "text": "사회공헌 활동공시",
+      "url": "https://www.idbins.com/pc/bizxpress/contentTemplet/cmy/cm/so.jsp"
+     }
+    ],
+    "matched_by_pattern": 0,
+    "link_include": [
+     "/pc/bizxpress/cmy/adp/FWCOMV"
+    ],
+    "verdict": "link_include 패턴 불일치 — 링크는 363개 있으나 패턴에 맞는 것 0개"
+   }
   },
   {
    "key": "dbgroup",
@@ -1123,15 +1207,15 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 9,
-   "new_found": 7,
+   "new_found": 0,
    "detail_ok": 0,
-   "detail_failed": 7,
+   "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
+   "note": "",
    "sample_links": [
     {
      "title": "접수마감 2026 현대해상 하반기 경력직 채용 2026.11.10 ~ 2026.11.23 23:59 수시 일반채용 경력 (새 ",
@@ -1185,23 +1269,80 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "브라우저 렌더링 실패 — 렌더링 실패: TimeoutError (requests는 200)",
+   "note": "link_include 패턴 불일치 — 링크는 20개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
     "requests_error": "",
     "requests_html_len": 24076,
     "requests_anchor_count": 1,
-    "browser_ok": false,
-    "browser_error": "렌더링 실패: TimeoutError",
-    "browser_html_len": 0,
-    "browser_anchor_count": 0,
-    "unique_links_sample": [],
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 47535,
+    "browser_anchor_count": 20,
+    "unique_links_sample": [
+     {
+      "text": "회사소개",
+      "url": "https://kbinsure.recruiter.co.kr/career/company"
+     },
+     {
+      "text": "CEO소개",
+      "url": "https://kbinsure.recruiter.co.kr/career/CEO"
+     },
+     {
+      "text": "수상실적",
+      "url": "https://kbinsure.recruiter.co.kr/career/premier"
+     },
+     {
+      "text": "찾아오시는 길",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://www.kbinsure.co.kr/CU601040001.ec"
+     },
+     {
+      "text": "채용정보",
+      "url": "https://kbinsure.recruiter.co.kr/career/process"
+     },
+     {
+      "text": "진행 중인 채용공고",
+      "url": "https://kbinsure.recruiter.co.kr/career/job_posting"
+     },
+     {
+      "text": "채용 FAQ",
+      "url": "https://kbinsure.recruiter.co.kr/career/job_posting(1)"
+     },
+     {
+      "text": "1:1 문의 ↗",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/career?viewType=QnA"
+     },
+     {
+      "text": "입사지원",
+      "url": "https://kbinsure.recruiter.co.kr/career/apply"
+     },
+     {
+      "text": "지원서 수정 ↗",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/career?viewType=ResumeUpdate"
+     },
+     {
+      "text": "마이페이지 ↗",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/v1/applicant/my-page/login"
+     },
+     {
+      "text": "인사제도",
+      "url": "https://kbinsure.recruiter.co.kr/career/talent"
+     },
+     {
+      "text": "인재육성",
+      "url": "https://kbinsure.recruiter.co.kr/career/talent_course"
+     },
+     {
+      "text": "복리후생",
+      "url": "https://kbinsure.recruiter.co.kr/career/welfare"
+     }
+    ],
     "matched_by_pattern": 0,
     "link_include": [
      "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn="
     ],
-    "verdict": "브라우저 렌더링 실패 — 렌더링 실패: TimeoutError (requests는 200)"
+    "verdict": "link_include 패턴 불일치 — 링크는 20개 있으나 패턴에 맞는 것 0개"
    }
   },
   {
@@ -1264,8 +1405,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 37,
-   "new_found": 2,
-   "detail_ok": 2,
+   "new_found": 0,
+   "detail_ok": 0,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -1331,11 +1472,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 121934,
+    "requests_html_len": 122123,
     "requests_anchor_count": 90,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 280166,
+    "browser_html_len": 280350,
     "browser_anchor_count": 93,
     "unique_links_sample": [
      {
@@ -1553,7 +1694,7 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 26개",
+   "note": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개",
    "sample_links": [],
    "probe": {
     "requests_status": 429,
@@ -1562,111 +1703,14 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 190501,
-    "browser_anchor_count": 26,
-    "unique_links_sample": [
-     {
-      "text": "Cookie Policy",
-      "url": "https://www.aia.com/en/cookie-policy"
-     },
-     {
-      "text": "Privacy Statement",
-      "url": "https://www.aia.com/en/privacy"
-     },
-     {
-      "text": "",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External"
-     },
-     {
-      "text": "[AIAPP] Training Management & Development (교육 관리 및 개발 담당)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Training-Management---Development-------_JR-72466?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Product & Sales Enablement Manager",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Product-Strategy---Training-Manager_JR-58455?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "Asset-Linked and Foreign Currency Separate Accounts Portfoli",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Asset-Linked-and-Foreign-Currency-Separate-Accounts-Portfolio-Manager_JR-72171?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "Product Marketing Professional",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Marketing-Professional_JR-72170?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] IT Operation & Planning Professional (IT운영 및 기획 담당자)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--IT-Operation---Planning-Professional--IT----_JR-70949?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Data Analysis Manager",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Data---Security-Analysis-Manager_JR-66541?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Application Development Lead (IT 개발 리드)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Application-Development-Lead--IT---_JR-66538?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "건강 상품 개발 담당자",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/---_JR-70914-1?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Chief Consumer Protection Officer (금융소비자보호 총괄책임자)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Chief-Consumer-Protection-Officer----_JR-70681?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Sales Planning (영업기획 담당)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Sales-Planning----_JR-69995?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Compliance & Consumer Protection (준법지원 및 금융소비자보호 담당)",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Compliance---Consumer-Protection------_JR-69999?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "[AIAPP] Recruiting Support Manager",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Recruiting-Support-Manager_JR-68999?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "Pricing Validation & Reinsurance",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Pricing-Validation---Reinsurance_JR-67938?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "Product Strategy & Governance",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Strategy---Governance_JR-67937?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "종신/연금/저축성 상품 개발 담당자",
-      "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/-----_JR-64169?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-     },
-     {
-      "text": "AIA LinkedIn",
-      "url": "https://www.linkedin.com/company/aia/"
-     },
-     {
-      "text": "Bring your difference to AIA",
-      "url": "https://www.aia.com/en/index.html"
-     },
-     {
-      "text": "",
-      "url": "https://www.youtube.com/user/AIAGroup"
-     },
-     {
-      "text": "",
-      "url": "https://twitter.com/AIAGroup_Press"
-     },
-     {
-      "text": "",
-      "url": "https://www.linkedin.com/company/aia"
-     },
-     {
-      "text": "",
-      "url": "https://www.facebook.com/AIA/"
-     }
-    ],
-    "matched_by_pattern": 15,
+    "browser_html_len": 30313,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
+    "matched_by_pattern": 0,
     "link_include": [
      "/external/job/"
     ],
-    "verdict": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 26개"
+    "verdict": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개"
    }
   },
   {
@@ -1728,7 +1772,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "[미래에셋생명] 2027 상반기 경력사원 채용 (정보보호원) 12월 23일 오전 9시 마감 정보보호팀 IT 정보보호 경력 3년",
+     "title": "[미래에셋생명] 2027 상반기 경력사원 채용 (정보보호원) 12월 23일 오전 9시 마감 7일 남음 정보보호팀 IT 정보보호",
      "url": "https://miraeassetlife.ninehire.site/job_posting/Diu3jm7i"
     }
    ]
@@ -1756,11 +1800,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 113726,
+    "requests_html_len": 114108,
     "requests_anchor_count": 15,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 85782,
+    "browser_html_len": 86198,
     "browser_anchor_count": 14,
     "unique_links_sample": [
      {
@@ -2183,7 +2227,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-27",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
    "has_detail": false
@@ -2226,7 +2270,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2248,7 +2292,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2312,7 +2356,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-24",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-11",
    "last_seen": "2026-12-16",
    "has_detail": false
@@ -2355,7 +2399,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-23",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2377,7 +2421,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-31",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2399,7 +2443,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-22",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2421,7 +2465,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-20",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16",
    "has_detail": false
@@ -2465,7 +2509,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-16",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2487,7 +2531,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-16",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2509,7 +2553,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-20",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2637,7 +2681,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-20",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2659,7 +2703,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2766,7 +2810,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-16",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
    "has_detail": false
@@ -2809,7 +2853,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-16",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -2831,7 +2875,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-16",
    "has_detail": false
@@ -3238,7 +3282,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -3260,7 +3304,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -3368,7 +3412,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-11-19",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -4145,7 +4189,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-01",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-11-05",
    "last_seen": "2026-12-16",
    "has_detail": true
@@ -6593,7 +6637,7 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-31",
-   "judged_at": "2026-12-16 01:25",
+   "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-08-30",
    "last_seen": "2026-12-16",
    "has_detail": true
