@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-18 10:57",
+ "generated_at": "2026-12-19 10:55",
  "summary": {
-  "crawled_total": 243,
+  "crawled_total": 241,
   "passed": 0,
-  "waiting": 19,
+  "waiting": 20,
   "excluded_notjob": 0,
   "excluded_employment": 0,
   "excluded_expired": 0,
@@ -37,7 +37,7 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59437,
+    "browser_html_len": 59436,
     "browser_anchor_count": 95,
     "unique_links_sample": [
      {
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 474345,
+    "browser_html_len": 473411,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -447,7 +447,7 @@
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/137205"
     },
     {
-     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-2 (새 창)",
+     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-1 (새 창)",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/137101"
     },
     {
@@ -500,11 +500,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 346,
+    "requests_html_len": 344,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 379,
+    "browser_html_len": 377,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -548,27 +548,27 @@
      "url": "https://hi.recruiter.co.kr/career/jobs/126918"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(무안) D-3 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(무안) D-2 2026.12.15 ~ 2026.12.21 18:00 수시 일",
      "url": "https://hi.recruiter.co.kr/career/jobs/137454"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(당진) D-3 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(당진) D-2 2026.12.15 ~ 2026.12.21 18:00 수시 일",
      "url": "https://hi.recruiter.co.kr/career/jobs/137453"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(거제) D-3 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(거제) D-2 2026.12.15 ~ 2026.12.21 18:00 수시 일",
      "url": "https://hi.recruiter.co.kr/career/jobs/137452"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(충주) D-3 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(충주) D-2 2026.12.15 ~ 2026.12.21 18:00 수시 일",
      "url": "https://hi.recruiter.co.kr/career/jobs/137450"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(목포) D-3 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(목포) D-2 2026.12.15 ~ 2026.12.21 18:00 수시 일",
      "url": "https://hi.recruiter.co.kr/career/jobs/137447"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(강릉) D-3 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(강릉) D-2 2026.12.15 ~ 2026.12.21 18:00 수시 일",
      "url": "https://hi.recruiter.co.kr/career/jobs/137445"
     }
    ],
@@ -949,8 +949,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 2,
-   "detail_ok": 2,
+   "new_found": 1,
+   "detail_ok": 1,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -960,35 +960,35 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 컨설팅부문 SC&O 경영관리 전문 컨설턴트 경력직 D-2 2026.12.04 ~ 2026.12.20 00:00 수시 일",
+     "title": "접수중 컨설팅부문 SC&O 경영관리 전문 컨설턴트 경력직 D-1 2026.12.04 ~ 2026.12.20 00:00 수시 일",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136699"
     },
     {
-     "title": "접수중 감사부문 Forensic & Integrity Services [경력] D-2 2026.10.30 ~ 2026.12.2",
+     "title": "접수중 감사부문 Forensic & Integrity Services [경력] D-1 2026.10.30 ~ 2026.12.2",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/126676"
     },
     {
-     "title": "접수중 컨설팅부문 데이터 분석 전문가 (Data Scientist) D-2 2026.12.04 ~ 2026.12.20 23:5",
+     "title": "접수중 컨설팅부문 데이터 분석 전문가 (Data Scientist) D-1 2026.12.04 ~ 2026.12.20 23:5",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131957"
     },
     {
-     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-2 2026.",
+     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-1 2026.",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169"
     },
     {
-     "title": "접수중 금융감사부문 보험계리직군 인턴 D-3 2026.12.14 ~ 2026.12.21 23:59 수시 일반채용 인턴 (새 창",
+     "title": "접수중 금융감사부문 보험계리직군 인턴 D-2 2026.12.14 ~ 2026.12.21 23:59 수시 일반채용 인턴 (새 창",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137360"
     },
     {
-     "title": "접수중 컨설팅부문 Digital 컨설팅 인턴 D-3 2026.12.14 ~ 2026.12.21 23:59 수시 일반채용 인턴 ",
+     "title": "접수중 컨설팅부문 Digital 컨설팅 인턴 D-2 2026.12.14 ~ 2026.12.21 23:59 수시 일반채용 인턴 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137379"
     },
     {
-     "title": "접수중 금융감사본부 공인회계사 [경력] D-4 2026.12.10 ~ 2026.12.22 23:59 수시 일반채용 경력 (새 ",
+     "title": "접수중 금융감사본부 공인회계사 [경력] D-3 2026.12.10 ~ 2026.12.22 23:59 수시 일반채용 경력 (새 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137145"
     },
     {
-     "title": "접수중 컨설팅부문 내부감사 공인회계사 경력직 채용 D-5 2026.12.09 ~ 2026.12.23 23:59 수시 일반채용 ",
+     "title": "접수중 컨설팅부문 내부감사 공인회계사 경력직 채용 D-4 2026.12.09 ~ 2026.12.23 23:59 수시 일반채용 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131297"
     }
    ],
@@ -1065,7 +1065,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 30305,
+    "browser_html_len": 30302,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1144,7 +1144,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "[미래에셋생명] 2027 상반기 경력사원 채용 (정보보호원) 12월 23일 오전 9시 마감 5일 남음 정보보호팀 IT 정보보호",
+     "title": "[미래에셋생명] 2027 상반기 경력사원 채용 (정보보호원) 12월 23일 오전 9시 마감 4일 남음 정보보호팀 IT 정보보호",
      "url": "https://miraeassetlife.ninehire.site/job_posting/Diu3jm7i"
     }
    ],
@@ -1276,9 +1276,9 @@
    "key": "hanainsure",
    "company": "하나손보",
    "url": "https://www.hanainsure.co.kr/recruit/notify/jobList",
-   "list_ok": true,
+   "list_ok": false,
    "method": "browser",
-   "fallback_used": true,
+   "fallback_used": false,
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 0,
@@ -1289,25 +1289,8 @@
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
-   "error": "",
-   "note": "브라우저 렌더링 실패 — 렌더링 실패: Error (requests는 200)",
-   "sample_links": [],
-   "probe": {
-    "requests_status": 200,
-    "requests_error": "",
-    "requests_html_len": 12787,
-    "requests_anchor_count": 4,
-    "browser_ok": false,
-    "browser_error": "렌더링 실패: Error",
-    "browser_html_len": 0,
-    "browser_anchor_count": 0,
-    "unique_links_sample": [],
-    "matched_by_pattern": 0,
-    "link_include": [
-     "https://www.hanainsure.co.kr/recruit/notify/jobView?sHireNo="
-    ],
-    "verdict": "브라우저 렌더링 실패 — 렌더링 실패: Error (requests는 200)"
-   },
+   "error": "렌더링 실패: TimeoutError",
+   "note": "URL이 바뀌었거나 차단됐을 수 있습니다. sources.json의 url을 확인하세요.",
    "filtered": {
     "notjob": 0,
     "employment": 0,
@@ -1382,7 +1365,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 [ABL생명] 선임계리사지원팀/계리분석팀 인턴채용 D-2 2026.12.11 ~ 2026.12.20 23:59 수시 일",
+     "title": "접수중 [ABL생명] 선임계리사지원팀/계리분석팀 인턴채용 D-1 2026.12.11 ~ 2026.12.20 23:59 수시 일",
      "url": "https://abl.recruiter.co.kr/career/jobs/137280"
     },
     {
@@ -1539,20 +1522,6 @@
    "deadline": "2026-12-06",
    "has_detail": true,
    "first_seen": "2026-11-25"
-  },
-  {
-   "id": "1f6976f34dcebb73",
-   "company": "ABL생명",
-   "title": "접수중 [ABL생명] 총무지원팀 계약직 채용 D-1 2026.08.21 ~ 2026.08.31 23:59 수시 일반채용 경력",
-   "url": "https://abl.recruiter.co.kr/career/jobs/125709",
-   "source_key": "abl_recruiter",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-08-31 마감으로 오늘(2026-09-01) 기준 경과",
-   "deadline": "2026-08-31",
-   "has_detail": true,
-   "first_seen": "2026-08-30"
   },
   {
    "id": "c21a98c4dd851739",
@@ -2827,6 +2796,20 @@
    "deadline": "2026-10-19",
    "has_detail": true,
    "first_seen": "2026-10-08"
+  },
+  {
+   "id": "d90cb49944e0a3ca",
+   "company": "EY한영",
+   "title": "접수중 세무부문 패밀리비즈니스팀 경력(시니어~) D-5 2026.12.18 ~ 2026.12.24 10:00 수시 일반채용 경력 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137928",
+   "source_key": "eycareers_kr",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "2026-12-24",
+   "has_detail": true,
+   "first_seen": "2026-12-19"
   },
   {
    "id": "a3f9ae9259a658b3",
@@ -4383,20 +4366,6 @@
    "first_seen": "2026-08-30"
   },
   {
-   "id": "f70cd0ea4a08d186",
-   "company": "신한라이프",
-   "title": "접수마감 보험리스크관리 담당자 (~8/23 연장) 2026.08.11 ~ 2026.08.23 23:59 수시 일반채용 경력",
-   "url": "https://shinhan-life.recruiter.co.kr/career/jobs/124675",
-   "source_key": "shinhan_life",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-08-23 마감으로 오늘(2026-08-30) 기준 경과",
-   "deadline": "2026-08-23",
-   "has_detail": true,
-   "first_seen": "2026-08-30"
-  },
-  {
    "id": "11dbbfa8c9c23fce",
    "company": "신한라이프",
    "title": "접수중 2026 신한라이프 신입채용 D-9 2026.10.07 ~ 2026.10.16 17:00 공채 일반채용 신입",
@@ -4423,20 +4392,6 @@
    "deadline": "2026-12-01",
    "has_detail": true,
    "first_seen": "2026-09-22"
-  },
-  {
-   "id": "4b2146d68776f032",
-   "company": "신한라이프",
-   "title": "접수중 GA상품팀 디자이너(계약직) D-5 2026.10.19 ~ 2026.10.25 23:59 수시 일반채용 경력",
-   "url": "https://shinhan-life.recruiter.co.kr/career/jobs/131621",
-   "source_key": "shinhan_life",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-11-01 마감으로 오늘(2026-11-02) 기준 경과",
-   "deadline": "2026-11-01",
-   "has_detail": true,
-   "first_seen": "2026-10-20"
   },
   {
    "id": "fcf239147438b26a",
