@@ -1,24 +1,24 @@
 {
- "updated_at": "2026-12-20 10:42",
- "updated_at_iso": "2026-12-20T10:42:46.902686+09:00",
+ "updated_at": "2026-12-21 10:52",
+ "updated_at_iso": "2026-12-21T10:52:36.875658+09:00",
  "stats": {
   "total": 238,
   "fit_yes": 0,
   "pending": 0,
-  "unjudged": 19,
-  "expired": 203,
-  "ai_skipped_expired": 1,
+  "unjudged": 18,
+  "expired": 204,
+  "ai_skipped_expired": 3,
   "ai_skipped_filter": 1,
   "excluded_notjob": 0,
   "excluded_employment": 1,
-  "excluded_expired": 1,
+  "excluded_expired": 3,
   "excluded_ai": 0,
   "stale_days": 30,
   "crawl_only": true,
-  "new_this_run": 1,
+  "new_this_run": 3,
   "ai_calls": 0,
   "ai_errors": 0,
-  "browser_pages": 32
+  "browser_pages": 33
  },
  "sources": [
   {
@@ -666,7 +666,7 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59434,
+    "browser_html_len": 59438,
     "browser_anchor_count": 95,
     "unique_links_sample": [
      {
@@ -781,9 +781,9 @@
    "key": "hanwhain",
    "company": "한화생명/한화손보",
    "url": "https://www.hanwhain.com/portal/apply/recruit",
-   "list_ok": true,
+   "list_ok": false,
    "method": "browser",
-   "fallback_used": true,
+   "fallback_used": false,
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 0,
@@ -794,102 +794,8 @@
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
-   "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 29개 있으나 패턴에 맞는 것 0개",
-   "sample_links": [],
-   "probe": {
-    "requests_status": 200,
-    "requests_error": "",
-    "requests_html_len": 3001,
-    "requests_anchor_count": 0,
-    "browser_ok": true,
-    "browser_error": "",
-    "browser_html_len": 473418,
-    "browser_anchor_count": 29,
-    "unique_links_sample": [
-     {
-      "text": "",
-      "url": "https://www.hanwhain.com/portal"
-     },
-     {
-      "text": "걸어온 길",
-      "url": "https://www.hanwhain.com/portal/hanwha/history"
-     },
-     {
-      "text": "핵심가치",
-      "url": "https://www.hanwhain.com/portal/hanwha/key-value"
-     },
-     {
-      "text": "브랜드비전",
-      "url": "https://www.hanwhain.com/portal/hanwha/brand"
-     },
-     {
-      "text": "계열사 소개",
-      "url": "https://www.hanwhain.com/portal/subsidiary"
-     },
-     {
-      "text": "채용공고",
-      "url": "https://www.hanwhain.com/portal/apply/recruit"
-     },
-     {
-      "text": "인재 POOL",
-      "url": "https://www.hanwhain.com/portal/apply/pool"
-     },
-     {
-      "text": "자주하는 질문",
-      "url": "https://www.hanwhain.com/portal/inquiry/faq"
-     },
-     {
-      "text": "1:1문의",
-      "url": "https://www.hanwhain.com/portal/mypage?rtn=qna"
-     },
-     {
-      "text": "로그인",
-      "url": "https://www.hanwhain.com/portal/login/login"
-     },
-     {
-      "text": "개인정보처리방침",
-      "url": "https://www.hanwhain.com/portal/policies/PrivacyPolicy"
-     },
-     {
-      "text": "이용약관",
-      "url": "https://www.hanwhain.com/portal/policies/TermsOfService"
-     },
-     {
-      "text": "한화 그룹",
-      "url": "https://www.hanwha.co.kr"
-     },
-     {
-      "text": "사이트 이용 문의",
-      "url": "https://www.hanwhain.com/portal/inquiry/faq?openLast=Y"
-     },
-     {
-      "text": "YouTube",
-      "url": "https://www.youtube.com/user/hanwhadays"
-     },
-     {
-      "text": "Instagram",
-      "url": "https://www.instagram.com/hanwhadays/"
-     },
-     {
-      "text": "facebook",
-      "url": "https://www.facebook.com/hanwhadays"
-     },
-     {
-      "text": "x",
-      "url": "https://x.com/hanwha_official"
-     },
-     {
-      "text": "blog",
-      "url": "https://blog.naver.com/hanwhadays"
-     }
-    ],
-    "matched_by_pattern": 0,
-    "link_include": [
-     "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq="
-    ],
-    "verdict": "link_include 패턴 불일치 — 링크는 29개 있으나 패턴에 맞는 것 0개"
-   }
+   "error": "렌더링 실패: TimeoutError",
+   "note": "URL이 바뀌었거나 차단됐을 수 있습니다. sources.json의 url을 확인하세요."
   },
   {
    "key": "career_kyobo",
@@ -1051,7 +957,7 @@
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/137205"
     },
     {
-     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 D-Day (새 창)",
+     "title": "수시 일반채용 경력 [DB하이텍] 인사기획 경력채용 수시 26.12.10~26.12.20 23:59 마감 (새 창)",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/137101"
     },
     {
@@ -1122,17 +1028,21 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 9,
-   "new_found": 0,
+   "links_found": 10,
+   "new_found": 1,
    "detail_ok": 0,
-   "detail_failed": 0,
+   "detail_failed": 1,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "",
+   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
    "sample_links": [
+    {
+     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-13 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경",
+     "url": "https://hi.recruiter.co.kr/career/jobs/137788"
+    },
     {
      "title": "접수마감 2026 현대해상 하반기 경력직 채용 2026.11.10 ~ 2026.11.23 23:59 수시 일반채용 경력 (새 ",
      "url": "https://hi.recruiter.co.kr/career/jobs/133605"
@@ -1142,28 +1052,24 @@
      "url": "https://hi.recruiter.co.kr/career/jobs/126918"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(무안) D-1 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(무안) D-Day 2026.12.15 ~ 2026.12.21 18:00 수시",
      "url": "https://hi.recruiter.co.kr/career/jobs/137454"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(당진) D-1 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(당진) D-Day 2026.12.15 ~ 2026.12.21 18:00 수시",
      "url": "https://hi.recruiter.co.kr/career/jobs/137453"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(거제) D-1 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(거제) D-Day 2026.12.15 ~ 2026.12.21 18:00 수시",
      "url": "https://hi.recruiter.co.kr/career/jobs/137452"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(충주) D-1 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(충주) D-Day 2026.12.15 ~ 2026.12.21 18:00 수시",
      "url": "https://hi.recruiter.co.kr/career/jobs/137450"
     },
     {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(목포) D-1 2026.12.15 ~ 2026.12.21 18:00 수시 일",
+     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(목포) D-Day 2026.12.15 ~ 2026.12.21 18:00 수시",
      "url": "https://hi.recruiter.co.kr/career/jobs/137447"
-    },
-    {
-     "title": "접수중 2027년 현대해상 산전후 대체업무직 채용(강릉) D-1 2026.12.15 ~ 2026.12.21 18:00 수시 일",
-     "url": "https://hi.recruiter.co.kr/career/jobs/137445"
     }
    ]
   },
@@ -1513,8 +1419,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 1,
-   "detail_ok": 1,
+   "new_found": 2,
+   "detail_ok": 2,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -1524,36 +1430,36 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 감사부문 Forensic & Integrity Services [경력] D-Day 2026.10.30 ~ 2026.12",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/126676"
-    },
-    {
-     "title": "접수중 컨설팅부문 데이터 분석 전문가 (Data Scientist) D-Day 2026.12.04 ~ 2026.12.20 23",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131957"
-    },
-    {
-     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-Day 202",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169"
-    },
-    {
-     "title": "접수중 금융감사부문 보험계리직군 인턴 D-1 2026.12.14 ~ 2026.12.21 23:59 수시 일반채용 인턴 (새 창",
+     "title": "접수중 금융감사부문 보험계리직군 인턴 D-Day 2026.12.14 ~ 2026.12.21 23:59 수시 일반채용 인턴 (새",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137360"
     },
     {
-     "title": "접수중 컨설팅부문 Digital 컨설팅 인턴 D-1 2026.12.14 ~ 2026.12.21 23:59 수시 일반채용 인턴 ",
+     "title": "접수중 컨설팅부문 Digital 컨설팅 인턴 D-Day 2026.12.14 ~ 2026.12.21 23:59 수시 일반채용 인",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137379"
     },
     {
-     "title": "접수중 금융감사본부 공인회계사 [경력] D-2 2026.12.10 ~ 2026.12.22 23:59 수시 일반채용 경력 (새 ",
+     "title": "접수중 금융감사본부 공인회계사 [경력] D-1 2026.12.10 ~ 2026.12.22 23:59 수시 일반채용 경력 (새 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137145"
     },
     {
-     "title": "접수중 컨설팅부문 내부감사 공인회계사 경력직 채용 D-3 2026.12.09 ~ 2026.12.23 23:59 수시 일반채용 ",
+     "title": "접수중 컨설팅부문 내부감사 공인회계사 경력직 채용 D-2 2026.12.09 ~ 2026.12.23 23:59 수시 일반채용 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131297"
     },
     {
-     "title": "접수중 세무부문 패밀리비즈니스팀 경력(시니어~) D-4 2026.12.18 ~ 2026.12.24 10:00 수시 일반채용 경",
+     "title": "접수중 세무부문 패밀리비즈니스팀 경력(시니어~) D-3 2026.12.18 ~ 2026.12.24 10:00 수시 일반채용 경",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137928"
+    },
+    {
+     "title": "접수중 감사부문 AI 신사업 기획 및 IT 내부회계 PA [경력] D-6 2026.12.10 ~ 2026.12.27 00:00",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137188"
+    },
+    {
+     "title": "접수중 EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴 D-6 2026.12.18",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137870"
+    },
+    {
+     "title": "접수중 컨설팅부문 EMP팀 AI 인턴 D-6 2026.12.18 ~ 2026.12.27 23:59 수시 일반채용 신입 (새 창",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917"
     }
    ]
   },
@@ -1601,7 +1507,7 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 15,
+   "links_found": 0,
    "new_found": 0,
    "detail_ok": 0,
    "detail_failed": 0,
@@ -1610,41 +1516,24 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "",
-   "sample_links": [
-    {
-     "title": "[AIAPP] Training Management & Development (교육 관리 및 개발 담당)",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Training-Management---Development-------_JR-72466?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] Product & Sales Enablement Manager",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Product-Strategy---Training-Manager_JR-58455?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Asset-Linked and Foreign Currency Separate Accounts Portfolio Manager",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Asset-Linked-and-Foreign-Currency-Separate-Accounts-Portfolio-Manager_JR-72171?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Product Marketing Professional",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Marketing-Professional_JR-72170?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] IT Operation & Planning Professional (IT운영 및 기획 담당자)",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--IT-Operation---Planning-Professional--IT----_JR-70949?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] Data Analysis Manager",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Data---Security-Analysis-Manager_JR-66541?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] Application Development Lead (IT 개발 리드)",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Application-Development-Lead--IT---_JR-66538?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "건강 상품 개발 담당자",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/---_JR-70914-1?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    }
-   ]
+   "note": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개",
+   "sample_links": [],
+   "probe": {
+    "requests_status": 429,
+    "requests_error": "HTTP 429",
+    "requests_html_len": 0,
+    "requests_anchor_count": 0,
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 30304,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
+    "matched_by_pattern": 0,
+    "link_include": [
+     "/external/job/"
+    ],
+    "verdict": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개"
+   }
   },
   {
    "key": "metlifecareers",
@@ -1705,7 +1594,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "[미래에셋생명] 2027 상반기 경력사원 채용 (정보보호원) 12월 23일 오전 9시 마감 3일 남음 정보보호팀 IT 정보보호",
+     "title": "[미래에셋생명] 2027 상반기 경력사원 채용 (정보보호원) 12월 23일 오전 9시 마감 2일 남음 정보보호팀 IT 정보보호",
      "url": "https://miraeassetlife.ninehire.site/job_posting/Diu3jm7i"
     }
    ]
@@ -1737,7 +1626,7 @@
     "requests_anchor_count": 15,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 86166,
+    "browser_html_len": 86215,
     "browser_anchor_count": 14,
     "unique_links_sample": [
      {
@@ -1839,10 +1728,10 @@
    "note": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
-    "requests_status": null,
-    "requests_error": "요청 실패: ConnectionError",
-    "requests_html_len": 0,
-    "requests_anchor_count": 0,
+    "requests_status": 200,
+    "requests_error": "",
+    "requests_html_len": 12787,
+    "requests_anchor_count": 4,
     "browser_ok": true,
     "browser_error": "",
     "browser_html_len": 12785,
@@ -1927,7 +1816,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 [ABL생명] 선임계리사지원팀/계리분석팀 인턴채용 D-Day 2026.12.11 ~ 2026.12.20 23:59 수시",
+     "title": "접수마감 [ABL생명] 선임계리사지원팀/계리분석팀 인턴채용 2026.12.11 ~ 2026.12.20 23:59 수시 일반채용",
      "url": "https://abl.recruiter.co.kr/career/jobs/137280"
     },
     {
@@ -1955,6 +1844,71 @@
  ],
  "jobs": [
   {
+   "id": "86438660137db5c2",
+   "source_key": "hi_recruiter",
+   "company": "현대해상",
+   "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-13 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력 (새 창)",
+   "url": "https://hi.recruiter.co.kr/career/jobs/137788",
+   "detail_title": "현대해상",
+   "detail_status": "thin",
+   "deadline_guess": "2027-01-03",
+   "fit": "unjudged",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "role": "",
+   "confidence": "low",
+   "ai_status": "skipped",
+   "stage": "unjudged",
+   "status": "대기",
+   "deadline": "2027-01-03",
+   "judged_at": "2026-12-21 10:52",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "has_detail": false
+  },
+  {
+   "id": "289413f44fa3a0b8",
+   "source_key": "eycareers_kr",
+   "company": "EY한영",
+   "title": "접수중 컨설팅부문 EMP팀 AI 인턴 D-6 2026.12.18 ~ 2026.12.27 23:59 수시 일반채용 신입 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917",
+   "detail_title": "EY한영",
+   "detail_status": "ok",
+   "deadline_guess": "2026-12-27",
+   "fit": "no",
+   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
+   "role": "",
+   "confidence": "high",
+   "ai_status": "prefilter",
+   "stage": "employment",
+   "status": "제외",
+   "deadline": "2026-12-27",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "has_detail": true
+  },
+  {
+   "id": "02e5c416d8c874f5",
+   "source_key": "eycareers_kr",
+   "company": "EY한영",
+   "title": "접수중 컨설팅부문_인재 Pool 등록 상시채용 2026.06.05 ~ 영입 종료 시 상시 상시채용 경력 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/117865",
+   "detail_title": "EY한영",
+   "detail_status": "ok",
+   "deadline_guess": "상시",
+   "fit": "unjudged",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "role": "",
+   "confidence": "low",
+   "ai_status": "skipped",
+   "stage": "unjudged",
+   "status": "대기",
+   "deadline": "상시",
+   "judged_at": "2026-12-21 10:52",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "has_detail": true
+  },
+  {
    "id": "c62744de4071d29f",
    "source_key": "eycareers_kr",
    "company": "EY한영",
@@ -1972,7 +1926,7 @@
    "status": "제외",
    "deadline": "2026-12-27",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -1992,9 +1946,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-24",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2014,9 +1968,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-27",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2036,9 +1990,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2059,7 +2013,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2080,7 +2034,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2101,7 +2055,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2122,7 +2076,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2143,7 +2097,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2164,7 +2118,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2185,7 +2139,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2206,7 +2160,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2227,7 +2181,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2248,7 +2202,7 @@
    "status": "제외",
    "deadline": "2027-01-22",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2269,7 +2223,7 @@
    "status": "제외",
    "deadline": "2026-12-24",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2289,9 +2243,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-27",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2332,9 +2286,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2354,9 +2308,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2418,9 +2372,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-24",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2441,7 +2395,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2461,9 +2415,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-23",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2483,9 +2437,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-31",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2505,9 +2459,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-22",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2519,17 +2473,17 @@
    "detail_title": "DB그룹",
    "detail_status": "thin",
    "deadline_guess": "2026-12-20",
-   "fit": "unjudged",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "fit": "expired",
+   "reason": "마감일 필터 — 2026-12-20 마감으로 오늘(2026-12-21) 기준 경과",
    "role": "",
    "confidence": "low",
-   "ai_status": "skipped",
-   "stage": "unjudged",
-   "status": "대기",
+   "ai_status": "skipped_expired",
+   "stage": "expired",
+   "status": "제외",
    "deadline": "2026-12-20",
    "judged_at": "2026-12-20 10:42",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2607,17 +2561,17 @@
    "detail_title": "EY한영",
    "detail_status": "ok",
    "deadline_guess": "2026-12-20",
-   "fit": "unjudged",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "fit": "expired",
+   "reason": "마감일 필터 — 2026-12-20 마감으로 오늘(2026-12-21) 기준 경과",
    "role": "",
    "confidence": "low",
-   "ai_status": "skipped",
-   "stage": "unjudged",
-   "status": "대기",
+   "ai_status": "skipped_expired",
+   "stage": "expired",
+   "status": "제외",
    "deadline": "2026-12-20",
    "judged_at": "2026-12-20 10:42",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2680,7 +2634,7 @@
    "status": "제외",
    "deadline": "2026-12-17",
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2735,17 +2689,17 @@
    "detail_title": "채용 | 우리금융그룹",
    "detail_status": "ok",
    "deadline_guess": "2026-12-20",
-   "fit": "unjudged",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "fit": "expired",
+   "reason": "마감일 필터 — 2026-12-20 마감으로 오늘(2026-12-21) 기준 경과",
    "role": "",
    "confidence": "low",
-   "ai_status": "skipped",
-   "stage": "unjudged",
-   "status": "대기",
+   "ai_status": "skipped_expired",
+   "stage": "expired",
+   "status": "제외",
    "deadline": "2026-12-20",
    "judged_at": "2026-12-20 10:42",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2765,9 +2719,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2788,7 +2742,7 @@
    "status": "제외",
    "deadline": "2026-12-09",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2874,7 +2828,7 @@
    "deadline": "2026-12-16",
    "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -2895,7 +2849,7 @@
    "status": "제외",
    "deadline": "2026-12-09",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -2937,9 +2891,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -3196,7 +3150,7 @@
    "deadline": "2026-12-08",
    "judged_at": "2026-12-08 17:01",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -3218,7 +3172,7 @@
    "deadline": "2026-12-06",
    "judged_at": "2026-12-06 12:43",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -3260,7 +3214,7 @@
    "status": "제외",
    "deadline": "2027-03-19",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -3324,7 +3278,7 @@
    "deadline": "2026-12-06",
    "judged_at": "2026-12-06 12:43",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -3344,9 +3298,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -3366,9 +3320,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -3411,7 +3365,7 @@
    "deadline": "2026-11-26",
    "judged_at": "2026-11-26 13:43",
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -3476,7 +3430,7 @@
    "deadline": "",
    "judged_at": "2026-12-19 10:55",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -3519,7 +3473,7 @@
    "status": "제외",
    "deadline": "2026-11-29",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -3583,7 +3537,7 @@
    "status": "제외",
    "deadline": "2026-12-04",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -3604,7 +3558,7 @@
    "status": "제외",
    "deadline": "2026-12-04",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -3625,7 +3579,7 @@
    "status": "제외",
    "deadline": "상시",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -3713,7 +3667,7 @@
    "deadline": "2026-11-30",
    "judged_at": "2026-11-30 12:58",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -3971,7 +3925,7 @@
    "status": "제외",
    "deadline": "2026-11-30",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -3992,7 +3946,7 @@
    "status": "제외",
    "deadline": "2026-11-30",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -4014,7 +3968,7 @@
    "deadline": "2026-11-23",
    "judged_at": "2026-11-23 12:32",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": false
   },
   {
@@ -4188,7 +4142,7 @@
    "deadline": "2026-11-15",
    "judged_at": "2026-11-15 11:25",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -4251,9 +4205,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-01",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -4275,7 +4229,7 @@
    "deadline": "2026-11-15",
    "judged_at": "2026-11-15 11:25",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -4341,7 +4295,7 @@
    "deadline": "2026-11-18",
    "judged_at": "2026-11-18 13:02",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -4384,7 +4338,7 @@
    "deadline": "2026-11-30",
    "judged_at": "2026-11-30 12:58",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -4628,27 +4582,6 @@
    "has_detail": true
   },
   {
-   "id": "fbd46a6ccbe9a3ad",
-   "source_key": "eycareers_kr",
-   "company": "EY한영",
-   "title": "접수중 컨설팅부문 수요예측 데이터 분석 인턴 D-9 2026.10.30 ~ 2026.11.08 23:59 수시 일반채용 인턴",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/132864",
-   "detail_title": "EY한영 채용 | 컨설팅부문 수요예측 데이터 분석 인턴",
-   "detail_status": "ok",
-   "deadline_guess": "2026-11-08",
-   "fit": "no",
-   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
-   "role": "",
-   "confidence": "high",
-   "ai_status": "prefilter",
-   "stage": "employment",
-   "status": "제외",
-   "deadline": "2026-11-08",
-   "first_seen": "2026-10-30",
-   "last_seen": "2026-11-06",
-   "has_detail": true
-  },
-  {
    "id": "06403ba3e0915739",
    "source_key": "metlifecareers",
    "company": "메트라이프",
@@ -4667,28 +4600,7 @@
    "deadline": "",
    "judged_at": "2026-11-28 13:33",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-20",
-   "has_detail": true
-  },
-  {
-   "id": "7f90b300cc5eb294",
-   "source_key": "careers_kbfg",
-   "company": "KB금융지주",
-   "title": "「성장지원본부」 직원 채용",
-   "url": "https://careers.kbfg.com/apply/936",
-   "detail_title": "KB Careers",
-   "detail_status": "ok",
-   "deadline_guess": "2027-01-02",
-   "fit": "no",
-   "reason": "고용형태 제외 — 본문 앞부분에서 '계약직' 발견 (경력/정규직 표현 없음)",
-   "role": "",
-   "confidence": "high",
-   "ai_status": "prefilter",
-   "stage": "employment",
-   "status": "제외",
-   "deadline": "2027-01-02",
-   "first_seen": "2026-10-29",
-   "last_seen": "2026-11-06",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -4731,7 +4643,7 @@
    "deadline": "",
    "judged_at": "2026-11-27 13:49",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -4776,28 +4688,6 @@
    "judged_at": "2026-11-08 11:05",
    "first_seen": "2026-10-24",
    "last_seen": "2026-11-09",
-   "has_detail": true
-  },
-  {
-   "id": "92662bd36597e565",
-   "source_key": "eycareers_kr",
-   "company": "EY한영",
-   "title": "접수중 마켓부문 BMC 글로벌 사회공헌 프로그램 담당 계약직 [경력] D-12 2026.10.23 ~ 2026.11.05 23:59 수시 일반채용 신입",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/132178",
-   "detail_title": "EY한영 채용 | 마켓부문 BMC 글로벌 사회공헌 프로그램 담당 계약직 [경력]",
-   "detail_status": "ok",
-   "deadline_guess": "2026-11-05",
-   "fit": "expired",
-   "reason": "마감일 필터 — 2026-11-05 마감으로 오늘(2026-11-06) 기준 경과",
-   "role": "",
-   "confidence": "low",
-   "ai_status": "skipped_expired",
-   "stage": "expired",
-   "status": "제외",
-   "deadline": "2026-11-05",
-   "judged_at": "2026-11-05 12:14",
-   "first_seen": "2026-10-24",
-   "last_seen": "2026-11-06",
    "has_detail": true
   },
   {
@@ -4903,7 +4793,7 @@
    "deadline": "",
    "judged_at": "2026-11-22 11:51",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5185,7 +5075,7 @@
    "deadline": "상시",
    "judged_at": "2026-11-20 12:53",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5207,7 +5097,7 @@
    "deadline": "상시",
    "judged_at": "2026-11-20 12:53",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5228,7 +5118,7 @@
    "status": "제외",
    "deadline": "2026-11-02",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5250,7 +5140,7 @@
    "deadline": "2026-11-02",
    "judged_at": "2026-11-02 11:08",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5272,7 +5162,7 @@
    "deadline": "2026-11-02",
    "judged_at": "2026-11-02 11:08",
    "first_seen": "2026-10-21",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5381,7 +5271,7 @@
    "deadline": "상시",
    "judged_at": "2026-11-16 11:36",
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5619,7 +5509,7 @@
    "status": "제외",
    "deadline": "2026-10-16",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5792,7 +5682,7 @@
    "deadline": "2026-12-01",
    "judged_at": "2026-12-01 20:32",
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5814,7 +5704,7 @@
    "deadline": "2026-12-01",
    "judged_at": "2026-12-01 20:32",
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5836,7 +5726,7 @@
    "deadline": "2026-12-01",
    "judged_at": "2026-12-01 20:32",
    "first_seen": "2026-09-22",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5858,7 +5748,7 @@
    "deadline": "2026-10-12",
    "judged_at": "2026-10-12 11:07",
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -5880,7 +5770,7 @@
    "deadline": "상시",
    "judged_at": "2026-10-16 10:01",
    "first_seen": "2026-09-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6076,7 +5966,7 @@
    "status": "제외",
    "deadline": "2026-09-21",
    "first_seen": "2026-09-05",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6290,7 +6180,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-30 10:52",
    "first_seen": "2026-08-31",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6312,7 +6202,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-30 10:52",
    "first_seen": "2026-08-31",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6354,9 +6244,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2026-12-31",
-   "judged_at": "2026-12-20 10:42",
+   "judged_at": "2026-12-21 10:52",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6421,7 +6311,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6443,7 +6333,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6465,7 +6355,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6487,7 +6377,7 @@
    "deadline": "2026-08-30",
    "judged_at": "2026-08-30 16:38",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6509,7 +6399,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6553,7 +6443,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6597,7 +6487,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6641,7 +6531,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6663,7 +6553,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6685,7 +6575,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6706,7 +6596,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6727,7 +6617,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6748,7 +6638,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6769,7 +6659,7 @@
    "status": "제외",
    "deadline": "2026-10-02",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6791,7 +6681,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6812,7 +6702,7 @@
    "status": "제외",
    "deadline": "2026-04-05",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6833,7 +6723,7 @@
    "status": "제외",
    "deadline": "2025-04-27",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6854,7 +6744,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6876,7 +6766,7 @@
    "deadline": "",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6897,7 +6787,7 @@
    "status": "제외",
    "deadline": "상시",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
@@ -6919,7 +6809,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "has_detail": true
   },
   {
