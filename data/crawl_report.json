@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-24 12:01",
+ "generated_at": "2026-12-25 11:54",
  "summary": {
-  "crawled_total": 241,
+  "crawled_total": 244,
   "passed": 0,
   "waiting": 23,
   "excluded_notjob": 0,
   "excluded_employment": 2,
-  "excluded_expired": 1,
+  "excluded_expired": 4,
   "excluded_ai": 0
  },
  "sources": [
@@ -28,17 +28,17 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 95개 있으나 패턴에 맞는 것 0개",
+   "note": "link_include 패턴 불일치 — 링크는 94개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 53194,
+    "requests_html_len": 53217,
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59369,
-    "browser_anchor_count": 95,
+    "browser_html_len": 58046,
+    "browser_anchor_count": 94,
     "unique_links_sample": [
      {
       "text": "삼성",
@@ -145,7 +145,7 @@
     "link_include": [
      "https://www.samsungcareers.com/hr/?no="
     ],
-    "verdict": "link_include 패턴 불일치 — 링크는 95개 있으나 패턴에 맞는 것 0개"
+    "verdict": "link_include 패턴 불일치 — 링크는 94개 있으나 패턴에 맞는 것 0개"
    },
    "filtered": {
     "notjob": 0,
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 471313,
+    "browser_html_len": 472263,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -474,7 +474,7 @@
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 0
+    "expired": 1
    }
   },
   {
@@ -540,7 +540,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-10 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경",
+     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-9 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
      "url": "https://hi.recruiter.co.kr/career/jobs/137788"
     },
     {
@@ -596,7 +596,7 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 1개 있으나 패턴에 맞는 것 0개",
+   "note": "link_include 패턴 불일치 — 링크는 20개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
     "requests_status": 200,
@@ -605,14 +605,71 @@
     "requests_anchor_count": 1,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 21999,
-    "browser_anchor_count": 1,
-    "unique_links_sample": [],
+    "browser_html_len": 47570,
+    "browser_anchor_count": 20,
+    "unique_links_sample": [
+     {
+      "text": "회사소개",
+      "url": "https://kbinsure.recruiter.co.kr/career/company"
+     },
+     {
+      "text": "CEO소개",
+      "url": "https://kbinsure.recruiter.co.kr/career/CEO"
+     },
+     {
+      "text": "수상실적",
+      "url": "https://kbinsure.recruiter.co.kr/career/premier"
+     },
+     {
+      "text": "찾아오시는 길",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://www.kbinsure.co.kr/CU601040001.ec"
+     },
+     {
+      "text": "채용정보",
+      "url": "https://kbinsure.recruiter.co.kr/career/process"
+     },
+     {
+      "text": "진행 중인 채용공고",
+      "url": "https://kbinsure.recruiter.co.kr/career/job_posting"
+     },
+     {
+      "text": "채용 FAQ",
+      "url": "https://kbinsure.recruiter.co.kr/career/job_posting(1)"
+     },
+     {
+      "text": "1:1 문의 ↗",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/career?viewType=QnA"
+     },
+     {
+      "text": "입사지원",
+      "url": "https://kbinsure.recruiter.co.kr/career/apply"
+     },
+     {
+      "text": "지원서 수정 ↗",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/career?viewType=ResumeUpdate"
+     },
+     {
+      "text": "마이페이지 ↗",
+      "url": "https://kbinsure.recruiter.co.kr/career/https://kbinsure.recruiter.co.kr/v1/applicant/my-page/login"
+     },
+     {
+      "text": "인사제도",
+      "url": "https://kbinsure.recruiter.co.kr/career/talent"
+     },
+     {
+      "text": "인재육성",
+      "url": "https://kbinsure.recruiter.co.kr/career/talent_course"
+     },
+     {
+      "text": "복리후생",
+      "url": "https://kbinsure.recruiter.co.kr/career/welfare"
+     }
+    ],
     "matched_by_pattern": 0,
     "link_include": [
      "https://kbinsure.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn="
     ],
-    "verdict": "link_include 패턴 불일치 — 링크는 1개 있으나 패턴에 맞는 것 0개"
+    "verdict": "link_include 패턴 불일치 — 링크는 20개 있으나 패턴에 맞는 것 0개"
    },
    "filtered": {
     "notjob": 0,
@@ -785,42 +842,42 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 감사부문 AI 신사업 기획 및 IT 내부회계 PA [경력] D-3 2026.12.10 ~ 2026.12.27 00:00",
+     "title": "접수중 감사부문 AI 신사업 기획 및 IT 내부회계 PA [경력] D-2 2026.12.10 ~ 2026.12.27 00:00",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137188"
     },
     {
-     "title": "접수중 EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴 D-3 2026.12.18",
+     "title": "접수중 EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴 D-2 2026.12.18",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137870"
     },
     {
-     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-3 2026.",
+     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-2 2026.",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169"
     },
     {
-     "title": "접수중 컨설팅부문 EMP팀 AI 인턴 D-3 2026.12.18 ~ 2026.12.27 23:59 수시 일반채용 신입 (새 창",
+     "title": "접수중 컨설팅부문 EMP팀 AI 인턴 D-2 2026.12.18 ~ 2026.12.27 23:59 수시 일반채용 신입 (새 창",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917"
     },
     {
-     "title": "접수중 컨설팅부문 DX 컨설팅 인턴 D-4 2026.12.21 ~ 2026.12.28 23:59 수시 일반채용 인턴 (새 창)",
+     "title": "접수중 컨설팅부문 DX 컨설팅 인턴 D-3 2026.12.21 ~ 2026.12.28 23:59 수시 일반채용 인턴 (새 창)",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138006"
     },
     {
-     "title": "접수중 컨설팅부문 산업 리서치 인턴 D-5 2026.12.23 ~ 2026.12.29 23:59 수시 일반채용 인턴 (새 창)",
+     "title": "접수중 경영지원본부 인사실 채용팀 인턴 D-4 2026.12.24 ~ 2026.12.29 12:00 수시 일반채용 신입 (새 ",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138470"
+    },
+    {
+     "title": "접수중 컨설팅부문 산업 리서치 인턴 D-4 2026.12.23 ~ 2026.12.29 23:59 수시 일반채용 인턴 (새 창)",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138356"
     },
     {
-     "title": "접수중 감사부문 감사지원팀 CoE ADC_Audit 인턴 채용 D-6 2026.12.23 ~ 2026.12.30 23:59 수",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138313"
-    },
-    {
-     "title": "접수중 감사부문 PI/ERP 컨설턴트 [경력] D-10 2026.12.22 ~ 2027.01.03 00:00 수시 일반채용 경",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138248"
+     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-5 2026.12.24 ~ 2026.12.30 13:59 수시 일반채용 인턴",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492"
     }
    ],
    "filtered": {
     "notjob": 0,
     "employment": 2,
-    "expired": 0
+    "expired": 1
    }
   },
   {
@@ -890,7 +947,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 98573,
+    "browser_html_len": 30317,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -902,7 +959,7 @@
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 0
+    "expired": 2
    }
   },
   {
@@ -914,9 +971,9 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 6,
-   "new_found": 1,
-   "detail_ok": 1,
+   "links_found": 5,
+   "new_found": 0,
+   "detail_ok": 0,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -936,10 +993,6 @@
     {
      "title": "AI/Digital Innovation Manager",
      "url": "https://www.metlifecareers.com/ko_KR/ml/JobDetail/AI-Digital-Innovation-Manager/21683"
-    },
-    {
-     "title": "Enterprise Infrastructure Engineer",
-     "url": "https://www.metlifecareers.com/ko_KR/ml/JobDetail/Enterprise-Infrastructure-Engineer/21659"
     },
     {
      "title": "Software Development Engineer",
@@ -979,11 +1032,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 212126,
+    "requests_html_len": 212127,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 182162,
+    "browser_html_len": 182214,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -995,7 +1048,7 @@
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 1
+    "expired": 0
    }
   },
   {
@@ -1075,13 +1128,13 @@
    "note": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
-    "requests_status": 200,
-    "requests_error": "",
-    "requests_html_len": 12787,
-    "requests_anchor_count": 4,
+    "requests_status": null,
+    "requests_error": "타임아웃",
+    "requests_html_len": 0,
+    "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 12785,
+    "browser_html_len": 12778,
     "browser_anchor_count": 4,
     "unique_links_sample": [
      {
@@ -1114,38 +1167,34 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 0,
-   "new_found": 0,
+   "links_found": 4,
+   "new_found": 4,
    "detail_ok": 0,
-   "detail_failed": 0,
+   "detail_failed": 4,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "link_include 패턴 불일치 — 링크는 1개 있으나 패턴에 맞는 것 0개",
-   "sample_links": [],
-   "probe": {
-    "requests_status": 200,
-    "requests_error": "",
-    "requests_html_len": 438487,
-    "requests_anchor_count": 0,
-    "browser_ok": true,
-    "browser_error": "",
-    "browser_html_len": 487275,
-    "browser_anchor_count": 1,
-    "unique_links_sample": [
-     {
-      "text": "하나생명",
-      "url": "https://hanalife.co.kr/"
-     }
-    ],
-    "matched_by_pattern": 0,
-    "link_include": [
-     "https://hanalife.careerlink.kr/jobs/"
-    ],
-    "verdict": "link_include 패턴 불일치 — 링크는 1개 있으나 패턴에 맞는 것 0개"
-   },
+   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
+   "sample_links": [
+    {
+     "title": "[하나생명] 재무관리 경력사원 채용 경력 7년 이상 | 정규직 | 2026.12.24 ~ 2027.01.06 23:59 | D",
+     "url": "https://hanalife.careerlink.kr/jobs/RC20261224041182"
+    },
+    {
+     "title": "[하나생명] 계약보전 담당 경력사원 채용 경력 4년 이상 | 정규직 | 2026.12.24 ~ 2027.01.06 23:59 ",
+     "url": "https://hanalife.careerlink.kr/jobs/RC20261224041183"
+    },
+    {
+     "title": "[하나생명] 언더라이터 경력사원 채용 경력 2년 이상 | 정규직 | 2026.12.24 ~ 2027.01.06 23:59 | ",
+     "url": "https://hanalife.careerlink.kr/jobs/RC20261224041185"
+    },
+    {
+     "title": "[하나생명] 사고보험금 심사 및 지급 경력사원 채용 경력 2년 이상 | 정규직 | 2026.12.24 ~ 2027.01.06 ",
+     "url": "https://hanalife.careerlink.kr/jobs/RC20261224041184"
+    }
+   ],
    "filtered": {
     "notjob": 0,
     "employment": 0,
@@ -1351,10 +1400,10 @@
    "title": "Asset-Linked and Foreign Currency Separate Accounts Portfolio Manager",
    "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Asset-Linked-and-Foreign-Currency-Separate-Accounts-Portfolio-Manager_JR-72171?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da",
    "source_key": "aia",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 마감일을 읽지 못했고 발견일(2026-11-24)로부터 30일 경과",
    "deadline": "",
    "has_detail": true,
    "first_seen": "2026-11-24"
@@ -1407,10 +1456,10 @@
    "title": "Product Marketing Professional",
    "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Marketing-Professional_JR-72170?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da",
    "source_key": "aia",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 마감일을 읽지 못했고 발견일(2026-11-24)로부터 30일 경과",
    "deadline": "",
    "has_detail": true,
    "first_seen": "2026-11-24"
@@ -1813,10 +1862,10 @@
    "title": "수시 일반채용 신입 [DB생명] 2026년 하반기 경력사원(IT보안, 디지털마케팅) 채용 수시 26.12.11~26.12.24 23:59 D-13 (새 창)",
    "url": "https://dbgroup.recruiter.co.kr/career/jobs/137205",
    "source_key": "dbgroup",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 2026-12-24 마감으로 오늘(2026-12-25) 기준 경과",
    "deadline": "2026-12-24",
    "has_detail": false,
    "first_seen": "2026-12-11"
@@ -2242,20 +2291,6 @@
    "first_seen": "2026-12-18"
   },
   {
-   "id": "14f410382bb567eb",
-   "company": "EY한영",
-   "title": "접수중 감사부문 디지털 감사 & AI 리스크 분석 인턴 D-5 2026.11.04 ~ 2026.11.11 00:00 수시 일반채용 신입 (새 창)",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/133364",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-11-11",
-   "has_detail": true,
-   "first_seen": "2026-11-06"
-  },
-  {
    "id": "93d4d5db2dd67039",
    "company": "EY한영",
    "title": "접수중 감사부문 포렌식팀 인턴(전환형) D-5 2026.10.13 ~ 2026.10.19 10:00 수시 일반채용 인턴",
@@ -2296,6 +2331,20 @@
    "deadline": "2026-11-12",
    "has_detail": true,
    "first_seen": "2026-11-09"
+  },
+  {
+   "id": "ba9b805eecc50e89",
+   "company": "EY한영",
+   "title": "접수중 경영지원본부 인사실 채용팀 인턴 D-4 2026.12.24 ~ 2026.12.29 12:00 수시 일반채용 신입 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138470",
+   "source_key": "eycareers_kr",
+   "status": "제외",
+   "stage": "employment",
+   "stage_label": "3단계 고용형태",
+   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
+   "deadline": "2026-12-29",
+   "has_detail": true,
+   "first_seen": "2026-12-25"
   },
   {
    "id": "318bc1e096111feb",
@@ -2564,20 +2613,6 @@
    "first_seen": "2026-10-23"
   },
   {
-   "id": "e735645bbd92d3ef",
-   "company": "EY한영",
-   "title": "접수중 세무부문 국제조세 및 M&A(경력) D-3 2026.11.02 ~ 2026.11.09 09:00 수시 일반채용 경력 (새 창)",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131386",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-11-09 마감으로 오늘(2026-11-10) 기준 경과",
-   "deadline": "2026-11-09",
-   "has_detail": true,
-   "first_seen": "2026-11-06"
-  },
-  {
    "id": "5a4ddff2c149f9b9",
    "company": "EY한영",
    "title": "접수중 세무부문 복합조세팀 경력 D-11 2026.11.11 ~ 2026.11.23 10:00 수시 일반채용 경력 (새 창)",
@@ -2625,10 +2660,10 @@
    "title": "접수중 세무부문 패밀리비즈니스팀 경력(시니어~) D-5 2026.12.18 ~ 2026.12.24 10:00 수시 일반채용 경력 (새 창)",
    "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137928",
    "source_key": "eycareers_kr",
-   "status": "대기",
-   "stage": "unjudged",
-   "stage_label": "5단계 AI 적합도(미실행)",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "status": "제외",
+   "stage": "expired",
+   "stage_label": "4단계 마감일",
+   "reason": "마감일 필터 — 2026-12-24 마감으로 오늘(2026-12-25) 기준 경과",
    "deadline": "2026-12-24",
    "has_detail": true,
    "first_seen": "2026-12-19"
@@ -2968,6 +3003,20 @@
    "deadline": "2026-12-07",
    "has_detail": true,
    "first_seen": "2026-12-03"
+  },
+  {
+   "id": "f1aacbbb8953f0f0",
+   "company": "EY한영",
+   "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-5 2026.12.24 ~ 2026.12.30 13:59 수시 일반채용 인턴 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492",
+   "source_key": "eycareers_kr",
+   "status": "제외",
+   "stage": "employment",
+   "stage_label": "3단계 고용형태",
+   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
+   "deadline": "2026-12-30",
+   "has_detail": true,
+   "first_seen": "2026-12-25"
   },
   {
    "id": "7f90ff2762296a0d",
@@ -3712,20 +3761,6 @@
    "first_seen": "2026-08-30"
   },
   {
-   "id": "0cd145e7047f3c03",
-   "company": "PwC삼일",
-   "title": "Risk Assurance 본부 Trust팀 경력직 채용",
-   "url": "https://www.pwc.com/kr/ko/career/experienced/r260106.html",
-   "source_key": "pwc",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 마감일을 읽지 못했고 발견일(2026-08-30)로부터 30일 경과",
-   "deadline": "상시",
-   "has_detail": true,
-   "first_seen": "2026-08-30"
-  },
-  {
    "id": "df1055c010ab06de",
    "company": "PwC삼일",
    "title": "Risk Assurance 본부 Trust팀 경력직 채용 - Cybersecurity (AI Security)",
@@ -4314,6 +4349,20 @@
    "first_seen": "2026-10-31"
   },
   {
+   "id": "aa5ade5b966e7af8",
+   "company": "하나생명",
+   "title": "[하나생명] 계약보전 담당 경력사원 채용 경력 4년 이상 | 정규직 | 2026.12.24 ~ 2027.01.06 23:59 | D-12",
+   "url": "https://hanalife.careerlink.kr/jobs/RC20261224041183",
+   "source_key": "hanalife",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "",
+   "has_detail": false,
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "72560150374fa21c",
    "company": "하나생명",
    "title": "[하나생명] 민원 담당 경력사원 채용 경력 10년 이상 | 계약직 | 2026.10.13 ~ 2026.10.26 23:59 | D-12",
@@ -4342,6 +4391,34 @@
    "first_seen": "2026-10-22"
   },
   {
+   "id": "58c07beafcb60020",
+   "company": "하나생명",
+   "title": "[하나생명] 사고보험금 심사 및 지급 경력사원 채용 경력 2년 이상 | 정규직 | 2026.12.24 ~ 2027.01.06 23:59 | D-12",
+   "url": "https://hanalife.careerlink.kr/jobs/RC20261224041184",
+   "source_key": "hanalife",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "",
+   "has_detail": false,
+   "first_seen": "2026-12-25"
+  },
+  {
+   "id": "1a994fc0b426681d",
+   "company": "하나생명",
+   "title": "[하나생명] 언더라이터 경력사원 채용 경력 2년 이상 | 정규직 | 2026.12.24 ~ 2027.01.06 23:59 | D-12",
+   "url": "https://hanalife.careerlink.kr/jobs/RC20261224041185",
+   "source_key": "hanalife",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "",
+   "has_detail": false,
+   "first_seen": "2026-12-25"
+  },
+  {
    "id": "c8811ab80ce78265",
    "company": "하나생명",
    "title": "[하나생명] 재무관리 경력사원 채용 경력 7년 이상 | 정규직 | 2026.10.13 ~ 2026.10.26 23:59 | D-12",
@@ -4354,6 +4431,20 @@
    "deadline": "",
    "has_detail": false,
    "first_seen": "2026-10-14"
+  },
+  {
+   "id": "cffcbea74425b273",
+   "company": "하나생명",
+   "title": "[하나생명] 재무관리 경력사원 채용 경력 7년 이상 | 정규직 | 2026.12.24 ~ 2027.01.06 23:59 | D-12",
+   "url": "https://hanalife.careerlink.kr/jobs/RC20261224041182",
+   "source_key": "hanalife",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "",
+   "has_detail": false,
+   "first_seen": "2026-12-25"
   },
   {
    "id": "5e20b295674e3779",
