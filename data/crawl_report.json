@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-25 11:54",
+ "generated_at": "2026-12-26 11:46",
  "summary": {
-  "crawled_total": 244,
+  "crawled_total": 238,
   "passed": 0,
-  "waiting": 23,
-  "excluded_notjob": 0,
-  "excluded_employment": 2,
-  "excluded_expired": 4,
+  "waiting": 24,
+  "excluded_notjob": 2,
+  "excluded_employment": 0,
+  "excluded_expired": 0,
   "excluded_ai": 0
  },
  "sources": [
@@ -37,7 +37,7 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 58046,
+    "browser_html_len": 58045,
     "browser_anchor_count": 94,
     "unique_links_sample": [
      {
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 472263,
+    "browser_html_len": 472259,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -474,7 +474,7 @@
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 1
+    "expired": 0
    }
   },
   {
@@ -500,11 +500,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 0,
+    "requests_html_len": 346,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 39,
+    "browser_html_len": 379,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -540,7 +540,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-9 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
+     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-8 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
      "url": "https://hi.recruiter.co.kr/career/jobs/137788"
     },
     {
@@ -831,8 +831,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 2,
-   "detail_ok": 2,
+   "new_found": 0,
+   "detail_ok": 0,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -842,42 +842,42 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 감사부문 AI 신사업 기획 및 IT 내부회계 PA [경력] D-2 2026.12.10 ~ 2026.12.27 00:00",
+     "title": "접수중 감사부문 AI 신사업 기획 및 IT 내부회계 PA [경력] D-1 2026.12.10 ~ 2026.12.27 00:00",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137188"
     },
     {
-     "title": "접수중 EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴 D-2 2026.12.18",
+     "title": "접수중 EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴 D-1 2026.12.18",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137870"
     },
     {
-     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-2 2026.",
+     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-1 2026.",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169"
     },
     {
-     "title": "접수중 컨설팅부문 EMP팀 AI 인턴 D-2 2026.12.18 ~ 2026.12.27 23:59 수시 일반채용 신입 (새 창",
+     "title": "접수중 컨설팅부문 EMP팀 AI 인턴 D-1 2026.12.18 ~ 2026.12.27 23:59 수시 일반채용 신입 (새 창",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917"
     },
     {
-     "title": "접수중 컨설팅부문 DX 컨설팅 인턴 D-3 2026.12.21 ~ 2026.12.28 23:59 수시 일반채용 인턴 (새 창)",
+     "title": "접수중 컨설팅부문 DX 컨설팅 인턴 D-2 2026.12.21 ~ 2026.12.28 23:59 수시 일반채용 인턴 (새 창)",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138006"
     },
     {
-     "title": "접수중 경영지원본부 인사실 채용팀 인턴 D-4 2026.12.24 ~ 2026.12.29 12:00 수시 일반채용 신입 (새 ",
+     "title": "접수중 경영지원본부 인사실 채용팀 인턴 D-3 2026.12.24 ~ 2026.12.29 12:00 수시 일반채용 신입 (새 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138470"
     },
     {
-     "title": "접수중 컨설팅부문 산업 리서치 인턴 D-4 2026.12.23 ~ 2026.12.29 23:59 수시 일반채용 인턴 (새 창)",
+     "title": "접수중 컨설팅부문 산업 리서치 인턴 D-3 2026.12.23 ~ 2026.12.29 23:59 수시 일반채용 인턴 (새 창)",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138356"
     },
     {
-     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-5 2026.12.24 ~ 2026.12.30 13:59 수시 일반채용 인턴",
+     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-4 2026.12.24 ~ 2026.12.30 13:59 수시 일반채용 인턴",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492"
     }
    ],
    "filtered": {
     "notjob": 0,
-    "employment": 2,
-    "expired": 1
+    "employment": 0,
+    "expired": 0
    }
   },
   {
@@ -929,37 +929,54 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 0,
-   "new_found": 0,
+   "links_found": 17,
+   "new_found": 3,
    "detail_ok": 0,
-   "detail_failed": 0,
+   "detail_failed": 3,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개",
-   "sample_links": [],
-   "probe": {
-    "requests_status": 429,
-    "requests_error": "HTTP 429",
-    "requests_html_len": 0,
-    "requests_anchor_count": 0,
-    "browser_ok": true,
-    "browser_error": "",
-    "browser_html_len": 30317,
-    "browser_anchor_count": 0,
-    "unique_links_sample": [],
-    "matched_by_pattern": 0,
-    "link_include": [
-     "/external/job/"
-    ],
-    "verdict": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개"
-   },
+   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
+   "sample_links": [
+    {
+     "title": "Generative AI Systems & AIA+ Mobile Application Developer",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Generative-AI-Systems----AIA--Mobile-Application-Developer_JR-72822?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "Generative AI Systems Developer",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Generative-AI-Systems-Developer_JR-72825?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "AI & Cloud Security Specialist",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/AI---Cloud-Security-Specialist_JR-72821?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "[AIAPP] Training Management & Development (교육 관리 및 개발 담당)",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Training-Management---Development-------_JR-72466?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "[AIAPP] Product & Sales Enablement Manager",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Product-Strategy---Training-Manager_JR-58455?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "Asset-Linked and Foreign Currency Separate Accounts Portfolio Manager",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Asset-Linked-and-Foreign-Currency-Separate-Accounts-Portfolio-Manager_JR-72171?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "Product Marketing Professional",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Marketing-Professional_JR-72170?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    },
+    {
+     "title": "[AIAPP] IT Operation & Planning Professional (IT운영 및 기획 담당자)",
+     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--IT-Operation---Planning-Professional--IT----_JR-70949?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
+    }
+   ],
    "filtered": {
-    "notjob": 0,
+    "notjob": 2,
     "employment": 0,
-    "expired": 2
+    "expired": 0
    }
   },
   {
@@ -1032,11 +1049,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 212127,
+    "requests_html_len": 212177,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 182214,
+    "browser_html_len": 182162,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1129,7 +1146,7 @@
    "sample_links": [],
    "probe": {
     "requests_status": null,
-    "requests_error": "타임아웃",
+    "requests_error": "요청 실패: ConnectionError",
     "requests_html_len": 0,
     "requests_anchor_count": 0,
     "browser_ok": true,
@@ -1168,15 +1185,15 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 4,
-   "new_found": 4,
+   "new_found": 0,
    "detail_ok": 0,
-   "detail_failed": 4,
+   "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
+   "note": "",
    "sample_links": [
     {
      "title": "[하나생명] 재무관리 경력사원 채용 경력 7년 이상 | 정규직 | 2026.12.24 ~ 2027.01.06 23:59 | D",
@@ -1395,6 +1412,20 @@
    "first_seen": "2026-09-11"
   },
   {
+   "id": "ba0a058ae1d0f9b8",
+   "company": "AIA생명",
+   "title": "AI & Cloud Security Specialist",
+   "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/AI---Cloud-Security-Specialist_JR-72821?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da",
+   "source_key": "aia",
+   "status": "제외",
+   "stage": "notjob",
+   "stage_label": "2단계 채용공고 여부",
+   "reason": "채용공고 아님 — 제목에 채용/모집 표현이 없고 본문에도 담당업무·자격요건·접수기간이 없음",
+   "deadline": "",
+   "has_detail": false,
+   "first_seen": "2026-12-26"
+  },
+  {
    "id": "8e39e90ad2bf0922",
    "company": "AIA생명",
    "title": "Asset-Linked and Foreign Currency Separate Accounts Portfolio Manager",
@@ -1421,6 +1452,34 @@
    "deadline": "",
    "has_detail": true,
    "first_seen": "2026-09-05"
+  },
+  {
+   "id": "a0fd7903aa475c3f",
+   "company": "AIA생명",
+   "title": "Generative AI Systems & AIA+ Mobile Application Developer",
+   "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Generative-AI-Systems----AIA--Mobile-Application-Developer_JR-72822?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da",
+   "source_key": "aia",
+   "status": "대기",
+   "stage": "unjudged",
+   "stage_label": "5단계 AI 적합도(미실행)",
+   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "deadline": "",
+   "has_detail": false,
+   "first_seen": "2026-12-26"
+  },
+  {
+   "id": "ed6da7010ac8aadd",
+   "company": "AIA생명",
+   "title": "Generative AI Systems Developer",
+   "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Generative-AI-Systems-Developer_JR-72825?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da",
+   "source_key": "aia",
+   "status": "제외",
+   "stage": "notjob",
+   "stage_label": "2단계 채용공고 여부",
+   "reason": "채용공고 아님 — 제목에 채용/모집 표현이 없고 본문에도 담당업무·자격요건·접수기간이 없음",
+   "deadline": "",
+   "has_detail": false,
+   "first_seen": "2026-12-26"
   },
   {
    "id": "bdad242499738419",
@@ -1787,20 +1846,6 @@
    "first_seen": "2026-09-29"
   },
   {
-   "id": "f648184501d8cb9a",
-   "company": "DB그룹",
-   "title": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (10월) 수시 26.10.16~26.10.29 23:59 D-12",
-   "url": "https://dbgroup.recruiter.co.kr/career/jobs/131527",
-   "source_key": "dbgroup",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-29 마감으로 오늘(2026-10-30) 기준 경과",
-   "deadline": "2026-10-29",
-   "has_detail": true,
-   "first_seen": "2026-10-17"
-  },
-  {
    "id": "d2c6984d88dd51e1",
    "company": "DB그룹",
    "title": "수시 일반채용 경력 [DB하이텍] 경력사원 공개채용 (11월) 수시 26.11.25~26.12.08 23:59 D-13 (새 창)",
@@ -1883,20 +1928,6 @@
    "deadline": "2026-10-11",
    "has_detail": true,
    "first_seen": "2026-10-02"
-  },
-  {
-   "id": "349a002c5563c4d4",
-   "company": "DB그룹",
-   "title": "수시 일반채용 신입/경력 [DB하이텍] 상우캠퍼스 안전관리(방재) 신입 채용 수시 26.10.19~26.11.08 23:59 D-19",
-   "url": "https://dbgroup.recruiter.co.kr/career/jobs/131590",
-   "source_key": "dbgroup",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-11-08 마감으로 오늘(2026-11-09) 기준 경과",
-   "deadline": "2026-11-08",
-   "has_detail": true,
-   "first_seen": "2026-10-20"
   },
   {
    "id": "7ba2018b159f1d70",
@@ -2123,20 +2154,6 @@
    "first_seen": "2026-11-24"
   },
   {
-   "id": "c0307ec1b770ae73",
-   "company": "EY한영",
-   "title": "접수중 EY Parthenon VCS 팀(Value Creation Strategy, 운영혁신전략) 컨설턴트 D-1 2026.10.19 ~ 2026.11.01 23:59 수시 일반채용 경력",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/131628",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-11-01 마감으로 오늘(2026-11-02) 기준 경과",
-   "deadline": "2026-11-01",
-   "has_detail": true,
-   "first_seen": "2026-10-31"
-  },
-  {
    "id": "c62744de4071d29f",
    "company": "EY한영",
    "title": "접수중 EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴 D-7 2026.12.18 ~ 2026.12.27 00:00 수시 일반채용 인턴 (새 창)",
@@ -2319,20 +2336,6 @@
    "first_seen": "2026-11-24"
   },
   {
-   "id": "653fb9f7de11fd95",
-   "company": "EY한영",
-   "title": "접수중 경영지원본부 Talent 채용팀 인턴 D-3 2026.11.06 ~ 2026.11.12 12:00 수시 일반채용 신입 (새 창)",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/133659",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-11-12",
-   "has_detail": true,
-   "first_seen": "2026-11-09"
-  },
-  {
    "id": "ba9b805eecc50e89",
    "company": "EY한영",
    "title": "접수중 경영지원본부 인사실 채용팀 인턴 D-4 2026.12.24 ~ 2026.12.29 12:00 수시 일반채용 신입 (새 창)",
@@ -2403,20 +2406,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "c0bcf6d6f6411104",
-   "company": "EY한영",
-   "title": "접수중 금융감사부문 컨설팅 인턴(전환형) D-3 2026.10.23 ~ 2026.10.27 09:00 수시 일반채용 인턴",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/132216",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-10-27",
-   "has_detail": true,
-   "first_seen": "2026-10-24"
-  },
-  {
    "id": "f74efb91bb3c95f3",
    "company": "EY한영",
    "title": "접수중 금융컨설팅본부 AI&Data팀 단기인턴(AI&PI) D-3 2026.12.04 ~ 2026.12.07 23:59 수시 일반채용 인턴 (새 창)",
@@ -2485,34 +2474,6 @@
    "deadline": "2027-01-03",
    "has_detail": true,
    "first_seen": "2026-12-22"
-  },
-  {
-   "id": "b5ceacac44224d38",
-   "company": "EY한영",
-   "title": "접수중 금융컨설팅본부 IT컨설팅 (AXIS팀) 인턴 D-2 2026.11.06 ~ 2026.11.11 23:59 수시 일반채용 인턴 (새 창)",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/133715",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-11-11",
-   "has_detail": true,
-   "first_seen": "2026-11-09"
-  },
-  {
-   "id": "33a6ca8206a6b184",
-   "company": "EY한영",
-   "title": "접수중 금융컨설팅본부 계리팀 경력직 전문가 채용 D-11 2026.10.06 ~ 2026.10.18 23:59 수시 일반채용 신입/경력",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/130523",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-18 마감으로 오늘(2026-10-19) 기준 경과",
-   "deadline": "2026-10-18",
-   "has_detail": true,
-   "first_seen": "2026-10-07"
   },
   {
    "id": "6d5c61be585609b7",
@@ -4053,34 +4014,6 @@
    "deadline": "",
    "has_detail": true,
    "first_seen": "2026-10-29"
-  },
-  {
-   "id": "efa85a9e45a0ab7a",
-   "company": "메트라이프",
-   "title": "Actuarial Professional",
-   "url": "https://www.metlifecareers.com/ko_KR/ml/JobDetail/Actuarial-Professional-Regular/20390",
-   "source_key": "metlifecareers",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 마감일을 읽지 못했고 발견일(2026-09-02)로부터 30일 경과",
-   "deadline": "",
-   "has_detail": true,
-   "first_seen": "2026-09-02"
-  },
-  {
-   "id": "9b4ddfa0117c6056",
-   "company": "메트라이프",
-   "title": "Corporate Counsel",
-   "url": "https://www.metlifecareers.com/ko_KR/ml/JobDetail/Corporate-Counsel/20567",
-   "source_key": "metlifecareers",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 마감일을 읽지 못했고 발견일(2026-09-15)로부터 30일 경과",
-   "deadline": "",
-   "has_detail": true,
-   "first_seen": "2026-09-15"
   },
   {
    "id": "f61cf3a096b93bd5",
