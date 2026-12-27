@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26 11:46",
+ "generated_at": "2026-12-27 11:17",
  "summary": {
-  "crawled_total": 238,
+  "crawled_total": 232,
   "passed": 0,
   "waiting": 24,
-  "excluded_notjob": 2,
+  "excluded_notjob": 0,
   "excluded_employment": 0,
   "excluded_expired": 0,
   "excluded_ai": 0
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 472259,
+    "browser_html_len": 472262,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -500,11 +500,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 346,
+    "requests_html_len": 345,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 379,
+    "browser_html_len": 378,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -540,7 +540,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-8 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
+     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-7 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
      "url": "https://hi.recruiter.co.kr/career/jobs/137788"
     },
     {
@@ -601,11 +601,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 24076,
+    "requests_html_len": 24119,
     "requests_anchor_count": 1,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 47570,
+    "browser_html_len": 47492,
     "browser_anchor_count": 20,
     "unique_links_sample": [
      {
@@ -842,36 +842,36 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 감사부문 AI 신사업 기획 및 IT 내부회계 PA [경력] D-1 2026.12.10 ~ 2026.12.27 00:00",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137188"
-    },
-    {
-     "title": "접수중 EY Parthenon VCS팀(Value Creation Strategy)채용 전환형 인턴 D-1 2026.12.18",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137870"
-    },
-    {
-     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-1 2026.",
+     "title": "접수중 감사부문 RPM(Resource Planning Management)팀 운영관리 계약직 [신입/경력] D-Day 202",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/136169"
     },
     {
-     "title": "접수중 컨설팅부문 EMP팀 AI 인턴 D-1 2026.12.18 ~ 2026.12.27 23:59 수시 일반채용 신입 (새 창",
+     "title": "접수중 컨설팅부문 EMP팀 AI 인턴 D-Day 2026.12.18 ~ 2026.12.27 23:59 수시 일반채용 신입 (새",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/137917"
     },
     {
-     "title": "접수중 컨설팅부문 DX 컨설팅 인턴 D-2 2026.12.21 ~ 2026.12.28 23:59 수시 일반채용 인턴 (새 창)",
+     "title": "접수중 컨설팅부문 DX 컨설팅 인턴 D-1 2026.12.21 ~ 2026.12.28 23:59 수시 일반채용 인턴 (새 창)",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138006"
     },
     {
-     "title": "접수중 경영지원본부 인사실 채용팀 인턴 D-3 2026.12.24 ~ 2026.12.29 12:00 수시 일반채용 신입 (새 ",
+     "title": "접수중 경영지원본부 인사실 채용팀 인턴 D-2 2026.12.24 ~ 2026.12.29 12:00 수시 일반채용 신입 (새 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138470"
     },
     {
-     "title": "접수중 컨설팅부문 산업 리서치 인턴 D-3 2026.12.23 ~ 2026.12.29 23:59 수시 일반채용 인턴 (새 창)",
+     "title": "접수중 컨설팅부문 산업 리서치 인턴 D-2 2026.12.23 ~ 2026.12.29 23:59 수시 일반채용 인턴 (새 창)",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138356"
     },
     {
-     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-4 2026.12.24 ~ 2026.12.30 13:59 수시 일반채용 인턴",
+     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-3 2026.12.24 ~ 2026.12.30 13:59 수시 일반채용 인턴",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492"
+    },
+    {
+     "title": "접수중 감사부문 감사지원팀 CoE ADC_Audit 인턴 채용 D-3 2026.12.23 ~ 2026.12.30 23:59 수",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138313"
+    },
+    {
+     "title": "접수중 감사부문 PI/ERP 컨설턴트 [경력] D-7 2026.12.22 ~ 2027.01.03 00:00 수시 일반채용 경력",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138248"
     }
    ],
    "filtered": {
@@ -929,52 +929,35 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 17,
-   "new_found": 3,
+   "links_found": 0,
+   "new_found": 0,
    "detail_ok": 0,
-   "detail_failed": 3,
+   "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
-   "sample_links": [
-    {
-     "title": "Generative AI Systems & AIA+ Mobile Application Developer",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Generative-AI-Systems----AIA--Mobile-Application-Developer_JR-72822?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Generative AI Systems Developer",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Generative-AI-Systems-Developer_JR-72825?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "AI & Cloud Security Specialist",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/AI---Cloud-Security-Specialist_JR-72821?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] Training Management & Development (교육 관리 및 개발 담당)",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Training-Management---Development-------_JR-72466?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] Product & Sales Enablement Manager",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Product-Strategy---Training-Manager_JR-58455?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Asset-Linked and Foreign Currency Separate Accounts Portfolio Manager",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Asset-Linked-and-Foreign-Currency-Separate-Accounts-Portfolio-Manager_JR-72171?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Product Marketing Professional",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Marketing-Professional_JR-72170?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] IT Operation & Planning Professional (IT운영 및 기획 담당자)",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--IT-Operation---Planning-Professional--IT----_JR-70949?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    }
-   ],
+   "note": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개",
+   "sample_links": [],
+   "probe": {
+    "requests_status": 429,
+    "requests_error": "HTTP 429",
+    "requests_html_len": 0,
+    "requests_anchor_count": 0,
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 30310,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
+    "matched_by_pattern": 0,
+    "link_include": [
+     "/external/job/"
+    ],
+    "verdict": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개"
+   },
    "filtered": {
-    "notjob": 2,
+    "notjob": 0,
     "employment": 0,
     "expired": 0
    }
@@ -1049,11 +1032,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 212177,
+    "requests_html_len": 212125,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 182162,
+    "browser_html_len": 182212,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -3078,20 +3061,6 @@
    "first_seen": "2026-11-10"
   },
   {
-   "id": "139f3736d94644d6",
-   "company": "KB금융지주",
-   "title": "「파생상품 지역전문 마케터」 전문직무직원 채용",
-   "url": "https://careers.kbfg.com/apply/935",
-   "source_key": "careers_kbfg",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 본문 앞부분에서 '계약직' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-11-17",
-   "has_detail": true,
-   "first_seen": "2026-10-29"
-  },
-  {
    "id": "93ca67cd1a059254",
    "company": "KB금융지주",
    "title": "연금영업추진부 경력직(연봉계약직) 채용",
@@ -3638,20 +3607,6 @@
    "first_seen": "2026-08-30"
   },
   {
-   "id": "dba24d67091bfd39",
-   "company": "PwC삼일",
-   "title": "Public Service팀 Consulting Intern 채용",
-   "url": "https://www.pwc.com/kr/ko/career/experienced/r261020-3.html",
-   "source_key": "pwc",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-27 마감으로 오늘(2026-10-28) 기준 경과",
-   "deadline": "2026-10-27",
-   "has_detail": true,
-   "first_seen": "2026-10-21"
-  },
-  {
    "id": "c62c4d8c7523242d",
    "company": "PwC삼일",
    "title": "Public Service팀 내 의료헬스케어 분야 RA 인턴 채용",
@@ -3664,34 +3619,6 @@
    "deadline": "2026-12-08",
    "has_detail": true,
    "first_seen": "2026-11-26"
-  },
-  {
-   "id": "994ddb72edf8ed7e",
-   "company": "PwC삼일",
-   "title": "Public Service팀 컨설팅 인턴 채용(서울 용산 근무)",
-   "url": "https://www.pwc.com/kr/ko/career/experienced/r261021.html",
-   "source_key": "pwc",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-10-31",
-   "has_detail": true,
-   "first_seen": "2026-10-22"
-  },
-  {
-   "id": "e12ae07913a2c92a",
-   "company": "PwC삼일",
-   "title": "Public Service팀 프로젝트 (에너지) 인턴 채용",
-   "url": "https://www.pwc.com/kr/ko/career/experienced/r261020.html",
-   "source_key": "pwc",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-10-26",
-   "has_detail": true,
-   "first_seen": "2026-10-20"
   },
   {
    "id": "112e719ea699fe7f",
@@ -3790,20 +3717,6 @@
    "deadline": "상시",
    "has_detail": true,
    "first_seen": "2026-08-31"
-  },
-  {
-   "id": "fe8ec9f29256f1f5",
-   "company": "PwC삼일",
-   "title": "가치평가 서비스 업무혁신 신입인력 채용",
-   "url": "https://www.pwc.com/kr/ko/career/experienced/r260812-3.html",
-   "source_key": "pwc",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
-   "deadline": "상시",
-   "has_detail": true,
-   "first_seen": "2026-08-30"
   },
   {
    "id": "78bdec5980835361",
@@ -3916,20 +3829,6 @@
    "deadline": "상시",
    "has_detail": true,
    "first_seen": "2026-08-30"
-  },
-  {
-   "id": "ca8b973c00e29ee7",
-   "company": "PwC삼일",
-   "title": "시장 진출 자문 컨설턴트 경력직 채용",
-   "url": "https://www.pwc.com/kr/ko/career/experienced/r261012.html",
-   "source_key": "pwc",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-10-30 마감으로 오늘(2026-10-31) 기준 경과",
-   "deadline": "2026-10-30",
-   "has_detail": true,
-   "first_seen": "2026-10-14"
   },
   {
    "id": "92535dc6b6479897",
