@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-28 11:42",
+ "generated_at": "2026-12-29 13:34",
  "summary": {
   "crawled_total": 232,
   "passed": 0,
   "waiting": 24,
   "excluded_notjob": 0,
-  "excluded_employment": 0,
-  "excluded_expired": 2,
+  "excluded_employment": 2,
+  "excluded_expired": 0,
   "excluded_ai": 0
  },
  "sources": [
@@ -37,7 +37,7 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 59459,
+    "browser_html_len": 58555,
     "browser_anchor_count": 95,
     "unique_links_sample": [
      {
@@ -157,9 +157,9 @@
    "key": "hanwhain",
    "company": "한화생명/한화손보",
    "url": "https://www.hanwhain.com/portal/apply/recruit",
-   "list_ok": false,
+   "list_ok": true,
    "method": "browser",
-   "fallback_used": false,
+   "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 0,
@@ -170,8 +170,102 @@
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
-   "error": "렌더링 실패: TimeoutError",
-   "note": "URL이 바뀌었거나 차단됐을 수 있습니다. sources.json의 url을 확인하세요.",
+   "error": "",
+   "note": "link_include 패턴 불일치 — 링크는 29개 있으나 패턴에 맞는 것 0개",
+   "sample_links": [],
+   "probe": {
+    "requests_status": 200,
+    "requests_error": "",
+    "requests_html_len": 3001,
+    "requests_anchor_count": 0,
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 468523,
+    "browser_anchor_count": 29,
+    "unique_links_sample": [
+     {
+      "text": "",
+      "url": "https://www.hanwhain.com/portal"
+     },
+     {
+      "text": "걸어온 길",
+      "url": "https://www.hanwhain.com/portal/hanwha/history"
+     },
+     {
+      "text": "핵심가치",
+      "url": "https://www.hanwhain.com/portal/hanwha/key-value"
+     },
+     {
+      "text": "브랜드비전",
+      "url": "https://www.hanwhain.com/portal/hanwha/brand"
+     },
+     {
+      "text": "계열사 소개",
+      "url": "https://www.hanwhain.com/portal/subsidiary"
+     },
+     {
+      "text": "채용공고",
+      "url": "https://www.hanwhain.com/portal/apply/recruit"
+     },
+     {
+      "text": "인재 POOL",
+      "url": "https://www.hanwhain.com/portal/apply/pool"
+     },
+     {
+      "text": "자주하는 질문",
+      "url": "https://www.hanwhain.com/portal/inquiry/faq"
+     },
+     {
+      "text": "1:1문의",
+      "url": "https://www.hanwhain.com/portal/mypage?rtn=qna"
+     },
+     {
+      "text": "로그인",
+      "url": "https://www.hanwhain.com/portal/login/login"
+     },
+     {
+      "text": "개인정보처리방침",
+      "url": "https://www.hanwhain.com/portal/policies/PrivacyPolicy"
+     },
+     {
+      "text": "이용약관",
+      "url": "https://www.hanwhain.com/portal/policies/TermsOfService"
+     },
+     {
+      "text": "한화 그룹",
+      "url": "https://www.hanwha.co.kr"
+     },
+     {
+      "text": "사이트 이용 문의",
+      "url": "https://www.hanwhain.com/portal/inquiry/faq?openLast=Y"
+     },
+     {
+      "text": "YouTube",
+      "url": "https://www.youtube.com/user/hanwhadays"
+     },
+     {
+      "text": "Instagram",
+      "url": "https://www.instagram.com/hanwhadays/"
+     },
+     {
+      "text": "facebook",
+      "url": "https://www.facebook.com/hanwhadays"
+     },
+     {
+      "text": "x",
+      "url": "https://x.com/hanwha_official"
+     },
+     {
+      "text": "blog",
+      "url": "https://blog.naver.com/hanwhadays"
+     }
+    ],
+    "matched_by_pattern": 0,
+    "link_include": [
+     "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq="
+    ],
+    "verdict": "link_include 패턴 불일치 — 링크는 29개 있으나 패턴에 맞는 것 0개"
+   },
    "filtered": {
     "notjob": 0,
     "employment": 0,
@@ -227,7 +321,7 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 5,
+   "links_found": 1,
    "new_found": 0,
    "detail_ok": 0,
    "detail_failed": 0,
@@ -241,22 +335,6 @@
     {
      "title": "접수마감 디지털보안 담당자(경력)(~11/18 연장) 2026.11.04 ~ 2026.11.18 23:59 수시 일반채용 경력",
      "url": "https://shinhan-life.recruiter.co.kr/career/jobs/133314"
-    },
-    {
-     "title": "접수마감 2026 신한라이프 신입채용 2026.10.07 ~ 2026.10.16 17:00 공채 일반채용 신입 (새 창)",
-     "url": "https://shinhan-life.recruiter.co.kr/career/jobs/129985"
-    },
-    {
-     "title": "접수마감 TA(Technical Architect) 담당자(경력) 2026.09.21 ~ 2026.10.02 23:59 수시 ",
-     "url": "https://shinhan-life.recruiter.co.kr/career/jobs/128912"
-    },
-    {
-     "title": "접수마감 AI전략기획 담당자(경력) 2026.09.21 ~ 2026.10.02 23:59 수시 일반채용 경력 (새 창)",
-     "url": "https://shinhan-life.recruiter.co.kr/career/jobs/128897"
-    },
-    {
-     "title": "접수마감 보험금지급시스템 개발 및 유지보수 담당자(경력) 2026.09.21 ~ 2026.10.02 23:59 수시 일반채용 ",
-     "url": "https://shinhan-life.recruiter.co.kr/career/jobs/128878"
     }
    ],
    "filtered": {
@@ -380,7 +458,7 @@
    "filtered": {
     "notjob": 0,
     "employment": 0,
-    "expired": 1
+    "expired": 0
    }
   },
   {
@@ -406,11 +484,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 0,
+    "requests_html_len": 347,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 39,
+    "browser_html_len": 380,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -446,7 +524,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-6 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
+     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-5 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
      "url": "https://hi.recruiter.co.kr/career/jobs/137788"
     },
     {
@@ -748,51 +826,51 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 컨설팅부문 DX 컨설팅 인턴 D-Day 2026.12.21 ~ 2026.12.28 23:59 수시 일반채용 인턴 (새 ",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138006"
-    },
-    {
-     "title": "접수중 경영지원본부 인사실 채용팀 인턴 D-1 2026.12.24 ~ 2026.12.29 12:00 수시 일반채용 신입 (새 ",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138470"
-    },
-    {
-     "title": "접수중 컨설팅부문 산업 리서치 인턴 D-1 2026.12.23 ~ 2026.12.29 23:59 수시 일반채용 인턴 (새 창)",
+     "title": "접수중 컨설팅부문 산업 리서치 인턴 D-Day 2026.12.23 ~ 2026.12.29 23:59 수시 일반채용 인턴 (새 ",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138356"
     },
     {
-     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-2 2026.12.24 ~ 2026.12.30 13:59 수시 일반채용 인턴",
+     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-1 2026.12.24 ~ 2026.12.30 13:59 수시 일반채용 인턴",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492"
     },
     {
-     "title": "접수중 감사부문 감사지원팀 CoE ADC_Audit 인턴 채용 D-2 2026.12.23 ~ 2026.12.30 23:59 수",
+     "title": "접수중 감사부문 감사지원팀 CoE ADC_Audit 인턴 채용 D-1 2026.12.23 ~ 2026.12.30 23:59 수",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138313"
     },
     {
-     "title": "접수중 감사부문 PI/ERP 컨설턴트 [경력] D-6 2026.12.22 ~ 2027.01.03 00:00 수시 일반채용 경력",
+     "title": "접수중 감사부문 PI/ERP 컨설턴트 [경력] D-5 2026.12.22 ~ 2027.01.03 00:00 수시 일반채용 경력",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138248"
     },
     {
-     "title": "접수중 금융컨설팅본부 Finance팀 컨설턴트 경력직 D-6 2026.07.30 ~ 2027.01.03 23:59 수시 일반채",
+     "title": "접수중 금융컨설팅본부 Finance팀 컨설턴트 경력직 D-5 2026.07.30 ~ 2027.01.03 23:59 수시 일반채",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/123631"
     },
     {
-     "title": "접수중 금융컨설팅본부 계리팀 경력직 전문가 채용 D-6 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경",
+     "title": "접수중 금융컨설팅본부 계리팀 경력직 전문가 채용 D-5 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138054"
+    },
+    {
+     "title": "접수중 컨설팅부문 MC-GT-BT 팀 컨설턴트 경력직 D-6 2026.12.21 ~ 2027.01.04 23:59 수시 일반채",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/117888"
+    },
+    {
+     "title": "접수중 컨설팅부문 Snowflake 전문 컨설턴트(SA/SE) 경력직 D-7 2026.12.22 ~ 2027.01.05 23:",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138110"
     }
    ],
    "filtered": {
     "notjob": 0,
-    "employment": 0,
-    "expired": 1
+    "employment": 2,
+    "expired": 0
    }
   },
   {
    "key": "join_deloitte",
    "company": "Deloitte안진",
    "url": "https://join.deloitte.co.kr/",
-   "list_ok": false,
+   "list_ok": true,
    "method": "browser",
-   "fallback_used": false,
+   "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 0,
@@ -803,8 +881,23 @@
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
-   "error": "렌더링 실패: TimeoutError",
-   "note": "URL이 바뀌었거나 차단됐을 수 있습니다. sources.json의 url을 확인하세요.",
+   "error": "",
+   "note": "페이지는 열렸으나 링크(<a>)가 0개 — 목록을 JS로 그리는데 대기 시간이 부족하거나 로그인이 필요할 수 있음",
+   "sample_links": [],
+   "probe": {
+    "requests_status": 200,
+    "requests_error": "",
+    "requests_html_len": 2438,
+    "requests_anchor_count": 0,
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 2417,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
+    "matched_by_pattern": 0,
+    "link_include": [],
+    "verdict": "페이지는 열렸으나 링크(<a>)가 0개 — 목록을 JS로 그리는데 대기 시간이 부족하거나 로그인이 필요할 수 있음"
+   },
    "filtered": {
     "notjob": 0,
     "employment": 0,
@@ -820,7 +913,7 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 17,
+   "links_found": 0,
    "new_found": 0,
    "detail_ok": 0,
    "detail_failed": 0,
@@ -829,41 +922,24 @@
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "",
-   "sample_links": [
-    {
-     "title": "Generative AI Systems & AIA+ Mobile Application Developer",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Generative-AI-Systems----AIA--Mobile-Application-Developer_JR-72822?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Generative AI Systems Developer",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Generative-AI-Systems-Developer_JR-72825?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "AI & Cloud Security Specialist",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/AI---Cloud-Security-Specialist_JR-72821?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] Training Management & Development (교육 관리 및 개발 담당)",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Training-Management---Development-------_JR-72466?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] Product & Sales Enablement Manager",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--Product-Strategy---Training-Manager_JR-58455?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Asset-Linked and Foreign Currency Separate Accounts Portfolio Manager",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Asset-Linked-and-Foreign-Currency-Separate-Accounts-Portfolio-Manager_JR-72171?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "Product Marketing Professional",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/Product-Marketing-Professional_JR-72170?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    },
-    {
-     "title": "[AIAPP] IT Operation & Planning Professional (IT운영 및 기획 담당자)",
-     "url": "https://aia.wd3.myworkdayjobs.com/ko-KR/External/job/Seoul-KR-AIA-Korea/XMLNAME--AIAPP--IT-Operation---Planning-Professional--IT----_JR-70949?locationCountry=7a5a2aadf9d34086a2bfbfd408bc28da"
-    }
-   ],
+   "note": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개",
+   "sample_links": [],
+   "probe": {
+    "requests_status": 429,
+    "requests_error": "HTTP 429",
+    "requests_html_len": 0,
+    "requests_anchor_count": 0,
+    "browser_ok": true,
+    "browser_error": "",
+    "browser_html_len": 30310,
+    "browser_anchor_count": 0,
+    "unique_links_sample": [],
+    "matched_by_pattern": 0,
+    "link_include": [
+     "/external/job/"
+    ],
+    "verdict": "접근 차단 — requests 응답 429, 브라우저는 열렸으나 링크 0개"
+   },
    "filtered": {
     "notjob": 0,
     "employment": 0,
@@ -940,11 +1016,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 212128,
+    "requests_html_len": 212137,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 182211,
+    "browser_html_len": 182210,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1037,7 +1113,7 @@
    "sample_links": [],
    "probe": {
     "requests_status": null,
-    "requests_error": "타임아웃",
+    "requests_error": "요청 실패: ConnectionError",
     "requests_html_len": 0,
     "requests_anchor_count": 0,
     "browser_ok": true,
@@ -2101,6 +2177,20 @@
    "first_seen": "2026-11-25"
   },
   {
+   "id": "073b4d1d6cd1ff69",
+   "company": "EY한영",
+   "title": "접수중 감사부문 AI 솔루션 개발 및 IT 보안 인턴 D-7 2026.12.29 ~ 2027.01.05 23:59 수시 일반채용 인턴 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138694",
+   "source_key": "eycareers_kr",
+   "status": "제외",
+   "stage": "employment",
+   "stage_label": "3단계 고용형태",
+   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
+   "deadline": "2027-01-05",
+   "has_detail": true,
+   "first_seen": "2026-12-29"
+  },
+  {
    "id": "ff48fb9eea6496d0",
    "company": "EY한영",
    "title": "접수중 감사부문 AI 신사업 기획 및 IT 내부회계 PA [경력] D-9 2026.12.10 ~ 2026.12.27 00:00 수시 일반채용 경력 (새 창)",
@@ -2113,6 +2203,20 @@
    "deadline": "2026-12-27",
    "has_detail": true,
    "first_seen": "2026-12-18"
+  },
+  {
+   "id": "902a4bb091ccff59",
+   "company": "EY한영",
+   "title": "접수중 감사부문 ESG 경영 컨설턴트 인턴 D-7 2026.12.29 ~ 2027.01.05 23:59 수시 일반채용 인턴 (새 창)",
+   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138677",
+   "source_key": "eycareers_kr",
+   "status": "제외",
+   "stage": "employment",
+   "stage_label": "3단계 고용형태",
+   "reason": "고용형태 제외 — 제목에서 '인턴' 발견 (경력/정규직 표현 없음)",
+   "deadline": "2027-01-05",
+   "has_detail": true,
+   "first_seen": "2026-12-29"
   },
   {
    "id": "0eadd6324f614a98",
@@ -4103,20 +4207,6 @@
    "first_seen": "2026-12-25"
   },
   {
-   "id": "72560150374fa21c",
-   "company": "하나생명",
-   "title": "[하나생명] 민원 담당 경력사원 채용 경력 10년 이상 | 계약직 | 2026.10.13 ~ 2026.10.26 23:59 | D-12",
-   "url": "https://hanalife.careerlink.kr/jobs/RC20261013037564",
-   "source_key": "hanalife",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 마감일을 읽지 못했고 발견일(2026-10-14)로부터 30일 경과",
-   "deadline": "",
-   "has_detail": false,
-   "first_seen": "2026-10-14"
-  },
-  {
    "id": "f61c11d0dc1028ae",
    "company": "하나생명",
    "title": "[하나생명] 법무 지원 담당 경력사원 채용 경력 1년 이상 | 계약직 | 2026.10.21 ~ 2026.11.03 23:59 | D-12",
@@ -4157,20 +4247,6 @@
    "deadline": "",
    "has_detail": false,
    "first_seen": "2026-12-25"
-  },
-  {
-   "id": "c8811ab80ce78265",
-   "company": "하나생명",
-   "title": "[하나생명] 재무관리 경력사원 채용 경력 7년 이상 | 정규직 | 2026.10.13 ~ 2026.10.26 23:59 | D-12",
-   "url": "https://hanalife.careerlink.kr/jobs/RC20261013037565",
-   "source_key": "hanalife",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 마감일을 읽지 못했고 발견일(2026-10-14)로부터 30일 경과",
-   "deadline": "",
-   "has_detail": false,
-   "first_seen": "2026-10-14"
   },
   {
    "id": "cffcbea74425b273",
