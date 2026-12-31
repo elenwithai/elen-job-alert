@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30 12:16",
+ "generated_at": "2026-12-31 12:27",
  "summary": {
-  "crawled_total": 232,
+  "crawled_total": 230,
   "passed": 0,
   "waiting": 24,
   "excluded_notjob": 0,
-  "excluded_employment": 1,
+  "excluded_employment": 0,
   "excluded_expired": 0,
   "excluded_ai": 0
  },
@@ -180,7 +180,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 468501,
+    "browser_html_len": 467656,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -412,18 +412,18 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 10,
-   "new_found": 1,
+   "new_found": 0,
    "detail_ok": 0,
-   "detail_failed": 1,
+   "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
    "error": "",
-   "note": "상세 본문을 한 건도 못 가져왔습니다. 이 회사는 목록 정보만으로 판단됩니다.",
+   "note": "",
    "sample_links": [
     {
-     "title": "인턴 일반채용 [DB하이텍] 조직문화∙사회공헌 체험형 인턴 모집 인턴 26.12.30~27.01.10 23:59 D-11 (새",
+     "title": "인턴 일반채용 [DB하이텍] 조직문화∙사회공헌 체험형 인턴 모집 인턴 26.12.30~27.01.10 23:59 D-10 (새",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/138637"
     },
     {
@@ -457,7 +457,7 @@
    ],
    "filtered": {
     "notjob": 0,
-    "employment": 1,
+    "employment": 0,
     "expired": 0
    }
   },
@@ -484,11 +484,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 346,
+    "requests_html_len": 0,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 379,
+    "browser_html_len": 39,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -524,7 +524,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-4 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
+     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-3 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
      "url": "https://hi.recruiter.co.kr/career/jobs/137788"
     },
     {
@@ -730,7 +730,7 @@
    "fallback_used": true,
    "fallback_attempted": false,
    "browser_links": null,
-   "links_found": 32,
+   "links_found": 31,
    "new_found": 0,
    "detail_ok": 0,
    "detail_failed": 0,
@@ -826,36 +826,36 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-Day 2026.12.24 ~ 2026.12.30 13:59 수시 일반채용 ",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492"
-    },
-    {
-     "title": "접수중 감사부문 감사지원팀 CoE ADC_Audit 인턴 채용 D-Day 2026.12.23 ~ 2026.12.30 23:59",
-     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138313"
-    },
-    {
-     "title": "접수중 감사부문 PI/ERP 컨설턴트 [경력] D-4 2026.12.22 ~ 2027.01.03 00:00 수시 일반채용 경력",
+     "title": "접수중 감사부문 PI/ERP 컨설턴트 [경력] D-3 2026.12.22 ~ 2027.01.03 00:00 수시 일반채용 경력",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138248"
     },
     {
-     "title": "접수중 금융컨설팅본부 Finance팀 컨설턴트 경력직 D-4 2026.07.30 ~ 2027.01.03 23:59 수시 일반채",
+     "title": "접수중 금융컨설팅본부 Finance팀 컨설턴트 경력직 D-3 2026.07.30 ~ 2027.01.03 23:59 수시 일반채",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/123631"
     },
     {
-     "title": "접수중 금융컨설팅본부 계리팀 경력직 전문가 채용 D-4 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경",
+     "title": "접수중 금융컨설팅본부 계리팀 경력직 전문가 채용 D-3 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138054"
     },
     {
-     "title": "접수중 컨설팅부문 MC-GT-BT 팀 컨설턴트 경력직 D-5 2026.12.21 ~ 2027.01.04 23:59 수시 일반채",
+     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-3 2026.12.24 ~ 2027.01.03 23:59 수시 일반채용 인턴",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492"
+    },
+    {
+     "title": "접수중 컨설팅부문 MC-GT-BT 팀 컨설턴트 경력직 D-4 2026.12.21 ~ 2027.01.04 23:59 수시 일반채",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/117888"
     },
     {
-     "title": "접수중 컨설팅부문 Snowflake 전문 컨설턴트(SA/SE) 경력직 D-6 2026.12.22 ~ 2027.01.05 23:",
+     "title": "접수중 컨설팅부문 Snowflake 전문 컨설턴트(SA/SE) 경력직 D-5 2026.12.22 ~ 2027.01.05 23:",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138110"
     },
     {
-     "title": "접수중 감사부문 ESG 경영 컨설턴트 인턴 D-6 2026.12.29 ~ 2027.01.05 23:59 수시 일반채용 인턴 (",
+     "title": "접수중 감사부문 ESG 경영 컨설턴트 인턴 D-5 2026.12.29 ~ 2027.01.05 23:59 수시 일반채용 인턴 (",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138677"
+    },
+    {
+     "title": "접수중 감사부문 AI 솔루션 개발 및 IT 보안 인턴 D-5 2026.12.29 ~ 2027.01.05 23:59 수시 일반채",
+     "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138694"
     }
    ],
    "filtered": {
@@ -931,7 +931,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 30300,
+    "browser_html_len": 30324,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1016,11 +1016,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 212136,
+    "requests_html_len": 212127,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 182162,
+    "browser_html_len": 182214,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1112,10 +1112,10 @@
    "note": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
-    "requests_status": null,
-    "requests_error": "요청 실패: ConnectionError",
-    "requests_html_len": 0,
-    "requests_anchor_count": 0,
+    "requests_status": 200,
+    "requests_error": "",
+    "requests_html_len": 12780,
+    "requests_anchor_count": 4,
     "browser_ok": true,
     "browser_error": "",
     "browser_html_len": 12778,
@@ -2737,20 +2737,6 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "4fc60082257ff523",
-   "company": "EY한영",
-   "title": "접수중 전략·재무자문부문 TRS(Turnaround & Restructuring Services)팀 단기인턴 D-3 2026.11.10 ~ 2026.11.15 23:59 수시 일반채용 신입 (새 창)",
-   "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/133980",
-   "source_key": "eycareers_kr",
-   "status": "제외",
-   "stage": "employment",
-   "stage_label": "3단계 고용형태",
-   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
-   "deadline": "2026-11-15",
-   "has_detail": true,
-   "first_seen": "2026-11-12"
-  },
-  {
    "id": "20c1b411edcb60f1",
    "company": "EY한영",
    "title": "접수중 컨설팅부문 AI 서비스 기획 및 Workflow구현 컨설턴트 D-4 2026.11.24 ~ 2026.12.08 23:59 수시 일반채용 경력 (새 창)",
@@ -3071,20 +3057,6 @@
    "deadline": "2026-11-26",
    "has_detail": true,
    "first_seen": "2026-11-21"
-  },
-  {
-   "id": "4b6ba5d77412171c",
-   "company": "KB금융지주",
-   "title": "FIX·OMS 시스템 개발 경력직 채용",
-   "url": "https://careers.kbfg.com/apply/939",
-   "source_key": "careers_kbfg",
-   "status": "제외",
-   "stage": "expired",
-   "stage_label": "4단계 마감일",
-   "reason": "마감일 필터 — 2026-11-15 마감으로 오늘(2026-11-16) 기준 경과",
-   "deadline": "2026-11-15",
-   "has_detail": true,
-   "first_seen": "2026-11-10"
   },
   {
    "id": "3facc8417717da88",
