@@ -1,24 +1,24 @@
 {
- "updated_at": "2027-01-01 12:33",
- "updated_at_iso": "2027-01-01T12:33:11.922681+09:00",
+ "updated_at": "2027-01-02 12:07",
+ "updated_at_iso": "2027-01-02T12:07:10.312101+09:00",
  "stats": {
-  "total": 227,
+  "total": 226,
   "fit_yes": 0,
   "pending": 0,
-  "unjudged": 25,
+  "unjudged": 24,
   "expired": 192,
   "ai_skipped_expired": 1,
-  "ai_skipped_filter": 1,
+  "ai_skipped_filter": 0,
   "excluded_notjob": 0,
-  "excluded_employment": 1,
+  "excluded_employment": 0,
   "excluded_expired": 1,
   "excluded_ai": 0,
   "stale_days": 30,
   "crawl_only": true,
-  "new_this_run": 3,
+  "new_this_run": 0,
   "ai_calls": 0,
   "ai_errors": 0,
-  "browser_pages": 31
+  "browser_pages": 26
  },
  "sources": [
   {
@@ -666,7 +666,7 @@
     "requests_anchor_count": 92,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 58555,
+    "browser_html_len": 58554,
     "browser_anchor_count": 95,
     "unique_links_sample": [
      {
@@ -804,7 +804,7 @@
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 451653,
+    "browser_html_len": 451651,
     "browser_anchor_count": 29,
     "unique_links_sample": [
      {
@@ -1027,7 +1027,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "인턴 일반채용 [DB하이텍] 조직문화∙사회공헌 체험형 인턴 모집 인턴 26.12.30~27.01.10 23:59 D-9 (새 ",
+     "title": "인턴 일반채용 [DB하이텍] 조직문화∙사회공헌 체험형 인턴 모집 인턴 26.12.30~27.01.10 23:59 D-8 (새 ",
      "url": "https://dbgroup.recruiter.co.kr/career/jobs/138637"
     },
     {
@@ -1083,11 +1083,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 347,
+    "requests_html_len": 345,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 380,
+    "browser_html_len": 378,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1118,7 +1118,7 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-2 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
+     "title": "접수중 2027년 현대해상 상반기 경력직 채용 D-1 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경력",
      "url": "https://hi.recruiter.co.kr/career/jobs/137788"
     },
     {
@@ -1178,7 +1178,7 @@
     "requests_anchor_count": 1,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 46988,
+    "browser_html_len": 47535,
     "browser_anchor_count": 20,
     "unique_links_sample": [
      {
@@ -1305,8 +1305,8 @@
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 33,
-   "new_found": 3,
-   "detail_ok": 3,
+   "new_found": 0,
+   "detail_ok": 0,
    "detail_failed": 0,
    "detail_fetch_enabled": true,
    "deferred": 0,
@@ -1390,35 +1390,35 @@
    "note": "",
    "sample_links": [
     {
-     "title": "접수중 감사부문 PI/ERP 컨설턴트 [경력] D-2 2026.12.22 ~ 2027.01.03 00:00 수시 일반채용 경력",
+     "title": "접수중 감사부문 PI/ERP 컨설턴트 [경력] D-1 2026.12.22 ~ 2027.01.03 00:00 수시 일반채용 경력",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138248"
     },
     {
-     "title": "접수중 금융컨설팅본부 Finance팀 컨설턴트 경력직 D-2 2026.07.30 ~ 2027.01.03 23:59 수시 일반채",
+     "title": "접수중 금융컨설팅본부 Finance팀 컨설턴트 경력직 D-1 2026.07.30 ~ 2027.01.03 23:59 수시 일반채",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/123631"
     },
     {
-     "title": "접수중 금융컨설팅본부 계리팀 경력직 전문가 채용 D-2 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경",
+     "title": "접수중 금융컨설팅본부 계리팀 경력직 전문가 채용 D-1 2026.12.21 ~ 2027.01.03 23:59 수시 일반채용 경",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138054"
     },
     {
-     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-2 2026.12.24 ~ 2027.01.03 23:59 수시 일반채용 인턴",
+     "title": "접수중 컨설팅부문 글로벌 자동차 프로젝트 인턴 D-1 2026.12.24 ~ 2027.01.03 23:59 수시 일반채용 인턴",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138492"
     },
     {
-     "title": "접수중 컨설팅부문 MC-GT-BT 팀 컨설턴트 경력직 D-3 2026.12.21 ~ 2027.01.04 23:59 수시 일반채",
+     "title": "접수중 컨설팅부문 MC-GT-BT 팀 컨설턴트 경력직 D-2 2026.12.21 ~ 2027.01.04 23:59 수시 일반채",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/117888"
     },
     {
-     "title": "접수중 컨설팅부문 Snowflake 전문 컨설턴트(SA/SE) 경력직 D-4 2026.12.22 ~ 2027.01.05 23:",
+     "title": "접수중 컨설팅부문 Snowflake 전문 컨설턴트(SA/SE) 경력직 D-3 2026.12.22 ~ 2027.01.05 23:",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138110"
     },
     {
-     "title": "접수중 감사부문 ESG 경영 컨설턴트 인턴 D-4 2026.12.29 ~ 2027.01.05 23:59 수시 일반채용 인턴 (",
+     "title": "접수중 감사부문 ESG 경영 컨설턴트 인턴 D-3 2026.12.29 ~ 2027.01.05 23:59 수시 일반채용 인턴 (",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138677"
     },
     {
-     "title": "접수중 감사부문 AI 솔루션 개발 및 IT 보안 인턴 D-4 2026.12.29 ~ 2027.01.05 23:59 수시 일반채",
+     "title": "접수중 감사부문 AI 솔루션 개발 및 IT 보안 인턴 D-3 2026.12.29 ~ 2027.01.05 23:59 수시 일반채",
      "url": "https://eycareers-kr.recruiter.co.kr/career/jobs/138694"
     }
    ]
@@ -1427,9 +1427,9 @@
    "key": "join_deloitte",
    "company": "Deloitte안진",
    "url": "https://join.deloitte.co.kr/",
-   "list_ok": true,
+   "list_ok": false,
    "method": "browser",
-   "fallback_used": true,
+   "fallback_used": false,
    "fallback_attempted": false,
    "browser_links": null,
    "links_found": 0,
@@ -1440,23 +1440,8 @@
    "deferred": 0,
    "manual_only": false,
    "self_links_skipped": 0,
-   "error": "",
-   "note": "페이지는 열렸으나 링크(<a>)가 0개 — 목록을 JS로 그리는데 대기 시간이 부족하거나 로그인이 필요할 수 있음",
-   "sample_links": [],
-   "probe": {
-    "requests_status": 200,
-    "requests_error": "",
-    "requests_html_len": 2438,
-    "requests_anchor_count": 0,
-    "browser_ok": true,
-    "browser_error": "",
-    "browser_html_len": 2417,
-    "browser_anchor_count": 0,
-    "unique_links_sample": [],
-    "matched_by_pattern": 0,
-    "link_include": [],
-    "verdict": "페이지는 열렸으나 링크(<a>)가 0개 — 목록을 JS로 그리는데 대기 시간이 부족하거나 로그인이 필요할 수 있음"
-   }
+   "error": "렌더링 실패: TimeoutError",
+   "note": "URL이 바뀌었거나 차단됐을 수 있습니다. sources.json의 url을 확인하세요."
   },
   {
    "key": "aia",
@@ -1577,11 +1562,11 @@
    "probe": {
     "requests_status": 200,
     "requests_error": "",
-    "requests_html_len": 212127,
+    "requests_html_len": 212135,
     "requests_anchor_count": 0,
     "browser_ok": true,
     "browser_error": "",
-    "browser_html_len": 182163,
+    "browser_html_len": 182208,
     "browser_anchor_count": 0,
     "unique_links_sample": [],
     "matched_by_pattern": 0,
@@ -1658,10 +1643,10 @@
    "note": "link_include 패턴 불일치 — 링크는 4개 있으나 패턴에 맞는 것 0개",
    "sample_links": [],
    "probe": {
-    "requests_status": null,
-    "requests_error": "요청 실패: ConnectionError",
-    "requests_html_len": 0,
-    "requests_anchor_count": 0,
+    "requests_status": 200,
+    "requests_error": "",
+    "requests_html_len": 12780,
+    "requests_anchor_count": 4,
     "browser_ok": true,
     "browser_error": "",
     "browser_html_len": 12778,
@@ -1787,7 +1772,7 @@
    "status": "제외",
    "deadline": "2027-01-11",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -1807,9 +1792,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-11",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -1829,9 +1814,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-15",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2027-01-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -1852,7 +1837,7 @@
    "status": "제외",
    "deadline": "2027-01-10",
    "first_seen": "2026-12-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -1873,7 +1858,7 @@
    "status": "제외",
    "deadline": "2027-01-05",
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -1894,7 +1879,7 @@
    "status": "제외",
    "deadline": "2027-01-05",
    "first_seen": "2026-12-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -1914,9 +1899,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-04",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -1936,9 +1921,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-05",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -1958,9 +1943,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -1981,7 +1966,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2002,7 +1987,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-12-26",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2022,9 +2007,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2044,9 +2029,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2066,9 +2051,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2088,9 +2073,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2132,7 +2117,7 @@
    "status": "제외",
    "deadline": "2026-12-30",
    "first_seen": "2026-12-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2152,9 +2137,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2216,9 +2201,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-03",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2238,9 +2223,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2260,9 +2245,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2282,9 +2267,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-04",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2325,9 +2310,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-03",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2347,9 +2332,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-03",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-22",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2369,9 +2354,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-03",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2412,9 +2397,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2499,9 +2484,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-18",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2564,7 +2549,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2585,7 +2570,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2606,7 +2591,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2627,7 +2612,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2648,7 +2633,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2669,7 +2654,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2690,7 +2675,7 @@
    "status": "제외",
    "deadline": "2026-12-21",
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2711,7 +2696,7 @@
    "status": "제외",
    "deadline": "2027-01-22",
    "first_seen": "2026-12-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2754,7 +2739,7 @@
    "deadline": "2026-12-27",
    "judged_at": "2026-12-27 11:17",
    "first_seen": "2026-12-14",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2775,7 +2760,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-12-13",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2795,9 +2780,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2817,9 +2802,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2883,7 +2868,7 @@
    "deadline": "2026-12-24",
    "judged_at": "2026-12-24 12:01",
    "first_seen": "2026-12-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2904,7 +2889,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-12-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -2946,9 +2931,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "2027-01-31",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -2992,7 +2977,7 @@
    "deadline": "2026-12-20",
    "judged_at": "2026-12-20 10:42",
    "first_seen": "2026-12-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -3143,7 +3128,7 @@
    "status": "제외",
    "deadline": "2026-12-17",
    "first_seen": "2026-12-08",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -3208,7 +3193,7 @@
    "deadline": "2026-12-20",
    "judged_at": "2026-12-20 10:42",
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -3228,9 +3213,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "상시",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -3251,7 +3236,7 @@
    "status": "제외",
    "deadline": "2026-12-09",
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -3337,7 +3322,7 @@
    "deadline": "2026-12-16",
    "judged_at": "2026-12-16 19:05",
    "first_seen": "2026-12-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -3400,9 +3385,9 @@
    "stage": "unjudged",
    "status": "대기",
    "deadline": "",
-   "judged_at": "2027-01-01 12:33",
+   "judged_at": "2027-01-02 12:07",
    "first_seen": "2026-12-03",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -3659,7 +3644,7 @@
    "deadline": "2026-12-08",
    "judged_at": "2026-12-08 17:01",
    "first_seen": "2026-11-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -3681,7 +3666,7 @@
    "deadline": "2026-12-06",
    "judged_at": "2026-12-06 12:43",
    "first_seen": "2026-11-25",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -3723,7 +3708,7 @@
    "status": "제외",
    "deadline": "2027-03-19",
    "first_seen": "2026-11-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -3787,7 +3772,7 @@
    "deadline": "2026-12-06",
    "judged_at": "2026-12-06 12:43",
    "first_seen": "2026-11-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -3809,7 +3794,7 @@
    "deadline": "",
    "judged_at": "2026-12-24 12:01",
    "first_seen": "2026-11-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -3831,7 +3816,7 @@
    "deadline": "",
    "judged_at": "2026-12-24 12:01",
    "first_seen": "2026-11-24",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -3874,7 +3859,7 @@
    "deadline": "2026-11-26",
    "judged_at": "2026-11-26 13:43",
    "first_seen": "2026-11-20",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -3982,7 +3967,7 @@
    "status": "제외",
    "deadline": "2026-11-29",
    "first_seen": "2026-11-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -4046,7 +4031,7 @@
    "status": "제외",
    "deadline": "2026-12-04",
    "first_seen": "2026-11-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -4067,7 +4052,7 @@
    "status": "제외",
    "deadline": "2026-12-04",
    "first_seen": "2026-11-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -4088,7 +4073,7 @@
    "status": "제외",
    "deadline": "상시",
    "first_seen": "2026-11-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -4176,7 +4161,7 @@
    "deadline": "2026-11-30",
    "judged_at": "2026-11-30 12:58",
    "first_seen": "2026-11-12",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -4392,7 +4377,7 @@
    "status": "제외",
    "deadline": "2026-11-30",
    "first_seen": "2026-11-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -4414,7 +4399,7 @@
    "deadline": "2026-11-23",
    "judged_at": "2026-11-23 12:32",
    "first_seen": "2026-11-10",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": false
   },
   {
@@ -4514,17 +4499,17 @@
    "detail_title": "신한라이프생명보험",
    "detail_status": "ok",
    "deadline_guess": "2027-01-01",
-   "fit": "unjudged",
-   "reason": "AI 판단 전 — API 키를 등록하면 다음 실행에서 판단합니다",
+   "fit": "expired",
+   "reason": "마감일 필터 — 2027-01-01 마감으로 오늘(2027-01-02) 기준 경과",
    "role": "",
    "confidence": "low",
-   "ai_status": "skipped",
-   "stage": "unjudged",
-   "status": "대기",
+   "ai_status": "skipped_expired",
+   "stage": "expired",
+   "status": "제외",
    "deadline": "2027-01-01",
    "judged_at": "2027-01-01 12:33",
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -4546,7 +4531,7 @@
    "deadline": "2026-11-15",
    "judged_at": "2026-11-15 11:25",
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -4590,7 +4575,7 @@
    "deadline": "2026-11-18",
    "judged_at": "2026-11-18 13:02",
    "first_seen": "2026-11-05",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -4612,7 +4597,7 @@
    "deadline": "2026-11-30",
    "judged_at": "2026-11-30 12:58",
    "first_seen": "2026-11-04",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -4808,7 +4793,7 @@
    "deadline": "",
    "judged_at": "2026-11-28 13:33",
    "first_seen": "2026-10-29",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -4830,7 +4815,7 @@
    "deadline": "",
    "judged_at": "2026-11-27 13:49",
    "first_seen": "2026-10-28",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -4915,7 +4900,7 @@
    "deadline": "",
    "judged_at": "2026-11-22 11:51",
    "first_seen": "2026-10-23",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5069,7 +5054,7 @@
    "deadline": "상시",
    "judged_at": "2026-11-20 12:53",
    "first_seen": "2026-10-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5091,7 +5076,7 @@
    "deadline": "상시",
    "judged_at": "2026-11-20 12:53",
    "first_seen": "2026-10-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5112,7 +5097,7 @@
    "status": "제외",
    "deadline": "2026-11-02",
    "first_seen": "2026-10-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5134,7 +5119,7 @@
    "deadline": "2026-11-02",
    "judged_at": "2026-11-02 11:08",
    "first_seen": "2026-10-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5156,7 +5141,7 @@
    "deadline": "2026-11-02",
    "judged_at": "2026-11-02 11:08",
    "first_seen": "2026-10-21",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5200,7 +5185,7 @@
    "deadline": "상시",
    "judged_at": "2026-11-16 11:36",
    "first_seen": "2026-10-17",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5242,7 +5227,7 @@
    "status": "제외",
    "deadline": "2026-10-19",
    "first_seen": "2026-10-14",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5307,7 +5292,7 @@
    "deadline": "",
    "judged_at": "2026-11-07 11:33",
    "first_seen": "2026-10-08",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5435,7 +5420,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-10-01",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5567,7 +5552,7 @@
    "deadline": "2026-10-12",
    "judged_at": "2026-10-12 11:07",
    "first_seen": "2026-09-19",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5589,7 +5574,7 @@
    "deadline": "상시",
    "judged_at": "2026-10-16 10:01",
    "first_seen": "2026-09-16",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5677,7 +5662,7 @@
    "deadline": "",
    "judged_at": "2026-10-11 10:35",
    "first_seen": "2026-09-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5698,7 +5683,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-09-11",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5742,7 +5727,7 @@
    "deadline": "2026-09-09",
    "judged_at": "2026-09-09 08:11",
    "first_seen": "2026-09-07",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5873,27 +5858,6 @@
    "has_detail": true
   },
   {
-   "id": "070622fd04297d65",
-   "source_key": "dbgroup",
-   "company": "DB그룹",
-   "title": "공채 일반채용 신입 [DB증권] 2026년 하반기 신입사원 모집 공채 26.09.01~26.10.02 17:00 D-30",
-   "url": "https://dbgroup.recruiter.co.kr/career/jobs/125772",
-   "detail_title": "DB그룹 채용 | [DB증권] 2026년 하반기 신입사원 모집",
-   "detail_status": "ok",
-   "deadline_guess": "2026-10-02",
-   "fit": "no",
-   "reason": "고용형태 제외 — 제목에서 '신입' 발견 (경력/정규직 표현 없음)",
-   "role": "",
-   "confidence": "high",
-   "ai_status": "prefilter",
-   "stage": "employment",
-   "status": "제외",
-   "deadline": "2026-10-02",
-   "first_seen": "2026-09-02",
-   "last_seen": "2026-11-18",
-   "has_detail": true
-  },
-  {
    "id": "7270031befae613f",
    "source_key": "abl_recruiter",
    "company": "ABL생명",
@@ -5934,7 +5898,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-30 10:52",
    "first_seen": "2026-08-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5956,7 +5920,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-30 10:52",
    "first_seen": "2026-08-31",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -5978,7 +5942,7 @@
    "deadline": "2026-12-31",
    "judged_at": "2026-12-31 12:27",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6022,7 +5986,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6044,7 +6008,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6066,7 +6030,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6088,7 +6052,7 @@
    "deadline": "2026-08-30",
    "judged_at": "2026-08-30 16:38",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6110,7 +6074,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6198,7 +6162,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6220,7 +6184,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6242,7 +6206,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6264,7 +6228,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6285,7 +6249,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6306,7 +6270,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6327,7 +6291,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6348,7 +6312,7 @@
    "status": "제외",
    "deadline": "2026-10-02",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6370,7 +6334,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6391,7 +6355,7 @@
    "status": "제외",
    "deadline": "2026-04-05",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6412,7 +6376,7 @@
    "status": "제외",
    "deadline": "2025-04-27",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6433,7 +6397,7 @@
    "status": "제외",
    "deadline": "",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6455,7 +6419,7 @@
    "deadline": "",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6476,7 +6440,7 @@
    "status": "제외",
    "deadline": "상시",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6498,7 +6462,7 @@
    "deadline": "상시",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6520,7 +6484,7 @@
    "deadline": "",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6542,7 +6506,7 @@
    "deadline": "",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6564,7 +6528,7 @@
    "deadline": "",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6586,7 +6550,7 @@
    "deadline": "",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6608,7 +6572,7 @@
    "deadline": "",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6630,7 +6594,7 @@
    "deadline": "",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
@@ -6652,7 +6616,7 @@
    "deadline": "",
    "judged_at": "2026-09-29 11:30",
    "first_seen": "2026-08-30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "has_detail": true
   },
   {
